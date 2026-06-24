@@ -1,0 +1,1246 @@
+player_id,name,team,position
+1,Matěj KOVÁŘ,Czech Republic,GK
+2,Jindřich STANĚK,Czech Republic,GK
+3,Lukáš HORNÍČEK,Czech Republic,GK
+4,David ZIMA,Czech Republic,DEF
+5,Tomáš HOLEŠ,Czech Republic,DEF
+6,Robin HRANÁČ,Czech Republic,DEF
+7,Vladimír COUFAL,Czech Republic,DEF
+8,Štěpán CHALOUPEK,Czech Republic,DEF
+9,Ladislav KREJČÍ,Czech Republic,DEF
+10,David JURÁSEK,Czech Republic,DEF
+11,Jaroslav ZELENÝ,Czech Republic,DEF
+12,David DOUDĚRA,Czech Republic,DEF
+13,Vladimír DARIDA,Czech Republic,MF
+14,Lukáš ČERV,Czech Republic,MF
+15,Lukáš PROVOD,Czech Republic,MF
+16,Michal SADÍLEK,Czech Republic,MF
+17,Tomáš SOUČEK,Czech Republic,MF
+18,Alexandr SOJKA,Czech Republic,MF
+19,Hugo SOCHŮREK,Czech Republic,MF
+20,Adam HLOŽEK,Czech Republic,FWD
+21,Patrik SCHICK,Czech Republic,FWD
+22,Jan KUCHTA,Czech Republic,FWD
+23,Mojmír CHYTIL,Czech Republic,FWD
+24,Pavel ŠULC,Czech Republic,FWD
+25,Tomáš CHORÝ,Czech Republic,FWD
+26,Denis VIŠINSKÝ,Czech Republic,FWD
+27,Raúl RANGEL,Mexico,GK
+28,Carlos ACEVEDO,Mexico,GK
+29,Guillermo OCHOA,Mexico,GK
+30,Jorge SÁNCHEZ,Mexico,DEF
+31,César MONTES,Mexico,DEF
+32,Edson ÁLVAREZ,Mexico,DEF
+33,Johan VÁSQUEZ,Mexico,DEF
+34,Israel REYES,Mexico,DEF
+35,Mateo CHÁVEZ,Mexico,DEF
+36,Jesús GALLARDO,Mexico,DEF
+37,Érik LIRA,Mexico,MF
+38,Luis ROMO,Mexico,MF
+39,Álvaro FIDALGO,Mexico,MF
+40,Orbelín PINEDA,Mexico,MF
+41,Obed VARGAS,Mexico,MF
+42,Gilberto MORA,Mexico,MF
+43,Luis CHÁVEZ,Mexico,MF
+44,Brian GUTIÉRREZ,Mexico,MF
+45,Raúl JIMÉNEZ,Mexico,FWD
+46,Alexis VEGA,Mexico,FWD
+47,Santiago GIMÉNEZ,Mexico,FWD
+48,Armando GONZÁLEZ,Mexico,FWD
+49,Julián QUIÑONES,Mexico,FWD
+50,César HUERTA,Mexico,FWD
+51,Guillermo MARTÍNEZ,Mexico,FWD
+52,Roberto ALVARADO,Mexico,FWD
+53,Ronwen WILLIAMS,South Africa,GK
+54,Sipho CHAINE,South Africa,GK
+55,Ricardo GOSS,South Africa,GK
+56,Thabang MATULUDI,South Africa,DEF
+57,Khulumani NDAMANE,South Africa,DEF
+58,Aubrey MODIBA,South Africa,DEF
+59,Mbekezeli MBOKAZI,South Africa,DEF
+60,Samukele KABINI,South Africa,DEF
+61,Nkosinathi SIBISI,South Africa,DEF
+62,Khuliso MUDAU,South Africa,DEF
+63,Ime OKON,South Africa,DEF
+64,Olwethu MAKHANYA,South Africa,DEF
+65,Bradley CROSS,South Africa,DEF
+66,Teboho MOKOENA,South Africa,MF
+67,Thalente MBATHA,South Africa,MF
+68,Themba ZWANE,South Africa,MF
+69,Sphephelo SITHOLE,South Africa,MF
+70,Jayden ADAMS,South Africa,MF
+71,Oswin APPOLLIS,South Africa,FWD
+72,Tshepang MOREMI,South Africa,FWD
+73,Lyle FOSTER,South Africa,FWD
+74,Relebohile MOFOKENG,South Africa,FWD
+75,Thapelo MASEKO,South Africa,FWD
+76,Iqraam RAYNERS,South Africa,FWD
+77,Evidence MAKGOPA,South Africa,FWD
+78,Kamogelo SEBELEBELE,South Africa,FWD
+79,Kim SEUNG-GYU,South Korea,GK
+80,Song BUM-KEUN,South Korea,GK
+81,Jo HYEON-WOO,South Korea,GK
+82,Lee HAN-BEOM,South Korea,DEF
+83,Kim MIN-JAE,South Korea,DEF
+84,Kim TAE-HYEON,South Korea,DEF
+85,Lee TAE-SEOK,South Korea,DEF
+86,Cho WI-JE,South Korea,DEF
+87,Kim MOON-HWAN,South Korea,DEF
+88,Park JIN-SEOB,South Korea,DEF
+89,Seol YOUNG-WOO,South Korea,DEF
+90,Jens CASTROP,South Korea,DEF
+91,Lee GI-HYUK,South Korea,MF
+92,Hwang IN-BEOM,South Korea,MF
+93,Paik SEUNG-HO,South Korea,MF
+94,Lee JAE-SUNG,South Korea,MF
+95,Hwang HEE-CHAN,South Korea,MF
+96,Bae JUN-HO,South Korea,MF
+97,Lee KANG-IN,South Korea,MF
+98,Yang HYUN-JUN,South Korea,MF
+99,Kim JIN-GYU,South Korea,MF
+100,Eom JI-SUNG,South Korea,MF
+101,Lee DONG-GYEONG,South Korea,MF
+102,Son HEUNG-MIN,South Korea,FWD
+103,Cho GUE-SUNG,South Korea,FWD
+104,Oh HYEON-GYU,South Korea,FWD
+105,Nikola VASILJ,Bosnia and Herzegovina,GK
+106,Mladen JURKAS,Bosnia and Herzegovina,GK
+107,Martin ZLOMISLIĆ,Bosnia and Herzegovina,GK
+108,Nihad MUJAKIĆ,Bosnia and Herzegovina,DEF
+109,Dennis HADŽIKADUNIĆ,Bosnia and Herzegovina,DEF
+110,Tarik MUHAREMOVIĆ,Bosnia and Herzegovina,DEF
+111,Sead KOLAŠINAC,Bosnia and Herzegovina,DEF
+112,Amar DEDIĆ,Bosnia and Herzegovina,DEF
+113,Nikola KATIĆ,Bosnia and Herzegovina,DEF
+114,Stjepan RADELJIĆ,Bosnia and Herzegovina,DEF
+115,Nidal ČELIK,Bosnia and Herzegovina,DEF
+116,Benjamin TAHIROVIĆ,Bosnia and Herzegovina,MF
+117,Armin GIGOVIĆ,Bosnia and Herzegovina,MF
+118,Ivan BAŠIĆ,Bosnia and Herzegovina,MF
+119,Ivan ŠUNJIĆ,Bosnia and Herzegovina,MF
+120,Amar MEMIĆ,Bosnia and Herzegovina,MF
+121,Amir HADŽIAHMETOVIĆ,Bosnia and Herzegovina,MF
+122,Dženis BURNIĆ,Bosnia and Herzegovina,MF
+123,Ermin MAHMIĆ,Bosnia and Herzegovina,MF
+124,Samed BAŽDAR,Bosnia and Herzegovina,FWD
+125,Ermedin DEMIROVIĆ,Bosnia and Herzegovina,FWD
+126,Edin DŽEKO,Bosnia and Herzegovina,FWD
+127,Kerim ALAJBEGOVIĆ,Bosnia and Herzegovina,FWD
+128,Esmir BAJRAKTAREVIĆ,Bosnia and Herzegovina,FWD
+129,Haris TABAKOVIĆ,Bosnia and Herzegovina,FWD
+130,Jovo LUKIĆ,Bosnia and Herzegovina,FWD
+131,Dayne ST. CLAIR,Canada,GK
+132,Maxime CRÉPEAU,Canada,GK
+133,Owen GOODMAN,Canada,GK
+134,Alistair JOHNSTON,Canada,DEF
+135,Alfie JONES,Canada,DEF
+136,Luc de FOUGEROLLES,Canada,DEF
+137,Joel WATERMAN,Canada,DEF
+138,Derek CORNELIUS,Canada,DEF
+139,Moïse BOMBITO,Canada,DEF
+140,Alphonso DAVIES,Canada,DEF
+141,Richie LARYEA,Canada,DEF
+142,Niko SIGUR,Canada,DEF
+143,Mathieu CHOINIÈRE,Canada,MF
+144,Stephen EUSTÁQUIO,Canada,MF
+145,Ismaël KONÉ,Canada,MF
+146,Liam MILLAR,Canada,MF
+147,Jacob SHAFFELBURG,Canada,MF
+148,Jonathan OSORIO,Canada,MF
+149,Nathan SALIBA,Canada,MF
+150,Jayden NELSON,Canada,MF
+151,Cyle LARIN,Canada,FWD
+152,Jonathan DAVID,Canada,FWD
+153,Tani OLUWASEYI,Canada,FWD
+154,Tajon BUCHANAN,Canada,FWD
+155,Ali AHMED,Canada,FWD
+156,Promise DAVID,Canada,FWD
+157,Mahmud ABUNADA,Qatar,GK
+158,Salah ZAKARIA,Qatar,GK
+159,Meshaal BARSHAM,Qatar,GK
+160,PEDRO MIGUEL,Qatar,DEF
+161,Lucas MENDES,Qatar,DEF
+162,Issa LAYE,Qatar,DEF
+163,Jassem GABER,Qatar,DEF
+164,Ayoub AL-OUI,Qatar,DEF
+165,Homam AHMED,Qatar,DEF
+166,Boualem KHOUKHI,Qatar,DEF
+167,Sultan AL-BRAKE,Qatar,DEF
+168,Al-Hashmi AL-HUSSAIN,Qatar,DEF
+169,Abdulaziz HATEM,Qatar,MF
+170,Karim BOUDIAF,Qatar,MF
+171,Ahmed AL-GANEHI,Qatar,MF
+172,Ahmed FATHY,Qatar,MF
+173,Assim MADIBO,Qatar,MF
+174,Ahmed ALAAELDIN,Qatar,FWD
+175,EDMILSON JUNIOR,Qatar,FWD
+176,Mohammed MUNTARI,Qatar,FWD
+177,Hassan AL-HAYDOS,Qatar,FWD
+178,Akram AFIF,Qatar,FWD
+179,Yusuf ABDURISAG,Qatar,FWD
+180,Almoez ALI,Qatar,FWD
+181,Tahsin JAMSHID,Qatar,FWD
+182,Mohamed MANAI,Qatar,FWD
+183,Gregor KOBEL,Switzerland,GK
+184,Yvon MVOGO,Switzerland,GK
+185,Marvin KELLER,Switzerland,GK
+186,Miro MUHEIM,Switzerland,DEF
+187,Silvan WIDMER,Switzerland,DEF
+188,Nico ELVEDI,Switzerland,DEF
+189,Manuel AKANJI,Switzerland,DEF
+190,Ricardo RODRIGUEZ,Switzerland,DEF
+191,Eray CÖMERT,Switzerland,DEF
+192,Aurèle AMENDA,Switzerland,DEF
+193,Luca JAQUEZ,Switzerland,DEF
+194,Denis ZAKARIA,Switzerland,MF
+195,Remo FREULER,Switzerland,MF
+196,Johan MANZAMBI,Switzerland,MF
+197,Granit XHAKA,Switzerland,MF
+198,Ardon JASHARI,Switzerland,MF
+199,Djibril SOW,Switzerland,MF
+200,Michel AEBISCHER,Switzerland,MF
+201,Fabian RIEDER,Switzerland,MF
+202,Breel EMBOLO,Switzerland,FWD
+203,Dan NDOYE,Switzerland,FWD
+204,Christian FASSNACHT,Switzerland,FWD
+205,Rubén VARGAS,Switzerland,FWD
+206,Noah OKAFOR,Switzerland,FWD
+207,Zeki AMDOUNI,Switzerland,FWD
+208,Cedric ITTEN,Switzerland,FWD
+209,ALISSON,Brazil,GK
+210,WEVERTON,Brazil,GK
+211,Ederson MORAES,Brazil,GK
+212,Gabriel MAGALHÃES,Brazil,DEF
+213,MARQUINHOS,Brazil,DEF
+214,ALEX SANDRO,Brazil,DEF
+215,DANILO LUIZ,Brazil,DEF
+216,BREMER,Brazil,DEF
+217,Léo PEREIRA,Brazil,DEF
+218,Douglas SANTOS,Brazil,DEF
+219,Roger IBAÑEZ,Brazil,DEF
+220,Éderson SILVA,Brazil,MF
+221,CASEMIRO,Brazil,MF
+222,Bruno GUIMARÃES,Brazil,MF
+223,FABINHO,Brazil,MF
+224,Danilo SANTOS,Brazil,MF
+225,Lucas PAQUETÁ,Brazil,MF
+226,VINÍCIUS JÚNIOR,Brazil,FWD
+227,Matheus CUNHA,Brazil,FWD
+228,NEYMAR,Brazil,FWD
+229,RAPHINHA,Brazil,FWD
+230,ENDRICK,Brazil,FWD
+231,LUIZ HENRIQUE,Brazil,FWD
+232,Gabriel MARTINELLI,Brazil,FWD
+233,IGOR THIAGO,Brazil,FWD
+234,RAYAN,Brazil,FWD
+235,Johny PLACIDE,Haiti,GK
+236,Alexandre PIERRE,Haiti,GK
+237,Josué DUVERGER,Haiti,GK
+238,Carlens ARCUS,Haiti,DEF
+239,Keeto THERMONCY,Haiti,DEF
+240,Ricardo ADÉ,Haiti,DEF
+241,Hannes DELCROIX,Haiti,DEF
+242,Martin EXPÉRIENCE,Haiti,DEF
+243,Duke LACROIX,Haiti,DEF
+244,Jean-Kévin DUVERNE,Haiti,DEF
+245,Wilguens PAUGAIN,Haiti,DEF
+246,Carl SAINTÉ,Haiti,MF
+247,Jean-Ricner BELLEGARDE,Haiti,MF
+248,Leverton PIERRE,Haiti,MF
+249,Danley JEAN JACQUES,Haiti,MF
+250,Dominique SIMON,Haiti,MF
+251,Woodensky PIERRE,Haiti,MF
+252,Derrick Etienne JR.,Haiti,FWD
+253,Duckens NAZON,Haiti,FWD
+254,Louicius DEEDSON,Haiti,FWD
+255,Ruben PROVIDENCE,Haiti,FWD
+256,Lenny JOSEPH,Haiti,FWD
+257,Wilson ISIDOR,Haiti,FWD
+258,Yassin FORTUNÉ,Haiti,FWD
+259,Frantzdy PIERROT,Haiti,FWD
+260,Josué CASIMIR,Haiti,FWD
+261,Yassine BOUNOU,Morocco,GK
+262,Munir MOHAMEDI,Morocco,GK
+263,Ahmed Reda TAGNAOUTI,Morocco,GK
+264,Achraf HAKIMI,Morocco,DEF
+265,Noussair MAZRAOUI,Morocco,DEF
+266,Nayef AGUERD,Morocco,DEF
+267,Zakaria El OUAHDI,Morocco,DEF
+268,Issa DIOP,Morocco,DEF
+269,Chadi RIAD,Morocco,DEF
+270,Youssef BELAMMARI,Morocco,DEF
+271,Redouane HALHAL,Morocco,DEF
+272,Anass SALAH-EDDINE,Morocco,DEF
+273,Sofyan AMRABAT,Morocco,MF
+274,Ayyoub BOUADDI,Morocco,MF
+275,Chemsdine TALBI,Morocco,MF
+276,Azzedine OUNAHI,Morocco,MF
+277,Ismael SAIBARI,Morocco,MF
+278,Samir El MOURABET,Morocco,MF
+279,Gessime YASSINE,Morocco,MF
+280,Bilal El KHANNOUSS,Morocco,MF
+281,Neil El AYNAOUI,Morocco,MF
+282,Soufiane RAHIMI,Morocco,FWD
+283,Brahim DÍAZ,Morocco,FWD
+284,Abde EZZALZOULI,Morocco,FWD
+285,Ayoub El KAABI,Morocco,FWD
+286,Ayoube AMAIMOUNI,Morocco,FWD
+287,Angus GUNN,Scotland,GK
+288,Liam KELLY,Scotland,GK
+289,Craig GORDON,Scotland,GK
+290,Aaron HICKEY,Scotland,DEF
+291,Andy ROBERTSON,Scotland,DEF
+292,Grant HANLEY,Scotland,DEF
+293,Kieran TIERNEY,Scotland,DEF
+294,Jack HENDRY,Scotland,DEF
+295,John SOUTTAR,Scotland,DEF
+296,Dominic HYAM,Scotland,DEF
+297,Nathan PATTERSON,Scotland,DEF
+298,Anthony RALSTON,Scotland,DEF
+299,Scott MCKENNA,Scotland,DEF
+300,Scott MCTOMINAY,Scotland,MF
+301,John MCGINN,Scotland,MF
+302,Tyler FLETCHER,Scotland,MF
+303,Ryan CHRISTIE,Scotland,MF
+304,Lewis FERGUSON,Scotland,MF
+305,Kenny MCLEAN,Scotland,MF
+306,Lyndon DYKES,Scotland,FWD
+307,Ché ADAMS,Scotland,FWD
+308,Ross STEWART,Scotland,FWD
+309,Ben GANNON-DOAK,Scotland,FWD
+310,George HIRST,Scotland,FWD
+311,Lawrence SHANKLAND,Scotland,FWD
+312,Findlay CURTIS,Scotland,FWD
+313,Mathew RYAN,Australia,GK
+314,Paul IZZO,Australia,GK
+315,Patrick BEACH,Australia,GK
+316,Miloš DEGENEK,Australia,DEF
+317,Alessandro CIRCATI,Australia,DEF
+318,Jacob ITALIANO,Australia,DEF
+319,Jordan BOS,Australia,DEF
+320,Jason GERIA,Australia,DEF
+321,Kai TREWIN,Australia,DEF
+322,Aziz BEHICH,Australia,DEF
+323,Harry SOUTTAR,Australia,DEF
+324,Cameron BURGESS,Australia,DEF
+325,Lucas HERRINGTON,Australia,DEF
+326,Connor METCALFE,Australia,MF
+327,Aiden O'NEILL,Australia,MF
+328,Cammy DEVLIN,Australia,MF
+329,Jackson IRVINE,Australia,MF
+330,Paul OKON-ENGSTLER,Australia,MF
+331,Mathew LECKIE,Australia,FWD
+332,Mohamed TOURÉ,Australia,FWD
+333,Ajdin HRUSTIC,Australia,FWD
+334,Awer MABIL,Australia,FWD
+335,Nestory IRANKUNDA,Australia,FWD
+336,Cristian VOLPATO,Australia,FWD
+337,Nishan VELUPILLAY,Australia,FWD
+338,Tete YENGI,Australia,FWD
+339,Gatito FERNÁNDEZ,Paraguay,GK
+340,Orlando GILL,Paraguay,GK
+341,Gastón OLVEIRA,Paraguay,GK
+342,Gustavo VELÁZQUEZ,Paraguay,DEF
+343,Omar ALDERETE,Paraguay,DEF
+344,Juan José CÁCERES,Paraguay,DEF
+345,Fabián BALBUENA,Paraguay,DEF
+346,Júnior ALONSO,Paraguay,DEF
+347,José CANALE,Paraguay,DEF
+348,Gustavo GÓMEZ,Paraguay,DEF
+349,Alexandro MAIDANA,Paraguay,DEF
+350,Ramón SOSA,Paraguay,MF
+351,Diego GÓMEZ,Paraguay,MF
+352,Miguel ALMIRÓN,Paraguay,MF
+353,MAURÍCIO,Paraguay,MF
+354,Andrés CUBAS,Paraguay,MF
+355,Damián BOBADILLA,Paraguay,MF
+356,Braian OJEDA,Paraguay,MF
+357,Matías GALARZA,Paraguay,MF
+358,Gustavo CABALLERO,Paraguay,MF
+359,Antonio SANABRIA,Paraguay,FWD
+360,KAKU,Paraguay,FWD
+361,Álex ARCE,Paraguay,FWD
+362,Julio ENCISO,Paraguay,FWD
+363,Gabriel ÁVALOS,Paraguay,FWD
+364,Isidro PITTA,Paraguay,FWD
+365,Mert GÜNOK,Turkey,GK
+366,Altay BAYINDIR,Turkey,GK
+367,Uğurcan ÇAKIR,Turkey,GK
+368,Zeki ÇELIK,Turkey,DEF
+369,Merih DEMIRAL,Turkey,DEF
+370,Çağlar SÖYÜNCÜ,Turkey,DEF
+371,Eren ELMALI,Turkey,DEF
+372,Abdülkerim BARDAKCI,Turkey,DEF
+373,Ozan KABAK,Turkey,DEF
+374,Mert MÜLDÜR,Turkey,DEF
+375,Ferdi KADIOĞLU,Turkey,DEF
+376,Samet AKAYDIN,Turkey,DEF
+377,Salih ÖZCAN,Turkey,MF
+378,Orkun KÖKÇÜ,Turkey,MF
+379,Hakan ÇALHANOĞLU,Turkey,MF
+380,İsmail YÜKSEK,Turkey,MF
+381,Kaan AYHAN,Turkey,MF
+382,Kerem AKTÜRKOĞLU,Turkey,FWD
+383,Arda GÜLER,Turkey,FWD
+384,Deniz GÜL,Turkey,FWD
+385,Kenan YILDIZ,Turkey,FWD
+386,İrfan Can KAHVECI,Turkey,FWD
+387,Yunus AKGÜN,Turkey,FWD
+388,Barış Alper YILMAZ,Turkey,FWD
+389,Oğuz AYDIN,Turkey,FWD
+390,Can UZUN,Turkey,FWD
+391,Matt TURNER,United States,GK
+392,Matt FREESE,United States,GK
+393,Chris BRADY,United States,GK
+394,Sergiño DEST,United States,DEF
+395,Chris RICHARDS,United States,DEF
+396,Antonee ROBINSON,United States,DEF
+397,Auston TRUSTY,United States,DEF
+398,Miles ROBINSON,United States,DEF
+399,Tim REAM,United States,DEF
+400,Alex FREEMAN,United States,DEF
+401,Max ARFSTEN,United States,DEF
+402,Mark MCKENZIE,United States,DEF
+403,Joe SCALLY,United States,DEF
+404,Tyler ADAMS,United States,MF
+405,Giovanni REYNA,United States,MF
+406,Weston MCKENNIE,United States,MF
+407,Sebastian BERHALTER,United States,MF
+408,Cristian ROLDAN,United States,MF
+409,Malik TILLMAN,United States,MF
+410,Ricardo PEPI,United States,FWD
+411,Christian PULISIC,United States,FWD
+412,Brenden AARONSON,United States,FWD
+413,Haji WRIGHT,United States,FWD
+414,Folarin BALOGUN,United States,FWD
+415,Timothy WEAH,United States,FWD
+416,Alejandro ZENDEJAS,United States,FWD
+417,Eloy ROOM,Curaçao,GK
+418,Tyrick BODAK,Curaçao,GK
+419,Trevor DOORNBUSCH,Curaçao,GK
+420,Shurandy SAMBO,Curaçao,DEF
+421,Juriën GAARI,Curaçao,DEF
+422,Roshon van EIJMA,Curaçao,DEF
+423,Sherel FLORANUS,Curaçao,DEF
+424,Armando OBISPO,Curaçao,DEF
+425,Joshua BRENET,Curaçao,DEF
+426,Riechedly BAZOER,Curaçao,DEF
+427,Deveron FONVILLE,Curaçao,DEF
+428,Godfried ROEMERATOE,Curaçao,MF
+429,Juninho BACUNA,Curaçao,MF
+430,Livano COMENENCIA,Curaçao,MF
+431,Leandro BACUNA,Curaçao,MF
+432,Ar'jany MARTHA,Curaçao,MF
+433,Tahith CHONG,Curaçao,MF
+434,Kevin FELIDA,Curaçao,MF
+435,Jürgen LOCADIA,Curaçao,FWD
+436,Jeremy ANTONISSE,Curaçao,FWD
+437,Sontje HANSEN,Curaçao,FWD
+438,Tyrese NOSLIN,Curaçao,FWD
+439,Kenji GORRÉ,Curaçao,FWD
+440,Jearl MARGARITHA,Curaçao,FWD
+441,Brandley KUWAS,Curaçao,FWD
+442,Gervane KASTANEER,Curaçao,FWD
+443,Hernán GALÍNDEZ,Ecuador,GK
+444,Moisés RAMÍREZ,Ecuador,GK
+445,Gonzalo VALLE,Ecuador,GK
+446,Félix TORRES,Ecuador,DEF
+447,Piero HINCAPIÉ,Ecuador,DEF
+448,Joel ORDÓÑEZ,Ecuador,DEF
+449,Willian PACHO,Ecuador,DEF
+450,Pervis ESTUPIÑÁN,Ecuador,DEF
+451,Ángelo PRECIADO,Ecuador,DEF
+452,Jackson POROZO,Ecuador,DEF
+453,Yaimar MEDINA,Ecuador,DEF
+454,Jordy ALCÍVAR,Ecuador,MF
+455,Anthony VALENCIA,Ecuador,MF
+456,Kendry PÁEZ,Ecuador,MF
+457,Alan MINDA,Ecuador,MF
+458,Pedro VITE,Ecuador,MF
+459,Denil CASTILLO,Ecuador,MF
+460,Alan FRANCO,Ecuador,MF
+461,Moisés CAICEDO,Ecuador,MF
+462,John YEBOAH,Ecuador,FWD
+463,Kevin RODRÍGUEZ,Ecuador,FWD
+464,Enner VALENCIA,Ecuador,FWD
+465,Jordy CAICEDO,Ecuador,FWD
+466,Gonzalo PLATA,Ecuador,FWD
+467,Nilson ANGULO,Ecuador,FWD
+468,Jeremy ARÉVALO,Ecuador,FWD
+469,Manuel NEUER,Germany,GK
+470,Oliver BAUMANN,Germany,GK
+471,Alexander NÜBEL,Germany,GK
+472,Antonio RÜDIGER,Germany,DEF
+473,Waldemar ANTON,Germany,DEF
+474,Jonathan TAH,Germany,DEF
+475,Joshua KIMMICH,Germany,DEF
+476,Nico SCHLOTTERBECK,Germany,DEF
+477,Nathaniel BROWN,Germany,DEF
+478,David RAUM,Germany,DEF
+479,Malick THIAW,Germany,DEF
+480,Aleksandar PAVLOVIĆ,Germany,MF
+481,Leon GORETZKA,Germany,MF
+482,Jamie LEWELING,Germany,MF
+483,Jamal MUSIALA,Germany,MF
+484,Pascal GROSS,Germany,MF
+485,Angelo STILLER,Germany,MF
+486,Florian WIRTZ,Germany,MF
+487,Leroy SANÉ,Germany,MF
+488,Nadiem AMIRI,Germany,MF
+489,Felix NMECHA,Germany,MF
+490,Assan OUÉDRAOGO,Germany,MF
+491,Kai HAVERTZ,Germany,FWD
+492,Nick WOLTEMADE,Germany,FWD
+493,Maximilian BEIER,Germany,FWD
+494,Deniz UNDAV,Germany,FWD
+495,Yahia FOFANA,Ivory Coast,GK
+496,Mohamed KONÉ,Ivory Coast,GK
+497,Alban LAFONT,Ivory Coast,GK
+498,Ousmane DIOMANDE,Ivory Coast,DEF
+499,Ghislain KONAN,Ivory Coast,DEF
+500,Wilfried SINGO,Ivory Coast,DEF
+501,Odilon KOSSOUNOU,Ivory Coast,DEF
+502,Christopher OPÉRI,Ivory Coast,DEF
+503,Guéla DOUÉ,Ivory Coast,DEF
+504,Emmanuel AGBADOU,Ivory Coast,DEF
+505,Evan NDICKA,Ivory Coast,DEF
+506,Jean Michaël SERI,Ivory Coast,MF
+507,Seko FOFANA,Ivory Coast,MF
+508,Franck KESSIÉ,Ivory Coast,MF
+509,Ibrahim SANGARÉ,Ivory Coast,MF
+510,Parfait GUIAGON,Ivory Coast,MF
+511,Christ INAO OULAÏ,Ivory Coast,MF
+512,Ange-Yoan BONNY,Ivory Coast,FWD
+513,Simon ADINGRA,Ivory Coast,FWD
+514,Yan DIOMANDE,Ivory Coast,FWD
+515,Elye WAHI,Ivory Coast,FWD
+516,Oumar DIAKITÉ,Ivory Coast,FWD
+517,Amad DIALLO,Ivory Coast,FWD
+518,Nicolas PÉPÉ,Ivory Coast,FWD
+519,Evann GUESSAND,Ivory Coast,FWD
+520,Bazoumana TOURÉ,Ivory Coast,FWD
+521,Zion SUZUKI,Japan,GK
+522,Keisuke ŌSAKO,Japan,GK
+523,Tomoki HAYAKAWA,Japan,GK
+524,Yukinari SUGAWARA,Japan,DEF
+525,Shōgo TANIGUCHI,Japan,DEF
+526,Kō ITAKURA,Japan,DEF
+527,Yūto NAGATOMO,Japan,DEF
+528,Tsuyoshi WATANABE,Japan,DEF
+529,Ayumu SEKO,Japan,DEF
+530,Hiroki ITŌ,Japan,DEF
+531,Takehiro TOMIYASU,Japan,DEF
+532,Junnosuke SUZUKI,Japan,DEF
+533,Wataru ENDO,Japan,MF
+534,Ao TANAKA,Japan,MF
+535,Takefusa KUBO,Japan,MF
+536,Ritsu DŌAN,Japan,MF
+537,Daizen MAEDA,Japan,MF
+538,Keito NAKAMURA,Japan,MF
+539,Junya ITŌ,Japan,MF
+540,Daichi KAMADA,Japan,MF
+541,Yuito SUZUKI,Japan,MF
+542,Kaishū SANO,Japan,MF
+543,Keisuke GOTŌ,Japan,FWD
+544,Ayase UEDA,Japan,FWD
+545,Kōki OGAWA,Japan,FWD
+546,Kento SHIOGAI,Japan,FWD
+547,Bart VERBRUGGEN,Netherlands,GK
+548,Robin ROEFS,Netherlands,GK
+549,Mark FLEKKEN,Netherlands,GK
+550,Lutsharel GEERTRUIDA,Netherlands,DEF
+551,Virgil van DIJK,Netherlands,DEF
+552,Nathan AKÉ,Netherlands,DEF
+553,Jan Paul van HECKE,Netherlands,DEF
+554,Mats WIEFFER,Netherlands,DEF
+555,Micky van de VEN,Netherlands,DEF
+556,Denzel DUMFRIES,Netherlands,DEF
+557,Jorrel HATO,Netherlands,DEF
+558,Marten de ROON,Netherlands,MF
+559,Justin KLUIVERT,Netherlands,MF
+560,Ryan GRAVENBERCH,Netherlands,MF
+561,Tijjani REIJNDERS,Netherlands,MF
+562,Guus TIL,Netherlands,MF
+563,Teun KOOPMEINERS,Netherlands,MF
+564,Frenkie de JONG,Netherlands,MF
+565,Quinten TIMBER,Netherlands,MF
+566,Wout WEGHORST,Netherlands,FWD
+567,Memphis DEPAY,Netherlands,FWD
+568,Cody GAKPO,Netherlands,FWD
+569,Noa LANG,Netherlands,FWD
+570,Donyell MALEN,Netherlands,FWD
+571,Brian BROBBEY,Netherlands,FWD
+572,Crysencio SUMMERVILLE,Netherlands,FWD
+573,Jacob WIDELL ZETTERSTRÖM,Sweden,GK
+574,Viktor JOHANSSON,Sweden,GK
+575,Kristoffer NORDFELDT,Sweden,GK
+576,Gustaf LAGERBIELKE,Sweden,DEF
+577,Victor LINDELÖF,Sweden,DEF
+578,Isak HIEN,Sweden,DEF
+579,Gabriel GUDMUNDSSON,Sweden,DEF
+580,Herman JOHANSSON,Sweden,DEF
+581,Daniel SVENSSON,Sweden,DEF
+582,Hjalmar EKDAL,Sweden,DEF
+583,Carl STARFELT,Sweden,DEF
+584,Eric SMITH,Sweden,DEF
+585,Alexander BERNHARDSSON,Sweden,DEF
+586,Elliot STROUD,Sweden,DEF
+587,Lucas BERGVALL,Sweden,MF
+588,Benjamin NYGREN,Sweden,MF
+589,Ken SEMA,Sweden,MF
+590,Jesper KARLSTRÖM,Sweden,MF
+591,Yasin AYARI,Sweden,MF
+592,Mattias SVANBERG,Sweden,MF
+593,Besfort ZENELI,Sweden,MF
+594,Alexander ISAK,Sweden,FWD
+595,Anthony ELANGA,Sweden,FWD
+596,Viktor GYÖKERES,Sweden,FWD
+597,Gustaf NILSSON,Sweden,FWD
+598,Taha ALI,Sweden,FWD
+599,Mouhib CHAMAKH,Tunisia,GK
+600,Aymen DAHMEN,Tunisia,GK
+601,Sabri BEN HESSEN,Tunisia,GK
+602,Ali ABDI,Tunisia,DEF
+603,Montassar TALBI,Tunisia,DEF
+604,Omar REKIK,Tunisia,DEF
+605,Adem AROUS,Tunisia,DEF
+606,Dylan BRONN,Tunisia,DEF
+607,Mortadha BEN OUANES,Tunisia,DEF
+608,Yan VALERY,Tunisia,DEF
+609,Mohamed Amine BEN HAMIDA,Tunisia,DEF
+610,Moutaz NEFFATI,Tunisia,DEF
+611,Raed CHIKHAOUI,Tunisia,DEF
+612,Hannibal MEJBRI,Tunisia,MF
+613,Ismaël GHARBI,Tunisia,MF
+614,Rani KHEDIRA,Tunisia,MF
+615,Khalil AYARI,Tunisia,MF
+616,Hadj MAHMOUD,Tunisia,MF
+617,Ellyes SKHIRI,Tunisia,MF
+618,Anis BEN SLIMANE,Tunisia,MF
+619,Sebastian TOUNEKTI,Tunisia,MF
+620,Elias ACHOURI,Tunisia,FWD
+621,Elias SAAD,Tunisia,FWD
+622,Hazem MASTOURI,Tunisia,FWD
+623,Rayan ELLOUMI,Tunisia,FWD
+624,Firas CHAOUAT,Tunisia,FWD
+625,Thibaut COURTOIS,Belgium,GK
+626,Senne LAMMENS,Belgium,GK
+627,Mike PENDERS,Belgium,GK
+628,Zeno DEBAST,Belgium,DEF
+629,Arthur THEATE,Belgium,DEF
+630,Brandon MECHELE,Belgium,DEF
+631,Maxim DE CUYPER,Belgium,DEF
+632,Thomas MEUNIER,Belgium,DEF
+633,Koni DE WINTER,Belgium,DEF
+634,Joaquin SEYS,Belgium,DEF
+635,Timothy CASTAGNE,Belgium,DEF
+636,Nathan NGOY,Belgium,DEF
+637,Axel WITSEL,Belgium,MF
+638,Kevin DE BRUYNE,Belgium,MF
+639,Youri TIELEMANS,Belgium,MF
+640,Diego MOREIRA,Belgium,MF
+641,Hans VANAKEN,Belgium,MF
+642,Alexis SAELEMAEKERS,Belgium,MF
+643,Nicolas RASKIN,Belgium,MF
+644,Amadou ONANA,Belgium,MF
+645,Romelu LUKAKU,Belgium,FWD
+646,Leandro TROSSARD,Belgium,FWD
+647,Jérémy DOKU,Belgium,FWD
+648,Dodi LUKÉBAKIO,Belgium,FWD
+649,Charles DE KETELAERE,Belgium,FWD
+650,Matias FERNANDEZ-PARDO,Belgium,FWD
+651,Mohamed El SHENAWY,Egypt,GK
+652,El Mahdy SOLIMAN,Egypt,GK
+653,Mostafa SHOBEIR,Egypt,GK
+654,Mohamed ALAA,Egypt,GK
+655,Yasser IBRAHIM,Egypt,DEF
+656,Mohamed HANY,Egypt,DEF
+657,Hossam ABDELMAGUID,Egypt,DEF
+658,Ramy RABIA,Egypt,DEF
+659,Mohamed ABDELMONEM,Egypt,DEF
+660,Ahmed FATOUH,Egypt,DEF
+661,Karim HAFEZ,Egypt,DEF
+662,Tarek ALAA,Egypt,DEF
+663,Emam ASHOUR,Egypt,MF
+664,Mostafa ZIKO,Egypt,MF
+665,Hamdy FATHY,Egypt,MF
+666,Mohanad LASHEEN,Egypt,MF
+667,Nabil EMAD,Egypt,MF
+668,Marwan ATTIA,Egypt,MF
+669,Mahmoud SABER,Egypt,MF
+670,TRÉZÉGUET,Egypt,FWD
+671,Hamza ABDELKARIM,Egypt,FWD
+672,Mohamed SALAH,Egypt,FWD
+673,Haissem HASSAN,Egypt,FWD
+674,Ibrahim ADEL,Egypt,FWD
+675,Omar MARMOUSH,Egypt,FWD
+676,ZIZO,Egypt,FWD
+677,Alireza BEIRANVAND,Iran,GK
+678,Payam NIAZMAND,Iran,GK
+679,Hossein HOSSEINI,Iran,GK
+680,Saleh HARDANI,Iran,DEF
+681,Ehsan HAJSAFI,Iran,DEF
+682,Shojae KHALILZADEH,Iran,DEF
+683,Milad MOHAMMADI,Iran,DEF
+684,Hossein KANAANIZADEGAN,Iran,DEF
+685,Aria YOUSEFI,Iran,DEF
+686,Ali NEMATI,Iran,DEF
+687,Ramin REZAEIAN,Iran,DEF
+688,Danial EIRI,Iran,DEF
+689,Saeid EZATOLAHI,Iran,MF
+690,Alireza JAHANBAKHSH,Iran,MF
+691,Mohammad MOHEBI,Iran,MF
+692,Saman GHODDOS,Iran,MF
+693,Rouzbeh CHESHMI,Iran,MF
+694,Mehdi TORABI,Iran,MF
+695,Mohammad GHORBANI,Iran,MF
+696,Amirmohammad RAZZAGHINIA,Iran,MF
+697,Mehdi TAREMI,Iran,FWD
+698,Mehdi GHAYEDI,Iran,FWD
+699,Ali ALIPOUR,Iran,FWD
+700,Amirhossein HOSSEINZADEH,Iran,FWD
+701,Shahriyar MOGHANLOU,Iran,FWD
+702,Dennis ECKERT,Iran,FWD
+703,Max CROCOMBE,New Zealand,GK
+704,Alex PAULSEN,New Zealand,GK
+705,Michael WOUD,New Zealand,GK
+706,Tim PAYNE,New Zealand,DEF
+707,Francis DE VRIES,New Zealand,DEF
+708,Tyler BINDON,New Zealand,DEF
+709,Michael BOXALL,New Zealand,DEF
+710,Liberato CACACE,New Zealand,DEF
+711,Nando PIJNAKER,New Zealand,DEF
+712,Finn SURMAN,New Zealand,DEF
+713,Callan ELLIOT,New Zealand,DEF
+714,Tommy SMITH,New Zealand,DEF
+715,Joe BELL,New Zealand,MF
+716,Matthew GARBETT,New Zealand,MF
+717,Marko STAMENIĆ,New Zealand,MF
+718,Sarpreet SINGH,New Zealand,MF
+719,Elijah JUST,New Zealand,MF
+720,Alex RUFER,New Zealand,MF
+721,Ben OLD,New Zealand,MF
+722,Callum MCCOWATT,New Zealand,MF
+723,Ryan THOMAS,New Zealand,MF
+724,Lachlan BAYLISS,New Zealand,MF
+725,Chris WOOD,New Zealand,FWD
+726,Kosta BARBAROUSES,New Zealand,FWD
+727,Ben WAINE,New Zealand,FWD
+728,Jesse RANDALL,New Zealand,FWD
+729,VOZINHA,Cape Verde,GK
+730,Márcio ROSA,Cape Verde,GK
+731,CJ DOS SANTOS,Cape Verde,GK
+732,STOPIRA,Cape Verde,DEF
+733,DINEY,Cape Verde,DEF
+734,Roberto LOPES,Cape Verde,DEF
+735,Logan COSTA,Cape Verde,DEF
+736,Sidny LOPES CABRAL,Cape Verde,DEF
+737,Steven MOREIRA,Cape Verde,DEF
+738,Wagner PINA,Cape Verde,DEF
+739,Kelvin PIRES,Cape Verde,DEF
+740,Kevin PINA,Cape Verde,MF
+741,Jovane CABRAL,Cape Verde,MF
+742,JOÃO PAULO,Cape Verde,MF
+743,Jamiro MONTEIRO,Cape Verde,MF
+744,Garry RODRIGUES,Cape Verde,MF
+745,Deroy DUARTE,Cape Verde,MF
+746,Laros DUARTE,Cape Verde,MF
+747,Yannick SEMEDO,Cape Verde,MF
+748,Willy SEMEDO,Cape Verde,MF
+749,Telmo ARCANJO,Cape Verde,MF
+750,Nuno DA COSTA,Cape Verde,MF
+751,Hélio VARELA,Cape Verde,MF
+752,Gilson BENCHIMOL,Cape Verde,FWD
+753,Dailon LIVRAMENTO,Cape Verde,FWD
+754,Ryan MENDES,Cape Verde,FWD
+755,Nawaf AL-AQIDI,Saudi Arabia,GK
+756,Mohammed AL-OWAIS,Saudi Arabia,GK
+757,Ahmed AL-KASSAR,Saudi Arabia,GK
+758,Ali MAJRASHI,Saudi Arabia,DEF
+759,Ali LAJAMI,Saudi Arabia,DEF
+760,Abdulelah AL-AMRI,Saudi Arabia,DEF
+761,Hassan AL-TAMBAKTI,Saudi Arabia,DEF
+762,Saud ABDULHAMID,Saudi Arabia,DEF
+763,Nawaf BOUSHAL,Saudi Arabia,DEF
+764,Hassan KADESH,Saudi Arabia,DEF
+765,Moteb AL-HARBI,Saudi Arabia,DEF
+766,Jehad THAKRI,Saudi Arabia,DEF
+767,Mohammed ABU AL-SHAMAT,Saudi Arabia,DEF
+768,Nasser AL-DAWSARI,Saudi Arabia,MF
+769,Musab AL-JUWAYR,Saudi Arabia,MF
+770,Abdullah AL-KHAIBARI,Saudi Arabia,MF
+771,Ziyad AL-JOHANI,Saudi Arabia,MF
+772,Alaa AL-HEJJI,Saudi Arabia,MF
+773,Mohamed KANNO,Saudi Arabia,MF
+774,Ayman YAHYA,Saudi Arabia,FWD
+775,Firas AL-BURAIKAN,Saudi Arabia,FWD
+776,Salem AL-DAWSARI,Saudi Arabia,FWD
+777,Saleh AL-SHEHRI,Saudi Arabia,FWD
+778,Khalid AL-GHANNAM,Saudi Arabia,FWD
+779,Abdullah AL-HAMDAN,Saudi Arabia,FWD
+780,Sultan MANDASH,Saudi Arabia,FWD
+781,David RAYA,Spain,GK
+782,Joan GARCIA,Spain,GK
+783,Unai SIMÓN,Spain,GK
+784,Marc PUBILL,Spain,DEF
+785,Álex GRIMALDO,Spain,DEF
+786,Eric GARCÍA,Spain,DEF
+787,Marcos LLORENTE,Spain,DEF
+788,Pedro PORRO,Spain,DEF
+789,Aymeric LAPORTE,Spain,DEF
+790,Pau CUBARSÍ,Spain,DEF
+791,Marc CUCURELLA,Spain,DEF
+792,Mikel MERINO,Spain,MF
+793,Fabián RUIZ,Spain,MF
+794,GAVI,Spain,MF
+795,Álex BAENA,Spain,MF
+796,RODRI,Spain,MF
+797,Martín ZUBIMENDI,Spain,MF
+798,PEDRI,Spain,MF
+799,Ferran TORRES,Spain,FWD
+800,Dani OLMO,Spain,FWD
+801,Yéremy PINO,Spain,FWD
+802,Nico WILLIAMS,Spain,FWD
+803,Lamine YAMAL,Spain,FWD
+804,Mikel OYARZABAL,Spain,FWD
+805,Víctor MUÑOZ,Spain,FWD
+806,Borja IGLESIAS,Spain,FWD
+807,Sergio ROCHET,Uruguay,GK
+808,Santiago MELE,Uruguay,GK
+809,Fernando MUSLERA,Uruguay,GK
+810,José GIMÉNEZ,Uruguay,DEF
+811,Sebastián CÁCERES,Uruguay,DEF
+812,Ronald ARAÚJO,Uruguay,DEF
+813,Guillermo VARELA,Uruguay,DEF
+814,Mathías OLIVERA,Uruguay,DEF
+815,Matías VIÑA,Uruguay,DEF
+816,Santiago BUENO,Uruguay,DEF
+817,Manuel UGARTE,Uruguay,MF
+818,Rodrigo BENTANCUR,Uruguay,MF
+819,Nicolás de la CRUZ,Uruguay,MF
+820,Federico VALVERDE,Uruguay,MF
+821,Giorgian de ARRASCAETA,Uruguay,MF
+822,Agustín CANOBBIO,Uruguay,MF
+823,Emiliano MARTÍNEZ,Uruguay,MF
+824,Maximiliano ARAÚJO,Uruguay,MF
+825,Joaquín PIQUEREZ,Uruguay,MF
+826,Juan Manuel SANABRIA,Uruguay,MF
+827,Rodrigo ZALAZAR,Uruguay,MF
+828,Darwin NÚÑEZ,Uruguay,FWD
+829,Facundo PELLISTRI,Uruguay,FWD
+830,Brian RODRÍGUEZ,Uruguay,FWD
+831,Rodrigo AGUIRRE,Uruguay,FWD
+832,Federico VIÑAS,Uruguay,FWD
+833,Brice SAMBA,France,GK
+834,Mike MAIGNAN,France,GK
+835,Robin RISSER,France,GK
+836,Malo GUSTO,France,DEF
+837,Lucas DIGNE,France,DEF
+838,Dayot UPAMECANO,France,DEF
+839,Jules KOUNDÉ,France,DEF
+840,Ibrahima KONATÉ,France,DEF
+841,William SALIBA,France,DEF
+842,Théo HERNANDEZ,France,DEF
+843,Lucas HERNANDEZ,France,DEF
+844,Maxence LACROIX,France,DEF
+845,Manu KONÉ,France,MF
+846,Aurélien TCHOUAMÉNI,France,MF
+847,N'Golo KANTÉ,France,MF
+848,Adrien RABIOT,France,MF
+849,Warren ZAÏRE-EMERY,France,MF
+850,Rayan CHERKI,France,MF
+851,Maghnes AKLIOUCHE,France,MF
+852,Ousmane DEMBÉLÉ,France,FWD
+853,Marcus THURAM,France,FWD
+854,Kylian MBAPPÉ,France,FWD
+855,Michael OLISE,France,FWD
+856,Bradley BARCOLA,France,FWD
+857,Désiré DOUÉ,France,FWD
+858,Jean-Philippe MATETA,France,FWD
+859,Fahad TALIB,Iraq,GK
+860,Jalal HASSAN,Iraq,GK
+861,Ahmed BASIL,Iraq,GK
+862,Rebin SULAKA,Iraq,DEF
+863,Hussein ALI,Iraq,DEF
+864,Zaid TAHSEEN,Iraq,DEF
+865,Akam HASHIM,Iraq,DEF
+866,Manaf YOUNIS,Iraq,DEF
+867,Ahmed MAKNZI,Iraq,DEF
+868,Merchas DOSKI,Iraq,DEF
+869,Mustafa SAADOON,Iraq,DEF
+870,Frans PUTROS,Iraq,DEF
+871,Youssef AMYN,Iraq,MF
+872,Ibrahim BAYESH,Iraq,MF
+873,Zidane IQBAL,Iraq,MF
+874,Amir AL-AMMARI,Iraq,MF
+875,Kevin YAKOB,Iraq,MF
+876,Aimar SHER,Iraq,MF
+877,Zaid ISMAIL,Iraq,MF
+878,Ali AL-HAMADI,Iraq,FWD
+879,Mohanad ALI,Iraq,FWD
+880,Ahmed QASEM,Iraq,FWD
+881,Ali YOUSIF,Iraq,FWD
+882,Ali JASIM,Iraq,FWD
+883,Aymen HUSSEIN,Iraq,FWD
+884,Marko FARJI,Iraq,FWD
+885,Ørjan NYLAND,Norway,GK
+886,Sander TANGVIK,Norway,GK
+887,Egil SELVIK,Norway,GK
+888,Kristoffer AJER,Norway,DEF
+889,Leo ØSTIGÅRD,Norway,DEF
+890,David MØLLER WOLFE,Norway,DEF
+891,Fredrik André BJØRKAN,Norway,DEF
+892,Marcus Holmgren PEDERSEN,Norway,DEF
+893,Torbjørn HEGGEM,Norway,DEF
+894,Sondre LANGÅS,Norway,DEF
+895,Henrik FALCHENER,Norway,DEF
+896,Morten THORSBY,Norway,MF
+897,Patrick BERG,Norway,MF
+898,Sander BERGE,Norway,MF
+899,Martin ØDEGAARD,Norway,MF
+900,Fredrik AURSNES,Norway,MF
+901,Kristian THORSTVEDT,Norway,MF
+902,Thelo AASGAARD,Norway,MF
+903,Andreas SCHJELDERUP,Norway,MF
+904,Oscar BOBB,Norway,MF
+905,Jens Petter HAUGE,Norway,MF
+906,Alexander SØRLOTH,Norway,FWD
+907,Erling HAALAND,Norway,FWD
+908,Jørgen STRAND LARSEN,Norway,FWD
+909,Antonio NUSA,Norway,FWD
+910,Julian RYERSON,Norway,FWD
+911,Yehvann DIOUF,Senegal,GK
+912,Édouard MENDY,Senegal,GK
+913,Mory DIAW,Senegal,GK
+914,Mamadou SARR,Senegal,DEF
+915,Kalidou KOULIBALY,Senegal,DEF
+916,Abdoulaye SECK,Senegal,DEF
+917,Ismail JAKOBS,Senegal,DEF
+918,Krépin DIATTA,Senegal,DEF
+919,Moussa NIAKHATÉ,Senegal,DEF
+920,Antoine MENDY,Senegal,DEF
+921,El Hadji Malick DIOUF,Senegal,DEF
+922,Idrissa GUEYE,Senegal,MF
+923,Pathé CISS,Senegal,MF
+924,Lamine CAMARA,Senegal,MF
+925,Pape Matar SARR,Senegal,MF
+926,Habib DIARRA,Senegal,MF
+927,Bara SAPOKO NDIAYE,Senegal,MF
+928,Pape GUEYE,Senegal,MF
+929,Assane DIAO,Senegal,FWD
+930,Bamba DIENG,Senegal,FWD
+931,Sadio MANÉ,Senegal,FWD
+932,Nicolas JACKSON,Senegal,FWD
+933,Cherif NDIAYE,Senegal,FWD
+934,Iliman NDIAYE,Senegal,FWD
+935,Ismaïla SARR,Senegal,FWD
+936,Ibrahim MBAYE,Senegal,FWD
+937,Melvin MASTIL,Algeria,GK
+938,Oussama BENBOT,Algeria,GK
+939,Luca ZIDANE,Algeria,GK
+940,Aïssa MANDI,Algeria,DEF
+941,Achref ABADA,Algeria,DEF
+942,Mohamed Amine TOUGAI,Algeria,DEF
+943,Zineddine BELAÏD,Algeria,DEF
+944,Jaouen HADJAM,Algeria,DEF
+945,Rayan AÏT-NOURI,Algeria,DEF
+946,Rafik BELGHALI,Algeria,DEF
+947,Ramy BENSEBAINI,Algeria,DEF
+948,Samir CHERGUI,Algeria,DEF
+949,Ramiz ZERROUKI,Algeria,MF
+950,Houssem AOUAR,Algeria,MF
+951,Farès CHAÏBI,Algeria,MF
+952,Hicham BOUDAOUI,Algeria,MF
+953,Nabil BENTALEB,Algeria,MF
+954,Ibrahim MAZA,Algeria,MF
+955,Yacine TITRAOUI,Algeria,MF
+956,Riyad MAHREZ,Algeria,FWD
+957,Amine GOUIRI,Algeria,FWD
+958,Anis HADJ MOUSSA,Algeria,FWD
+959,Nadhir BENBOUALI,Algeria,FWD
+960,Mohamed AMOURA,Algeria,FWD
+961,Adil BOULBINA,Algeria,FWD
+962,Farès GHEDJEMIS,Algeria,FWD
+963,Juan MUSSO,Argentina,GK
+964,Gerónimo RULLI,Argentina,GK
+965,Emiliano MARTÍNEZ,Argentina,GK
+966,Nicolás TAGLIAFICO,Argentina,DEF
+967,Gonzalo MONTIEL,Argentina,DEF
+968,Lisandro MARTÍNEZ,Argentina,DEF
+969,Cristian ROMERO,Argentina,DEF
+970,Nicolás OTAMENDI,Argentina,DEF
+971,Facundo MEDINA,Argentina,DEF
+972,Nahuel MOLINA,Argentina,DEF
+973,Leandro PAREDES,Argentina,MF
+974,Rodrigo DE PAUL,Argentina,MF
+975,Valentín BARCO,Argentina,MF
+976,Giovani LO CELSO,Argentina,MF
+977,Exequiel PALACIOS,Argentina,MF
+978,Nicolás GONZÁLEZ,Argentina,MF
+979,Alexis MAC ALLISTER,Argentina,MF
+980,Enzo FERNÁNDEZ,Argentina,MF
+981,Julián ALVAREZ,Argentina,FWD
+982,Lionel MESSI,Argentina,FWD
+983,Thiago ALMADA,Argentina,FWD
+984,Giuliano SIMEONE,Argentina,FWD
+985,Nico PAZ,Argentina,FWD
+986,José Manuel LÓPEZ,Argentina,FWD
+987,Lautaro MARTÍNEZ,Argentina,FWD
+988,Alexander SCHLAGER,Austria,GK
+989,Florian WIEGELE,Austria,GK
+990,Patrick PENTZ,Austria,GK
+991,David AFFENGRUBER,Austria,DEF
+992,Kevin DANSO,Austria,DEF
+993,Stefan POSCH,Austria,DEF
+994,David ALABA,Austria,DEF
+995,Philipp LIENHART,Austria,DEF
+996,Phillipp MWENE,Austria,DEF
+997,Marco FRIEDL,Austria,DEF
+998,Michael SVOBODA,Austria,DEF
+999,Xaver SCHLAGER,Austria,MF
+1000,Nicolas SEIWALD,Austria,MF
+1001,Marcel SABITZER,Austria,MF
+1002,Florian GRILLITSCH,Austria,MF
+1003,Carney CHUKWUEMEKA,Austria,MF
+1004,Romano SCHMID,Austria,MF
+1005,Konrad LAIMER,Austria,MF
+1006,Alexander PRASS,Austria,MF
+1007,Paul WANNER,Austria,MF
+1008,Alessandro SCHÖPF,Austria,MF
+1009,Marko ARNAUTOVIĆ,Austria,FWD
+1010,Michael GREGORITSCH,Austria,FWD
+1011,Saša KALAJDŽIĆ,Austria,FWD
+1012,Patrick WIMMER,Austria,FWD
+1013,Yazeed ABULAILA,Jordan,GK
+1014,Nour BANI ATTIAH,Jordan,GK
+1015,Abdallah AL-FAKHOURI,Jordan,GK
+1016,Mohammad ABU HASHISH,Jordan,DEF
+1017,Abdallah NASIB,Jordan,DEF
+1018,Husam ABU DAHAB,Jordan,DEF
+1019,Yazan AL-ARAB,Jordan,DEF
+1020,Mo ABUALNADI,Jordan,DEF
+1021,Salim OBAID,Jordan,DEF
+1022,Saed AL-ROSAN,Jordan,DEF
+1023,Ihsan HADDAD,Jordan,DEF
+1024,Anas BADAWI,Jordan,DEF
+1025,Amer JAMOUS,Jordan,MF
+1026,Noor AL-RAWABDEH,Jordan,MF
+1027,Rajaei AYED,Jordan,MF
+1028,Ibrahim SADEH,Jordan,MF
+1029,Mohannad ABU TAHA,Jordan,MF
+1030,Nizar AL-RASHDAN,Jordan,MF
+1031,Mohammad AL-DAWOUD,Jordan,MF
+1032,Mohammad ABU ZRAYQ,Jordan,FWD
+1033,Ali OLWAN,Jordan,FWD
+1034,Musa AL-TAAMARI,Jordan,FWD
+1035,Odeh AL-FAKHOURI,Jordan,FWD
+1036,Mahmoud AL-MARDI,Jordan,FWD
+1037,Ali AZAIZEH,Jordan,FWD
+1038,David OSPINA,Colombia,GK
+1039,Camilo VARGAS,Colombia,GK
+1040,Álvaro MONTERO,Colombia,GK
+1041,Daniel MUÑOZ,Colombia,DEF
+1042,Jhon LUCUMÍ,Colombia,DEF
+1043,Santiago ARIAS,Colombia,DEF
+1044,Yerry MINA,Colombia,DEF
+1045,Gustavo PUERTA,Colombia,DEF
+1046,Johan MOJICA,Colombia,DEF
+1047,Willer DITTA,Colombia,DEF
+1048,Deiver MACHADO,Colombia,DEF
+1049,Davinson SÁNCHEZ,Colombia,DEF
+1050,Kevin CASTAÑO,Colombia,MF
+1051,Richard RÍOS,Colombia,MF
+1052,Jorge CARRASCAL,Colombia,MF
+1053,James RODRÍGUEZ,Colombia,MF
+1054,Jhon ARIAS,Colombia,MF
+1055,Juan PORTILLA,Colombia,MF
+1056,Jefferson LERMA,Colombia,MF
+1057,Juan Fernando QUINTERO,Colombia,MF
+1058,Luis DÍAZ,Colombia,FWD
+1059,Jhon CÓRDOBA,Colombia,FWD
+1060,Cucho HERNÁNDEZ,Colombia,FWD
+1061,Jaminton CAMPAZ,Colombia,FWD
+1062,Luis SUÁREZ,Colombia,FWD
+1063,Andrés GÓMEZ,Colombia,FWD
+1064,Lionel MPASI,DR Congo,GK
+1065,Timothy FAYULU,DR Congo,GK
+1066,Matthieu EPOLO,DR Congo,GK
+1067,Aaron WAN-BISSAKA,DR Congo,DEF
+1068,Steve KAPUADI,DR Congo,DEF
+1069,Axel TUANZEBE,DR Congo,DEF
+1070,Dylan BATUBINSIKA,DR Congo,DEF
+1071,Joris KAYEMBE,DR Congo,DEF
+1072,Chancel MBEMBA,DR Congo,DEF
+1073,Gédéon KALULU,DR Congo,DEF
+1074,Arthur MASUAKU,DR Congo,DEF
+1075,Ngal'ayel MUKAU,DR Congo,MF
+1076,Nathanaël MBUKU,DR Congo,MF
+1077,Samuel MOUTOUSSAMY,DR Congo,MF
+1078,Théo BONGONDA,DR Congo,MF
+1079,Noah SADIKI,DR Congo,MF
+1080,Aaron TSHIBOLA,DR Congo,MF
+1081,Charles PICKEL,DR Congo,MF
+1082,Edo KAYEMBE,DR Congo,MF
+1083,Brian CIPENGA,DR Congo,FWD
+1084,Gaël KAKUTA,DR Congo,FWD
+1085,Meschak ELIA,DR Congo,FWD
+1086,Cédric BAKAMBU,DR Congo,FWD
+1087,Fiston MAYELE,DR Congo,FWD
+1088,Yoane WISSA,DR Congo,FWD
+1089,Simon BANZA,DR Congo,FWD
+1090,Diogo COSTA,Portugal,GK
+1091,José SÁ,Portugal,GK
+1092,Rui SILVA,Portugal,GK
+1093,Nélson SEMEDO,Portugal,DEF
+1094,Rúben DIAS,Portugal,DEF
+1095,Tomás ARAÚJO,Portugal,DEF
+1096,Diogo DALOT,Portugal,DEF
+1097,Renato VEIGA,Portugal,DEF
+1098,Gonçalo INÁCIO,Portugal,DEF
+1099,João CANCELO,Portugal,DEF
+1100,Samú COSTA,Portugal,DEF
+1101,Nuno MENDES,Portugal,DEF
+1102,Matheus NUNES,Portugal,MF
+1103,Bruno FERNANDES,Portugal,MF
+1104,Bernardo SILVA,Portugal,MF
+1105,João NEVES,Portugal,MF
+1106,Rúben NEVES,Portugal,MF
+1107,VITINHA,Portugal,MF
+1108,Cristiano RONALDO,Portugal,FWD
+1109,Gonçalo RAMOS,Portugal,FWD
+1110,João FÉLIX,Portugal,FWD
+1111,Francisco TRINCÃO,Portugal,FWD
+1112,Rafael LEÃO,Portugal,FWD
+1113,Pedro NETO,Portugal,FWD
+1114,Gonçalo GUEDES,Portugal,FWD
+1115,Francisco CONCEIÇÃO,Portugal,FWD
+1116,Utkir YUSUPOV,Uzbekistan,GK
+1117,Abduvohid NEMATOV,Uzbekistan,GK
+1118,Botirali ERGASHEV,Uzbekistan,GK
+1119,Abdukodir KHUSANOV,Uzbekistan,DEF
+1120,Khojiakbar ALIJONOV,Uzbekistan,DEF
+1121,Farrukh SAYFIEV,Uzbekistan,DEF
+1122,Rustam ASHURMATOV,Uzbekistan,DEF
+1123,Sherzod NASRULLAEV,Uzbekistan,DEF
+1124,Umar ESHMURODOV,Uzbekistan,DEF
+1125,Abdulla ABDULLAEV,Uzbekistan,DEF
+1126,Bekhruz KARIMOV,Uzbekistan,DEF
+1127,Avazbek ULMASALIEV,Uzbekistan,DEF
+1128,Jakhongir UROZOV,Uzbekistan,DEF
+1129,Akmal MOZGOVOY,Uzbekistan,MF
+1130,Otabek SHUKUROV,Uzbekistan,MF
+1131,Jamshid ISKANDEROV,Uzbekistan,MF
+1132,Odiljon HAMROBEKOV,Uzbekistan,MF
+1133,Jaloliddin MASHARIPOV,Uzbekistan,MF
+1134,Oston URUNOV,Uzbekistan,MF
+1135,Dostonbek KHAMDAMOV,Uzbekistan,MF
+1136,Azizjon GANIEV,Uzbekistan,MF
+1137,Abbosbek FAYZULLAEV,Uzbekistan,MF
+1138,Sherzod ESANOV,Uzbekistan,MF
+1139,Eldor SHOMURODOV,Uzbekistan,FWD
+1140,Azizbek AMONOV,Uzbekistan,FWD
+1141,Igor SERGEEV,Uzbekistan,FWD
+1142,Dominik LIVAKOVIĆ,Croatia,GK
+1143,Ivor PANDUR,Croatia,GK
+1144,Dominik KOTARSKI,Croatia,GK
+1145,Josip STANIŠIĆ,Croatia,DEF
+1146,Marin PONGRAČIĆ,Croatia,DEF
+1147,Joško GVARDIOL,Croatia,DEF
+1148,Duje ĆALETA-CAR,Croatia,DEF
+1149,Josip ŠUTALO,Croatia,DEF
+1150,Kristijan JAKIĆ,Croatia,DEF
+1151,Luka VUŠKOVIĆ,Croatia,DEF
+1152,Martin ERLIĆ,Croatia,DEF
+1153,Nikola MORO,Croatia,MF
+1154,Mateo KOVAČIĆ,Croatia,MF
+1155,Luka MODRIĆ,Croatia,MF
+1156,Nikola VLAŠIĆ,Croatia,MF
+1157,Mario PAŠALIĆ,Croatia,MF
+1158,Martin BATURINA,Croatia,MF
+1159,Petar SUČIĆ,Croatia,MF
+1160,Toni FRUK,Croatia,MF
+1161,Luka SUČIĆ,Croatia,MF
+1162,Andrej KRAMARIĆ,Croatia,FWD
+1163,Ante BUDIMIR,Croatia,FWD
+1164,Ivan PERIŠIĆ,Croatia,FWD
+1165,Igor MATANOVIĆ,Croatia,FWD
+1166,Marco PAŠALIĆ,Croatia,FWD
+1167,Petar MUSA,Croatia,FWD
+1168,Jordan PICKFORD,England,GK
+1169,Dean HENDERSON,England,GK
+1170,James TRAFFORD,England,GK
+1171,Ezri KONSA,England,DEF
+1172,Nico O'REILLY,England,DEF
+1173,John STONES,England,DEF
+1174,Marc GUÉHI,England,DEF
+1175,Tino LIVRAMENTO,England,DEF
+1176,Dan BURN,England,DEF
+1177,Reece JAMES,England,DEF
+1178,Djed SPENCE,England,DEF
+1179,Jarell QUANSAH,England,DEF
+1180,Declan RICE,England,MF
+1181,Elliot ANDERSON,England,MF
+1182,Jude BELLINGHAM,England,MF
+1183,Jordan HENDERSON,England,MF
+1184,Kobbie MAINOO,England,MF
+1185,Morgan ROGERS,England,MF
+1186,Eberechi EZE,England,MF
+1187,Bukayo SAKA,England,FWD
+1188,Harry KANE,England,FWD
+1189,Marcus RASHFORD,England,FWD
+1190,Anthony GORDON,England,FWD
+1191,Ollie WATKINS,England,FWD
+1192,Noni MADUEKE,England,FWD
+1193,Ivan TONEY,England,FWD
+1194,Lawrence ATI-ZIGI,Ghana,GK
+1195,Joseph ANANG,Ghana,GK
+1196,Benjamin ASARE,Ghana,GK
+1197,Alidu SEIDU,Ghana,DEF
+1198,Jonas ADJETEY,Ghana,DEF
+1199,Abdul MUMIN,Ghana,DEF
+1200,Gideon MENSAH,Ghana,DEF
+1201,Abdul Rahman BABA,Ghana,DEF
+1202,Jerome OPOKU,Ghana,DEF
+1203,Kojo PEPRAH OPPONG,Ghana,DEF
+1204,Derrick LUCKASSEN,Ghana,DEF
+1205,Marvin SENAYA,Ghana,DEF
+1206,Caleb YIRENKYI,Ghana,MF
+1207,Thomas PARTEY,Ghana,MF
+1208,Kwasi SIBO,Ghana,MF
+1209,Antoine SEMENYO,Ghana,MF
+1210,Elisha OWUSU,Ghana,MF
+1211,Augustine BOAKYE,Ghana,MF
+1212,Abdul FATAWU,Ghana,FWD
+1213,Jordan AYEW,Ghana,FWD
+1214,Brandon THOMAS-ASANTE,Ghana,FWD
+1215,Christopher BONSU BAAH,Ghana,FWD
+1216,Iñaki WILLIAMS,Ghana,FWD
+1217,Kamaldeen SULEMANA,Ghana,FWD
+1218,Ernest NUAMAH,Ghana,FWD
+1219,Prince Kwabena ADU,Ghana,FWD
+1220,Luis MEJÍA,Panama,GK
+1221,César SAMUDIO,Panama,GK
+1222,Orlando MOSQUERA,Panama,GK
+1223,César BLACKMAN,Panama,DEF
+1224,José CÓRDOBA,Panama,DEF
+1225,Fidel ESCOBAR,Panama,DEF
+1226,Edgardo FARIÑA,Panama,DEF
+1227,Jiovany RAMOS,Panama,DEF
+1228,Carlos HARVEY,Panama,DEF
+1229,Eric DAVIS,Panama,DEF
+1230,Andrés ANDRADE,Panama,DEF
+1231,Michael Amir MURILLO,Panama,DEF
+1232,Roderick MILLER,Panama,DEF
+1233,Jorge GUTIÉRREZ,Panama,DEF
+1234,Cristian MARTÍNEZ,Panama,MF
+1235,José Luis RODRÍGUEZ,Panama,MF
+1236,Adalberto CARRASQUILLA,Panama,MF
+1237,Ismael DÍAZ,Panama,MF
+1238,Yoel BÁRCENAS,Panama,MF
+1239,Alberto QUINTERO,Panama,MF
+1240,Aníbal GODOY,Panama,MF
+1241,César YANIS,Panama,MF
+1242,Tomás RODRÍGUEZ,Panama,FWD
+1243,José FAJARDO,Panama,FWD
+1244,Cecilio WATERMAN,Panama,FWD
+1245,Azarias LONDOÑO,Panama,FWD

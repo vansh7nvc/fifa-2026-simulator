@@ -1,0 +1,1246 @@
+player_id,name,team,position,overall,attack,defense,goals_scored_tournament
+1,Matěj KOVÁŘ,Czech Republic,GK,94,18,94,0
+2,Jindřich STANĚK,Czech Republic,GK,89,17,94,0
+3,Lukáš HORNÍČEK,Czech Republic,GK,88,17,94,0
+4,David ZIMA,Czech Republic,DEF,86,51,94,0
+5,Tomáš HOLEŠ,Czech Republic,DEF,86,51,94,0
+6,Robin HRANÁČ,Czech Republic,DEF,90,54,94,0
+7,Vladimír COUFAL,Czech Republic,DEF,88,52,94,0
+8,Štěpán CHALOUPEK,Czech Republic,DEF,86,51,94,0
+9,Ladislav KREJČÍ,Czech Republic,DEF,84,50,92,0
+10,David JURÁSEK,Czech Republic,DEF,87,52,94,0
+11,Jaroslav ZELENÝ,Czech Republic,DEF,86,51,94,0
+12,David DOUDĚRA,Czech Republic,DEF,87,52,94,0
+13,Vladimír DARIDA,Czech Republic,MF,87,96,26,0
+14,Lukáš ČERV,Czech Republic,MF,89,96,26,0
+15,Lukáš PROVOD,Czech Republic,MF,84,96,25,0
+16,Michal SADÍLEK,Czech Republic,MF,91,96,27,0
+17,Tomáš SOUČEK,Czech Republic,MF,94,96,28,0
+18,Alexandr SOJKA,Czech Republic,MF,91,96,27,0
+19,Hugo SOCHŮREK,Czech Republic,MF,88,96,26,0
+20,Adam HLOŽEK,Czech Republic,FWD,90,96,27,0
+21,Patrik SCHICK,Czech Republic,FWD,84,96,25,0
+22,Jan KUCHTA,Czech Republic,FWD,83,95,24,0
+23,Mojmír CHYTIL,Czech Republic,FWD,90,96,27,0
+24,Pavel ŠULC,Czech Republic,FWD,86,96,25,0
+25,Tomáš CHORÝ,Czech Republic,FWD,93,96,27,0
+26,Denis VIŠINSKÝ,Czech Republic,FWD,89,96,26,0
+27,Raúl RANGEL,Mexico,GK,82,16,90,0
+28,Carlos ACEVEDO,Mexico,GK,81,16,89,0
+29,Guillermo OCHOA,Mexico,GK,79,15,86,0
+30,Jorge SÁNCHEZ,Mexico,DEF,80,48,88,0
+31,César MONTES,Mexico,DEF,86,51,94,0
+32,Edson ÁLVAREZ,Mexico,DEF,82,49,90,0
+33,Johan VÁSQUEZ,Mexico,DEF,86,51,94,0
+34,Israel REYES,Mexico,DEF,93,55,94,0
+35,Mateo CHÁVEZ,Mexico,DEF,82,49,90,0
+36,Jesús GALLARDO,Mexico,DEF,84,50,92,0
+37,Érik LIRA,Mexico,MF,85,96,25,0
+38,Luis ROMO,Mexico,MF,87,96,26,0
+39,Álvaro FIDALGO,Mexico,MF,83,95,24,0
+40,Orbelín PINEDA,Mexico,MF,84,96,25,0
+41,Obed VARGAS,Mexico,MF,81,93,24,0
+42,Gilberto MORA,Mexico,MF,81,93,24,0
+43,Luis CHÁVEZ,Mexico,MF,87,96,26,0
+44,Brian GUTIÉRREZ,Mexico,MF,89,96,26,0
+45,Raúl JIMÉNEZ,Mexico,FWD,84,96,25,0
+46,Alexis VEGA,Mexico,FWD,88,96,26,0
+47,Santiago GIMÉNEZ,Mexico,FWD,86,96,25,0
+48,Armando GONZÁLEZ,Mexico,FWD,83,95,24,0
+49,Julián QUIÑONES,Mexico,FWD,86,96,25,0
+50,César HUERTA,Mexico,FWD,89,96,26,0
+51,Guillermo MARTÍNEZ,Mexico,FWD,84,96,25,0
+52,Roberto ALVARADO,Mexico,FWD,89,96,26,0
+53,Ronwen WILLIAMS,South Africa,GK,78,15,85,0
+54,Sipho CHAINE,South Africa,GK,93,18,94,0
+55,Ricardo GOSS,South Africa,GK,81,16,89,0
+56,Thabang MATULUDI,South Africa,DEF,85,51,93,0
+57,Khulumani NDAMANE,South Africa,DEF,85,51,93,0
+58,Aubrey MODIBA,South Africa,DEF,88,52,94,0
+59,Mbekezeli MBOKAZI,South Africa,DEF,91,54,94,0
+60,Samukele KABINI,South Africa,DEF,87,52,94,0
+61,Nkosinathi SIBISI,South Africa,DEF,92,55,94,0
+62,Khuliso MUDAU,South Africa,DEF,81,48,89,0
+63,Ime OKON,South Africa,DEF,83,49,91,0
+64,Olwethu MAKHANYA,South Africa,DEF,88,52,94,0
+65,Bradley CROSS,South Africa,DEF,85,51,93,0
+66,Teboho MOKOENA,South Africa,MF,84,96,25,0
+67,Thalente MBATHA,South Africa,MF,87,96,26,0
+68,Themba ZWANE,South Africa,MF,89,96,26,0
+69,Sphephelo SITHOLE,South Africa,MF,86,96,25,0
+70,Jayden ADAMS,South Africa,MF,86,96,25,0
+71,Oswin APPOLLIS,South Africa,FWD,90,96,27,0
+72,Tshepang MOREMI,South Africa,FWD,93,96,27,0
+73,Lyle FOSTER,South Africa,FWD,88,96,26,0
+74,Relebohile MOFOKENG,South Africa,FWD,85,96,25,0
+75,Thapelo MASEKO,South Africa,FWD,88,96,26,0
+76,Iqraam RAYNERS,South Africa,FWD,82,94,24,0
+77,Evidence MAKGOPA,South Africa,FWD,90,96,27,0
+78,Kamogelo SEBELEBELE,South Africa,FWD,86,96,25,0
+79,Kim SEUNG-GYU,South Korea,GK,88,17,94,0
+80,Song BUM-KEUN,South Korea,GK,87,17,94,0
+81,Jo HYEON-WOO,South Korea,GK,83,16,91,0
+82,Lee HAN-BEOM,South Korea,DEF,86,51,94,0
+83,Kim MIN-JAE,South Korea,DEF,86,51,94,0
+84,Kim TAE-HYEON,South Korea,DEF,85,51,93,0
+85,Lee TAE-SEOK,South Korea,DEF,87,52,94,0
+86,Cho WI-JE,South Korea,DEF,89,53,94,0
+87,Kim MOON-HWAN,South Korea,DEF,90,54,94,0
+88,Park JIN-SEOB,South Korea,DEF,87,52,94,0
+89,Seol YOUNG-WOO,South Korea,DEF,85,51,93,0
+90,Jens CASTROP,South Korea,DEF,85,51,93,0
+91,Lee GI-HYUK,South Korea,MF,91,96,27,0
+92,Hwang IN-BEOM,South Korea,MF,91,96,27,0
+93,Paik SEUNG-HO,South Korea,MF,86,96,25,0
+94,Lee JAE-SUNG,South Korea,MF,87,96,26,0
+95,Hwang HEE-CHAN,South Korea,MF,91,96,27,0
+96,Bae JUN-HO,South Korea,MF,83,95,24,0
+97,Lee KANG-IN,South Korea,MF,85,96,25,0
+98,Yang HYUN-JUN,South Korea,MF,92,96,27,0
+99,Kim JIN-GYU,South Korea,MF,94,96,28,0
+100,Eom JI-SUNG,South Korea,MF,85,96,25,0
+101,Lee DONG-GYEONG,South Korea,MF,90,96,27,0
+102,Son HEUNG-MIN,South Korea,FWD,86,96,25,0
+103,Cho GUE-SUNG,South Korea,FWD,89,96,26,0
+104,Oh HYEON-GYU,South Korea,FWD,87,96,26,0
+105,Nikola VASILJ,Bosnia and Herzegovina,GK,87,17,94,0
+106,Mladen JURKAS,Bosnia and Herzegovina,GK,82,16,90,0
+107,Martin ZLOMISLIĆ,Bosnia and Herzegovina,GK,82,16,90,0
+108,Nihad MUJAKIĆ,Bosnia and Herzegovina,DEF,85,51,93,0
+109,Dennis HADŽIKADUNIĆ,Bosnia and Herzegovina,DEF,89,53,94,0
+110,Tarik MUHAREMOVIĆ,Bosnia and Herzegovina,DEF,90,54,94,0
+111,Sead KOLAŠINAC,Bosnia and Herzegovina,DEF,89,53,94,0
+112,Amar DEDIĆ,Bosnia and Herzegovina,DEF,86,51,94,0
+113,Nikola KATIĆ,Bosnia and Herzegovina,DEF,84,50,92,0
+114,Stjepan RADELJIĆ,Bosnia and Herzegovina,DEF,82,49,90,0
+115,Nidal ČELIK,Bosnia and Herzegovina,DEF,87,52,94,0
+116,Benjamin TAHIROVIĆ,Bosnia and Herzegovina,MF,83,95,24,0
+117,Armin GIGOVIĆ,Bosnia and Herzegovina,MF,83,95,24,0
+118,Ivan BAŠIĆ,Bosnia and Herzegovina,MF,85,96,25,0
+119,Ivan ŠUNJIĆ,Bosnia and Herzegovina,MF,87,96,26,0
+120,Amar MEMIĆ,Bosnia and Herzegovina,MF,84,96,25,0
+121,Amir HADŽIAHMETOVIĆ,Bosnia and Herzegovina,MF,87,96,26,0
+122,Dženis BURNIĆ,Bosnia and Herzegovina,MF,86,96,25,0
+123,Ermin MAHMIĆ,Bosnia and Herzegovina,MF,84,96,25,0
+124,Samed BAŽDAR,Bosnia and Herzegovina,FWD,79,90,23,0
+125,Ermedin DEMIROVIĆ,Bosnia and Herzegovina,FWD,80,92,24,0
+126,Edin DŽEKO,Bosnia and Herzegovina,FWD,86,96,25,0
+127,Kerim ALAJBEGOVIĆ,Bosnia and Herzegovina,FWD,78,89,23,0
+128,Esmir BAJRAKTAREVIĆ,Bosnia and Herzegovina,FWD,88,96,26,0
+129,Haris TABAKOVIĆ,Bosnia and Herzegovina,FWD,84,96,25,0
+130,Jovo LUKIĆ,Bosnia and Herzegovina,FWD,86,96,25,0
+131,Dayne ST. CLAIR,Canada,GK,82,16,90,0
+132,Maxime CRÉPEAU,Canada,GK,82,16,90,0
+133,Owen GOODMAN,Canada,GK,87,17,94,0
+134,Alistair JOHNSTON,Canada,DEF,90,54,94,0
+135,Alfie JONES,Canada,DEF,83,49,91,0
+136,Luc de FOUGEROLLES,Canada,DEF,86,51,94,0
+137,Joel WATERMAN,Canada,DEF,86,51,94,0
+138,Derek CORNELIUS,Canada,DEF,83,49,91,0
+139,Moïse BOMBITO,Canada,DEF,91,54,94,0
+140,Alphonso DAVIES,Canada,DEF,87,52,94,0
+141,Richie LARYEA,Canada,DEF,82,49,90,0
+142,Niko SIGUR,Canada,DEF,87,52,94,0
+143,Mathieu CHOINIÈRE,Canada,MF,83,95,24,0
+144,Stephen EUSTÁQUIO,Canada,MF,88,96,26,0
+145,Ismaël KONÉ,Canada,MF,89,96,26,0
+146,Liam MILLAR,Canada,MF,83,95,24,0
+147,Jacob SHAFFELBURG,Canada,MF,88,96,26,0
+148,Jonathan OSORIO,Canada,MF,87,96,26,0
+149,Nathan SALIBA,Canada,MF,88,96,26,0
+150,Jayden NELSON,Canada,MF,91,96,27,0
+151,Cyle LARIN,Canada,FWD,94,96,28,0
+152,Jonathan DAVID,Canada,FWD,86,96,25,0
+153,Tani OLUWASEYI,Canada,FWD,87,96,26,0
+154,Tajon BUCHANAN,Canada,FWD,81,93,24,0
+155,Ali AHMED,Canada,FWD,85,96,25,0
+156,Promise DAVID,Canada,FWD,87,96,26,0
+157,Mahmud ABUNADA,Qatar,GK,85,17,93,0
+158,Salah ZAKARIA,Qatar,GK,88,17,94,0
+159,Meshaal BARSHAM,Qatar,GK,89,17,94,0
+160,PEDRO MIGUEL,Qatar,DEF,81,48,89,0
+161,Lucas MENDES,Qatar,DEF,88,52,94,0
+162,Issa LAYE,Qatar,DEF,87,52,94,0
+163,Jassem GABER,Qatar,DEF,85,51,93,0
+164,Ayoub AL-OUI,Qatar,DEF,88,52,94,0
+165,Homam AHMED,Qatar,DEF,86,51,94,0
+166,Boualem KHOUKHI,Qatar,DEF,85,51,93,0
+167,Sultan AL-BRAKE,Qatar,DEF,85,51,93,0
+168,Al-Hashmi AL-HUSSAIN,Qatar,DEF,88,52,94,0
+169,Abdulaziz HATEM,Qatar,MF,84,96,25,0
+170,Karim BOUDIAF,Qatar,MF,88,96,26,0
+171,Ahmed AL-GANEHI,Qatar,MF,92,96,27,0
+172,Ahmed FATHY,Qatar,MF,83,95,24,0
+173,Assim MADIBO,Qatar,MF,79,90,23,0
+174,Ahmed ALAAELDIN,Qatar,FWD,85,96,25,0
+175,EDMILSON JUNIOR,Qatar,FWD,89,96,26,0
+176,Mohammed MUNTARI,Qatar,FWD,84,96,25,0
+177,Hassan AL-HAYDOS,Qatar,FWD,87,96,26,0
+178,Akram AFIF,Qatar,FWD,82,94,24,0
+179,Yusuf ABDURISAG,Qatar,FWD,82,94,24,0
+180,Almoez ALI,Qatar,FWD,83,95,24,0
+181,Tahsin JAMSHID,Qatar,FWD,82,94,24,0
+182,Mohamed MANAI,Qatar,FWD,82,94,24,0
+183,Gregor KOBEL,Switzerland,GK,93,18,94,0
+184,Yvon MVOGO,Switzerland,GK,85,17,93,0
+185,Marvin KELLER,Switzerland,GK,82,16,90,0
+186,Miro MUHEIM,Switzerland,DEF,89,53,94,0
+187,Silvan WIDMER,Switzerland,DEF,83,49,91,0
+188,Nico ELVEDI,Switzerland,DEF,86,51,94,0
+189,Manuel AKANJI,Switzerland,DEF,85,51,93,0
+190,Ricardo RODRIGUEZ,Switzerland,DEF,88,52,94,0
+191,Eray CÖMERT,Switzerland,DEF,86,51,94,0
+192,Aurèle AMENDA,Switzerland,DEF,87,52,94,0
+193,Luca JAQUEZ,Switzerland,DEF,83,49,91,0
+194,Denis ZAKARIA,Switzerland,MF,94,96,28,0
+195,Remo FREULER,Switzerland,MF,94,96,28,0
+196,Johan MANZAMBI,Switzerland,MF,82,94,24,0
+197,Granit XHAKA,Switzerland,MF,90,96,27,0
+198,Ardon JASHARI,Switzerland,MF,83,95,24,0
+199,Djibril SOW,Switzerland,MF,89,96,26,0
+200,Michel AEBISCHER,Switzerland,MF,86,96,25,0
+201,Fabian RIEDER,Switzerland,MF,90,96,27,0
+202,Breel EMBOLO,Switzerland,FWD,94,96,28,0
+203,Dan NDOYE,Switzerland,FWD,85,96,25,0
+204,Christian FASSNACHT,Switzerland,FWD,88,96,26,0
+205,Rubén VARGAS,Switzerland,FWD,88,96,26,0
+206,Noah OKAFOR,Switzerland,FWD,86,96,25,0
+207,Zeki AMDOUNI,Switzerland,FWD,94,96,28,0
+208,Cedric ITTEN,Switzerland,FWD,89,96,26,0
+209,ALISSON,Brazil,GK,76,15,83,0
+210,WEVERTON,Brazil,GK,87,17,94,0
+211,Ederson MORAES,Brazil,GK,79,15,86,0
+212,Gabriel MAGALHÃES,Brazil,DEF,77,46,84,0
+213,MARQUINHOS,Brazil,DEF,80,48,88,0
+214,ALEX SANDRO,Brazil,DEF,85,51,93,0
+215,DANILO LUIZ,Brazil,DEF,85,51,93,0
+216,BREMER,Brazil,DEF,92,55,94,0
+217,Léo PEREIRA,Brazil,DEF,82,49,90,0
+218,Douglas SANTOS,Brazil,DEF,85,51,93,0
+219,Roger IBAÑEZ,Brazil,DEF,82,49,90,0
+220,Éderson SILVA,Brazil,MF,82,94,24,0
+221,CASEMIRO,Brazil,MF,83,95,24,0
+222,Bruno GUIMARÃES,Brazil,MF,85,96,25,0
+223,FABINHO,Brazil,MF,89,96,26,0
+224,Danilo SANTOS,Brazil,MF,86,96,25,0
+225,Lucas PAQUETÁ,Brazil,MF,78,89,23,0
+226,VINÍCIUS JÚNIOR,Brazil,FWD,81,93,24,0
+227,Matheus CUNHA,Brazil,FWD,86,96,25,0
+228,NEYMAR,Brazil,FWD,80,92,24,0
+229,RAPHINHA,Brazil,FWD,84,96,25,0
+230,ENDRICK,Brazil,FWD,92,96,27,0
+231,LUIZ HENRIQUE,Brazil,FWD,81,93,24,0
+232,Gabriel MARTINELLI,Brazil,FWD,86,96,25,0
+233,IGOR THIAGO,Brazil,FWD,89,96,26,0
+234,RAYAN,Brazil,FWD,81,93,24,0
+235,Johny PLACIDE,Haiti,GK,83,16,91,0
+236,Alexandre PIERRE,Haiti,GK,85,17,93,0
+237,Josué DUVERGER,Haiti,GK,93,18,94,0
+238,Carlens ARCUS,Haiti,DEF,84,50,92,0
+239,Keeto THERMONCY,Haiti,DEF,86,51,94,0
+240,Ricardo ADÉ,Haiti,DEF,88,52,94,0
+241,Hannes DELCROIX,Haiti,DEF,85,51,93,0
+242,Martin EXPÉRIENCE,Haiti,DEF,86,51,94,0
+243,Duke LACROIX,Haiti,DEF,85,51,93,0
+244,Jean-Kévin DUVERNE,Haiti,DEF,93,55,94,0
+245,Wilguens PAUGAIN,Haiti,DEF,82,49,90,0
+246,Carl SAINTÉ,Haiti,MF,90,96,27,0
+247,Jean-Ricner BELLEGARDE,Haiti,MF,86,96,25,0
+248,Leverton PIERRE,Haiti,MF,84,96,25,0
+249,Danley JEAN JACQUES,Haiti,MF,85,96,25,0
+250,Dominique SIMON,Haiti,MF,83,95,24,0
+251,Woodensky PIERRE,Haiti,MF,82,94,24,0
+252,Derrick Etienne JR.,Haiti,FWD,84,96,25,0
+253,Duckens NAZON,Haiti,FWD,86,96,25,0
+254,Louicius DEEDSON,Haiti,FWD,82,94,24,0
+255,Ruben PROVIDENCE,Haiti,FWD,85,96,25,0
+256,Lenny JOSEPH,Haiti,FWD,88,96,26,0
+257,Wilson ISIDOR,Haiti,FWD,80,92,24,0
+258,Yassin FORTUNÉ,Haiti,FWD,87,96,26,0
+259,Frantzdy PIERROT,Haiti,FWD,85,96,25,0
+260,Josué CASIMIR,Haiti,FWD,90,96,27,0
+261,Yassine BOUNOU,Morocco,GK,83,16,91,0
+262,Munir MOHAMEDI,Morocco,GK,79,15,86,0
+263,Ahmed Reda TAGNAOUTI,Morocco,GK,76,15,83,0
+264,Achraf HAKIMI,Morocco,DEF,78,46,85,0
+265,Noussair MAZRAOUI,Morocco,DEF,79,47,86,0
+266,Nayef AGUERD,Morocco,DEF,85,51,93,0
+267,Zakaria El OUAHDI,Morocco,DEF,86,51,94,0
+268,Issa DIOP,Morocco,DEF,84,50,92,0
+269,Chadi RIAD,Morocco,DEF,80,48,88,0
+270,Youssef BELAMMARI,Morocco,DEF,77,46,84,0
+271,Redouane HALHAL,Morocco,DEF,81,48,89,0
+272,Anass SALAH-EDDINE,Morocco,DEF,91,54,94,0
+273,Sofyan AMRABAT,Morocco,MF,77,88,23,0
+274,Ayyoub BOUADDI,Morocco,MF,85,96,25,0
+275,Chemsdine TALBI,Morocco,MF,82,94,24,0
+276,Azzedine OUNAHI,Morocco,MF,81,93,24,0
+277,Ismael SAIBARI,Morocco,MF,82,94,24,0
+278,Samir El MOURABET,Morocco,MF,83,95,24,0
+279,Gessime YASSINE,Morocco,MF,79,90,23,0
+280,Bilal El KHANNOUSS,Morocco,MF,88,96,26,0
+281,Neil El AYNAOUI,Morocco,MF,78,89,23,0
+282,Soufiane RAHIMI,Morocco,FWD,78,89,23,0
+283,Brahim DÍAZ,Morocco,FWD,85,96,25,0
+284,Abde EZZALZOULI,Morocco,FWD,84,96,25,0
+285,Ayoub El KAABI,Morocco,FWD,83,95,24,0
+286,Ayoube AMAIMOUNI,Morocco,FWD,91,96,27,0
+287,Angus GUNN,Scotland,GK,78,15,85,0
+288,Liam KELLY,Scotland,GK,83,16,91,0
+289,Craig GORDON,Scotland,GK,80,16,88,0
+290,Aaron HICKEY,Scotland,DEF,79,47,86,0
+291,Andy ROBERTSON,Scotland,DEF,78,46,85,0
+292,Grant HANLEY,Scotland,DEF,78,46,85,0
+293,Kieran TIERNEY,Scotland,DEF,73,43,80,0
+294,Jack HENDRY,Scotland,DEF,76,45,83,0
+295,John SOUTTAR,Scotland,DEF,80,48,88,0
+296,Dominic HYAM,Scotland,DEF,77,46,84,0
+297,Nathan PATTERSON,Scotland,DEF,78,46,85,0
+298,Anthony RALSTON,Scotland,DEF,74,44,81,0
+299,Scott MCKENNA,Scotland,DEF,79,47,86,0
+300,Scott MCTOMINAY,Scotland,MF,73,83,21,0
+301,John MCGINN,Scotland,MF,89,96,26,0
+302,Tyler FLETCHER,Scotland,MF,76,87,22,0
+303,Ryan CHRISTIE,Scotland,MF,76,87,22,0
+304,Lewis FERGUSON,Scotland,MF,82,94,24,0
+305,Kenny MCLEAN,Scotland,MF,71,81,21,0
+306,Lyndon DYKES,Scotland,FWD,82,94,24,0
+307,Ché ADAMS,Scotland,FWD,77,88,23,0
+308,Ross STEWART,Scotland,FWD,77,88,23,0
+309,Ben GANNON-DOAK,Scotland,FWD,75,86,22,0
+310,George HIRST,Scotland,FWD,77,88,23,0
+311,Lawrence SHANKLAND,Scotland,FWD,81,93,24,0
+312,Findlay CURTIS,Scotland,FWD,80,92,24,0
+313,Mathew RYAN,Australia,GK,79,15,86,0
+314,Paul IZZO,Australia,GK,78,15,85,0
+315,Patrick BEACH,Australia,GK,73,14,80,0
+316,Miloš DEGENEK,Australia,DEF,75,45,82,0
+317,Alessandro CIRCATI,Australia,DEF,76,45,83,0
+318,Jacob ITALIANO,Australia,DEF,79,47,86,0
+319,Jordan BOS,Australia,DEF,78,46,85,0
+320,Jason GERIA,Australia,DEF,86,51,94,0
+321,Kai TREWIN,Australia,DEF,77,46,84,0
+322,Aziz BEHICH,Australia,DEF,84,50,92,0
+323,Harry SOUTTAR,Australia,DEF,78,46,85,0
+324,Cameron BURGESS,Australia,DEF,79,47,86,0
+325,Lucas HERRINGTON,Australia,DEF,82,49,90,0
+326,Connor METCALFE,Australia,MF,80,92,24,0
+327,Aiden O'NEILL,Australia,MF,84,96,25,0
+328,Cammy DEVLIN,Australia,MF,81,93,24,0
+329,Jackson IRVINE,Australia,MF,77,88,23,0
+330,Paul OKON-ENGSTLER,Australia,MF,80,92,24,0
+331,Mathew LECKIE,Australia,FWD,73,83,21,0
+332,Mohamed TOURÉ,Australia,FWD,80,92,24,0
+333,Ajdin HRUSTIC,Australia,FWD,77,88,23,0
+334,Awer MABIL,Australia,FWD,73,83,21,0
+335,Nestory IRANKUNDA,Australia,FWD,81,93,24,0
+336,Cristian VOLPATO,Australia,FWD,72,82,21,0
+337,Nishan VELUPILLAY,Australia,FWD,72,82,21,0
+338,Tete YENGI,Australia,FWD,79,90,23,0
+339,Gatito FERNÁNDEZ,Paraguay,GK,81,16,89,0
+340,Orlando GILL,Paraguay,GK,82,16,90,0
+341,Gastón OLVEIRA,Paraguay,GK,82,16,90,0
+342,Gustavo VELÁZQUEZ,Paraguay,DEF,84,50,92,0
+343,Omar ALDERETE,Paraguay,DEF,82,49,90,0
+344,Juan José CÁCERES,Paraguay,DEF,79,47,86,0
+345,Fabián BALBUENA,Paraguay,DEF,79,47,86,0
+346,Júnior ALONSO,Paraguay,DEF,79,47,86,0
+347,José CANALE,Paraguay,DEF,85,51,93,0
+348,Gustavo GÓMEZ,Paraguay,DEF,79,47,86,0
+349,Alexandro MAIDANA,Paraguay,DEF,84,50,92,0
+350,Ramón SOSA,Paraguay,MF,77,88,23,0
+351,Diego GÓMEZ,Paraguay,MF,83,95,24,0
+352,Miguel ALMIRÓN,Paraguay,MF,83,95,24,0
+353,MAURÍCIO,Paraguay,MF,86,96,25,0
+354,Andrés CUBAS,Paraguay,MF,78,89,23,0
+355,Damián BOBADILLA,Paraguay,MF,92,96,27,0
+356,Braian OJEDA,Paraguay,MF,80,92,24,0
+357,Matías GALARZA,Paraguay,MF,86,96,25,0
+358,Gustavo CABALLERO,Paraguay,MF,84,96,25,0
+359,Antonio SANABRIA,Paraguay,FWD,77,88,23,0
+360,KAKU,Paraguay,FWD,78,89,23,0
+361,Álex ARCE,Paraguay,FWD,77,88,23,0
+362,Julio ENCISO,Paraguay,FWD,77,88,23,0
+363,Gabriel ÁVALOS,Paraguay,FWD,80,92,24,0
+364,Isidro PITTA,Paraguay,FWD,79,90,23,0
+365,Mert GÜNOK,Turkey,GK,68,13,74,0
+366,Altay BAYINDIR,Turkey,GK,78,15,85,0
+367,Uğurcan ÇAKIR,Turkey,GK,77,15,84,0
+368,Zeki ÇELIK,Turkey,DEF,81,48,89,0
+369,Merih DEMIRAL,Turkey,DEF,77,46,84,0
+370,Çağlar SÖYÜNCÜ,Turkey,DEF,94,56,94,0
+371,Eren ELMALI,Turkey,DEF,83,49,91,0
+372,Abdülkerim BARDAKCI,Turkey,DEF,81,48,89,0
+373,Ozan KABAK,Turkey,DEF,77,46,84,0
+374,Mert MÜLDÜR,Turkey,DEF,77,46,84,0
+375,Ferdi KADIOĞLU,Turkey,DEF,73,43,80,0
+376,Samet AKAYDIN,Turkey,DEF,83,49,91,0
+377,Salih ÖZCAN,Turkey,MF,81,93,24,0
+378,Orkun KÖKÇÜ,Turkey,MF,78,89,23,0
+379,Hakan ÇALHANOĞLU,Turkey,MF,79,90,23,0
+380,İsmail YÜKSEK,Turkey,MF,72,82,21,0
+381,Kaan AYHAN,Turkey,MF,77,88,23,0
+382,Kerem AKTÜRKOĞLU,Turkey,FWD,83,95,24,0
+383,Arda GÜLER,Turkey,FWD,81,93,24,0
+384,Deniz GÜL,Turkey,FWD,79,90,23,0
+385,Kenan YILDIZ,Turkey,FWD,78,89,23,0
+386,İrfan Can KAHVECI,Turkey,FWD,81,93,24,0
+387,Yunus AKGÜN,Turkey,FWD,78,89,23,0
+388,Barış Alper YILMAZ,Turkey,FWD,74,85,22,0
+389,Oğuz AYDIN,Turkey,FWD,79,90,23,0
+390,Can UZUN,Turkey,FWD,82,94,24,0
+391,Matt TURNER,United States,GK,78,15,85,0
+392,Matt FREESE,United States,GK,80,16,88,0
+393,Chris BRADY,United States,GK,71,14,78,0
+394,Sergiño DEST,United States,DEF,84,50,92,0
+395,Chris RICHARDS,United States,DEF,72,43,79,0
+396,Antonee ROBINSON,United States,DEF,82,49,90,0
+397,Auston TRUSTY,United States,DEF,75,45,82,0
+398,Miles ROBINSON,United States,DEF,79,47,86,0
+399,Tim REAM,United States,DEF,75,45,82,0
+400,Alex FREEMAN,United States,DEF,83,49,91,0
+401,Max ARFSTEN,United States,DEF,78,46,85,0
+402,Mark MCKENZIE,United States,DEF,81,48,89,0
+403,Joe SCALLY,United States,DEF,78,46,85,0
+404,Tyler ADAMS,United States,MF,85,96,25,0
+405,Giovanni REYNA,United States,MF,75,86,22,0
+406,Weston MCKENNIE,United States,MF,76,87,22,0
+407,Sebastian BERHALTER,United States,MF,73,83,21,0
+408,Cristian ROLDAN,United States,MF,77,88,23,0
+409,Malik TILLMAN,United States,MF,78,89,23,0
+410,Ricardo PEPI,United States,FWD,71,81,21,0
+411,Christian PULISIC,United States,FWD,77,88,23,0
+412,Brenden AARONSON,United States,FWD,78,89,23,0
+413,Haji WRIGHT,United States,FWD,79,90,23,0
+414,Folarin BALOGUN,United States,FWD,81,93,24,0
+415,Timothy WEAH,United States,FWD,80,92,24,0
+416,Alejandro ZENDEJAS,United States,FWD,76,87,22,0
+417,Eloy ROOM,Curaçao,GK,78,15,85,0
+418,Tyrick BODAK,Curaçao,GK,82,16,90,0
+419,Trevor DOORNBUSCH,Curaçao,GK,79,15,86,0
+420,Shurandy SAMBO,Curaçao,DEF,77,46,84,0
+421,Juriën GAARI,Curaçao,DEF,88,52,94,0
+422,Roshon van EIJMA,Curaçao,DEF,80,48,88,0
+423,Sherel FLORANUS,Curaçao,DEF,79,47,86,0
+424,Armando OBISPO,Curaçao,DEF,74,44,81,0
+425,Joshua BRENET,Curaçao,DEF,83,49,91,0
+426,Riechedly BAZOER,Curaçao,DEF,78,46,85,0
+427,Deveron FONVILLE,Curaçao,DEF,81,48,89,0
+428,Godfried ROEMERATOE,Curaçao,MF,83,95,24,0
+429,Juninho BACUNA,Curaçao,MF,78,89,23,0
+430,Livano COMENENCIA,Curaçao,MF,81,93,24,0
+431,Leandro BACUNA,Curaçao,MF,85,96,25,0
+432,Ar'jany MARTHA,Curaçao,MF,73,83,21,0
+433,Tahith CHONG,Curaçao,MF,78,89,23,0
+434,Kevin FELIDA,Curaçao,MF,86,96,25,0
+435,Jürgen LOCADIA,Curaçao,FWD,81,93,24,0
+436,Jeremy ANTONISSE,Curaçao,FWD,77,88,23,0
+437,Sontje HANSEN,Curaçao,FWD,76,87,22,0
+438,Tyrese NOSLIN,Curaçao,FWD,81,93,24,0
+439,Kenji GORRÉ,Curaçao,FWD,79,90,23,0
+440,Jearl MARGARITHA,Curaçao,FWD,74,85,22,0
+441,Brandley KUWAS,Curaçao,FWD,85,96,25,0
+442,Gervane KASTANEER,Curaçao,FWD,82,94,24,0
+443,Hernán GALÍNDEZ,Ecuador,GK,80,16,88,0
+444,Moisés RAMÍREZ,Ecuador,GK,82,16,90,0
+445,Gonzalo VALLE,Ecuador,GK,86,17,94,0
+446,Félix TORRES,Ecuador,DEF,84,50,92,0
+447,Piero HINCAPIÉ,Ecuador,DEF,73,43,80,0
+448,Joel ORDÓÑEZ,Ecuador,DEF,83,49,91,0
+449,Willian PACHO,Ecuador,DEF,82,49,90,0
+450,Pervis ESTUPIÑÁN,Ecuador,DEF,79,47,86,0
+451,Ángelo PRECIADO,Ecuador,DEF,75,45,82,0
+452,Jackson POROZO,Ecuador,DEF,81,48,89,0
+453,Yaimar MEDINA,Ecuador,DEF,73,43,80,0
+454,Jordy ALCÍVAR,Ecuador,MF,79,90,23,0
+455,Anthony VALENCIA,Ecuador,MF,78,89,23,0
+456,Kendry PÁEZ,Ecuador,MF,76,87,22,0
+457,Alan MINDA,Ecuador,MF,83,95,24,0
+458,Pedro VITE,Ecuador,MF,79,90,23,0
+459,Denil CASTILLO,Ecuador,MF,80,92,24,0
+460,Alan FRANCO,Ecuador,MF,82,94,24,0
+461,Moisés CAICEDO,Ecuador,MF,79,90,23,0
+462,John YEBOAH,Ecuador,FWD,81,93,24,0
+463,Kevin RODRÍGUEZ,Ecuador,FWD,82,94,24,0
+464,Enner VALENCIA,Ecuador,FWD,81,93,24,0
+465,Jordy CAICEDO,Ecuador,FWD,80,92,24,0
+466,Gonzalo PLATA,Ecuador,FWD,85,96,25,0
+467,Nilson ANGULO,Ecuador,FWD,83,95,24,0
+468,Jeremy ARÉVALO,Ecuador,FWD,79,90,23,0
+469,Manuel NEUER,Germany,GK,74,14,81,0
+470,Oliver BAUMANN,Germany,GK,78,15,85,0
+471,Alexander NÜBEL,Germany,GK,77,15,84,0
+472,Antonio RÜDIGER,Germany,DEF,82,49,90,0
+473,Waldemar ANTON,Germany,DEF,79,47,86,0
+474,Jonathan TAH,Germany,DEF,79,47,86,0
+475,Joshua KIMMICH,Germany,DEF,77,46,84,0
+476,Nico SCHLOTTERBECK,Germany,DEF,81,48,89,0
+477,Nathaniel BROWN,Germany,DEF,79,47,86,0
+478,David RAUM,Germany,DEF,71,42,78,0
+479,Malick THIAW,Germany,DEF,74,44,81,0
+480,Aleksandar PAVLOVIĆ,Germany,MF,70,80,21,0
+481,Leon GORETZKA,Germany,MF,82,94,24,0
+482,Jamie LEWELING,Germany,MF,82,94,24,0
+483,Jamal MUSIALA,Germany,MF,78,89,23,0
+484,Pascal GROSS,Germany,MF,73,83,21,0
+485,Angelo STILLER,Germany,MF,84,96,25,0
+486,Florian WIRTZ,Germany,MF,81,93,24,0
+487,Leroy SANÉ,Germany,MF,78,89,23,0
+488,Nadiem AMIRI,Germany,MF,76,87,22,0
+489,Felix NMECHA,Germany,MF,78,89,23,0
+490,Assan OUÉDRAOGO,Germany,MF,75,86,22,0
+491,Kai HAVERTZ,Germany,FWD,77,88,23,0
+492,Nick WOLTEMADE,Germany,FWD,76,87,22,0
+493,Maximilian BEIER,Germany,FWD,80,92,24,0
+494,Deniz UNDAV,Germany,FWD,77,88,23,0
+495,Yahia FOFANA,Ivory Coast,GK,80,16,88,0
+496,Mohamed KONÉ,Ivory Coast,GK,77,15,84,0
+497,Alban LAFONT,Ivory Coast,GK,77,15,84,0
+498,Ousmane DIOMANDE,Ivory Coast,DEF,77,46,84,0
+499,Ghislain KONAN,Ivory Coast,DEF,80,48,88,0
+500,Wilfried SINGO,Ivory Coast,DEF,77,46,84,0
+501,Odilon KOSSOUNOU,Ivory Coast,DEF,79,47,86,0
+502,Christopher OPÉRI,Ivory Coast,DEF,85,51,93,0
+503,Guéla DOUÉ,Ivory Coast,DEF,81,48,89,0
+504,Emmanuel AGBADOU,Ivory Coast,DEF,78,46,85,0
+505,Evan NDICKA,Ivory Coast,DEF,82,49,90,0
+506,Jean Michaël SERI,Ivory Coast,MF,77,88,23,0
+507,Seko FOFANA,Ivory Coast,MF,72,82,21,0
+508,Franck KESSIÉ,Ivory Coast,MF,75,86,22,0
+509,Ibrahim SANGARÉ,Ivory Coast,MF,73,83,21,0
+510,Parfait GUIAGON,Ivory Coast,MF,77,88,23,0
+511,Christ INAO OULAÏ,Ivory Coast,MF,79,90,23,0
+512,Ange-Yoan BONNY,Ivory Coast,FWD,84,96,25,0
+513,Simon ADINGRA,Ivory Coast,FWD,79,90,23,0
+514,Yan DIOMANDE,Ivory Coast,FWD,78,89,23,0
+515,Elye WAHI,Ivory Coast,FWD,81,93,24,0
+516,Oumar DIAKITÉ,Ivory Coast,FWD,72,82,21,0
+517,Amad DIALLO,Ivory Coast,FWD,79,90,23,0
+518,Nicolas PÉPÉ,Ivory Coast,FWD,81,93,24,0
+519,Evann GUESSAND,Ivory Coast,FWD,74,85,22,0
+520,Bazoumana TOURÉ,Ivory Coast,FWD,82,94,24,0
+521,Zion SUZUKI,Japan,GK,89,17,94,0
+522,Keisuke ŌSAKO,Japan,GK,84,16,92,0
+523,Tomoki HAYAKAWA,Japan,GK,83,16,91,0
+524,Yukinari SUGAWARA,Japan,DEF,81,48,89,0
+525,Shōgo TANIGUCHI,Japan,DEF,79,47,86,0
+526,Kō ITAKURA,Japan,DEF,82,49,90,0
+527,Yūto NAGATOMO,Japan,DEF,87,52,94,0
+528,Tsuyoshi WATANABE,Japan,DEF,83,49,91,0
+529,Ayumu SEKO,Japan,DEF,79,47,86,0
+530,Hiroki ITŌ,Japan,DEF,79,47,86,0
+531,Takehiro TOMIYASU,Japan,DEF,80,48,88,0
+532,Junnosuke SUZUKI,Japan,DEF,86,51,94,0
+533,Wataru ENDO,Japan,MF,79,90,23,0
+534,Ao TANAKA,Japan,MF,81,93,24,0
+535,Takefusa KUBO,Japan,MF,74,85,22,0
+536,Ritsu DŌAN,Japan,MF,83,95,24,0
+537,Daizen MAEDA,Japan,MF,87,96,26,0
+538,Keito NAKAMURA,Japan,MF,78,89,23,0
+539,Junya ITŌ,Japan,MF,90,96,27,0
+540,Daichi KAMADA,Japan,MF,81,93,24,0
+541,Yuito SUZUKI,Japan,MF,73,83,21,0
+542,Kaishū SANO,Japan,MF,87,96,26,0
+543,Keisuke GOTŌ,Japan,FWD,83,95,24,0
+544,Ayase UEDA,Japan,FWD,85,96,25,0
+545,Kōki OGAWA,Japan,FWD,82,94,24,0
+546,Kento SHIOGAI,Japan,FWD,86,96,25,0
+547,Bart VERBRUGGEN,Netherlands,GK,90,18,94,0
+548,Robin ROEFS,Netherlands,GK,82,16,90,0
+549,Mark FLEKKEN,Netherlands,GK,80,16,88,0
+550,Lutsharel GEERTRUIDA,Netherlands,DEF,81,48,89,0
+551,Virgil van DIJK,Netherlands,DEF,79,47,86,0
+552,Nathan AKÉ,Netherlands,DEF,76,45,83,0
+553,Jan Paul van HECKE,Netherlands,DEF,83,49,91,0
+554,Mats WIEFFER,Netherlands,DEF,76,45,83,0
+555,Micky van de VEN,Netherlands,DEF,80,48,88,0
+556,Denzel DUMFRIES,Netherlands,DEF,79,47,86,0
+557,Jorrel HATO,Netherlands,DEF,82,49,90,0
+558,Marten de ROON,Netherlands,MF,92,96,27,0
+559,Justin KLUIVERT,Netherlands,MF,86,96,25,0
+560,Ryan GRAVENBERCH,Netherlands,MF,82,94,24,0
+561,Tijjani REIJNDERS,Netherlands,MF,81,93,24,0
+562,Guus TIL,Netherlands,MF,82,94,24,0
+563,Teun KOOPMEINERS,Netherlands,MF,81,93,24,0
+564,Frenkie de JONG,Netherlands,MF,77,88,23,0
+565,Quinten TIMBER,Netherlands,MF,76,87,22,0
+566,Wout WEGHORST,Netherlands,FWD,86,96,25,0
+567,Memphis DEPAY,Netherlands,FWD,81,93,24,0
+568,Cody GAKPO,Netherlands,FWD,87,96,26,0
+569,Noa LANG,Netherlands,FWD,78,89,23,0
+570,Donyell MALEN,Netherlands,FWD,80,92,24,0
+571,Brian BROBBEY,Netherlands,FWD,81,93,24,0
+572,Crysencio SUMMERVILLE,Netherlands,FWD,84,96,25,0
+573,Jacob WIDELL ZETTERSTRÖM,Sweden,GK,71,14,78,0
+574,Viktor JOHANSSON,Sweden,GK,85,17,93,0
+575,Kristoffer NORDFELDT,Sweden,GK,74,14,81,0
+576,Gustaf LAGERBIELKE,Sweden,DEF,78,46,85,0
+577,Victor LINDELÖF,Sweden,DEF,78,46,85,0
+578,Isak HIEN,Sweden,DEF,80,48,88,0
+579,Gabriel GUDMUNDSSON,Sweden,DEF,76,45,83,0
+580,Herman JOHANSSON,Sweden,DEF,74,44,81,0
+581,Daniel SVENSSON,Sweden,DEF,72,43,79,0
+582,Hjalmar EKDAL,Sweden,DEF,68,40,74,0
+583,Carl STARFELT,Sweden,DEF,77,46,84,0
+584,Eric SMITH,Sweden,DEF,79,47,86,0
+585,Alexander BERNHARDSSON,Sweden,DEF,78,46,85,0
+586,Elliot STROUD,Sweden,DEF,72,43,79,0
+587,Lucas BERGVALL,Sweden,MF,80,92,24,0
+588,Benjamin NYGREN,Sweden,MF,74,85,22,0
+589,Ken SEMA,Sweden,MF,74,85,22,0
+590,Jesper KARLSTRÖM,Sweden,MF,74,85,22,0
+591,Yasin AYARI,Sweden,MF,77,88,23,0
+592,Mattias SVANBERG,Sweden,MF,72,82,21,0
+593,Besfort ZENELI,Sweden,MF,76,87,22,0
+594,Alexander ISAK,Sweden,FWD,78,89,23,0
+595,Anthony ELANGA,Sweden,FWD,80,92,24,0
+596,Viktor GYÖKERES,Sweden,FWD,77,88,23,0
+597,Gustaf NILSSON,Sweden,FWD,72,82,21,0
+598,Taha ALI,Sweden,FWD,77,88,23,0
+599,Mouhib CHAMAKH,Tunisia,GK,75,15,82,0
+600,Aymen DAHMEN,Tunisia,GK,81,16,89,0
+601,Sabri BEN HESSEN,Tunisia,GK,79,15,86,0
+602,Ali ABDI,Tunisia,DEF,78,46,85,0
+603,Montassar TALBI,Tunisia,DEF,77,46,84,0
+604,Omar REKIK,Tunisia,DEF,77,46,84,0
+605,Adem AROUS,Tunisia,DEF,78,46,85,0
+606,Dylan BRONN,Tunisia,DEF,77,46,84,0
+607,Mortadha BEN OUANES,Tunisia,DEF,76,45,83,0
+608,Yan VALERY,Tunisia,DEF,79,47,86,0
+609,Mohamed Amine BEN HAMIDA,Tunisia,DEF,78,46,85,0
+610,Moutaz NEFFATI,Tunisia,DEF,83,49,91,0
+611,Raed CHIKHAOUI,Tunisia,DEF,71,42,78,0
+612,Hannibal MEJBRI,Tunisia,MF,82,94,24,0
+613,Ismaël GHARBI,Tunisia,MF,82,94,24,0
+614,Rani KHEDIRA,Tunisia,MF,72,82,21,0
+615,Khalil AYARI,Tunisia,MF,77,88,23,0
+616,Hadj MAHMOUD,Tunisia,MF,77,88,23,0
+617,Ellyes SKHIRI,Tunisia,MF,74,85,22,0
+618,Anis BEN SLIMANE,Tunisia,MF,76,87,22,0
+619,Sebastian TOUNEKTI,Tunisia,MF,75,86,22,0
+620,Elias ACHOURI,Tunisia,FWD,84,96,25,0
+621,Elias SAAD,Tunisia,FWD,81,93,24,0
+622,Hazem MASTOURI,Tunisia,FWD,82,94,24,0
+623,Rayan ELLOUMI,Tunisia,FWD,81,93,24,0
+624,Firas CHAOUAT,Tunisia,FWD,75,86,22,0
+625,Thibaut COURTOIS,Belgium,GK,78,15,85,0
+626,Senne LAMMENS,Belgium,GK,81,16,89,0
+627,Mike PENDERS,Belgium,GK,76,15,83,0
+628,Zeno DEBAST,Belgium,DEF,82,49,90,0
+629,Arthur THEATE,Belgium,DEF,79,47,86,0
+630,Brandon MECHELE,Belgium,DEF,78,46,85,0
+631,Maxim DE CUYPER,Belgium,DEF,85,51,93,0
+632,Thomas MEUNIER,Belgium,DEF,76,45,83,0
+633,Koni DE WINTER,Belgium,DEF,78,46,85,0
+634,Joaquin SEYS,Belgium,DEF,79,47,86,0
+635,Timothy CASTAGNE,Belgium,DEF,84,50,92,0
+636,Nathan NGOY,Belgium,DEF,82,49,90,0
+637,Axel WITSEL,Belgium,MF,80,92,24,0
+638,Kevin DE BRUYNE,Belgium,MF,82,94,24,0
+639,Youri TIELEMANS,Belgium,MF,81,93,24,0
+640,Diego MOREIRA,Belgium,MF,80,92,24,0
+641,Hans VANAKEN,Belgium,MF,84,96,25,0
+642,Alexis SAELEMAEKERS,Belgium,MF,77,88,23,0
+643,Nicolas RASKIN,Belgium,MF,83,95,24,0
+644,Amadou ONANA,Belgium,MF,74,85,22,0
+645,Romelu LUKAKU,Belgium,FWD,82,94,24,0
+646,Leandro TROSSARD,Belgium,FWD,75,86,22,0
+647,Jérémy DOKU,Belgium,FWD,83,95,24,0
+648,Dodi LUKÉBAKIO,Belgium,FWD,73,83,21,0
+649,Charles DE KETELAERE,Belgium,FWD,74,85,22,0
+650,Matias FERNANDEZ-PARDO,Belgium,FWD,78,89,23,0
+651,Mohamed El SHENAWY,Egypt,GK,72,14,79,0
+652,El Mahdy SOLIMAN,Egypt,GK,69,13,75,0
+653,Mostafa SHOBEIR,Egypt,GK,80,16,88,0
+654,Mohamed ALAA,Egypt,GK,61,12,67,0
+655,Yasser IBRAHIM,Egypt,DEF,72,43,79,0
+656,Mohamed HANY,Egypt,DEF,73,43,80,0
+657,Hossam ABDELMAGUID,Egypt,DEF,65,39,71,0
+658,Ramy RABIA,Egypt,DEF,68,40,74,0
+659,Mohamed ABDELMONEM,Egypt,DEF,66,39,72,0
+660,Ahmed FATOUH,Egypt,DEF,75,45,82,0
+661,Karim HAFEZ,Egypt,DEF,73,43,80,0
+662,Tarek ALAA,Egypt,DEF,73,43,80,0
+663,Emam ASHOUR,Egypt,MF,79,90,23,0
+664,Mostafa ZIKO,Egypt,MF,70,80,21,0
+665,Hamdy FATHY,Egypt,MF,67,77,20,0
+666,Mohanad LASHEEN,Egypt,MF,69,79,20,0
+667,Nabil EMAD,Egypt,MF,69,79,20,0
+668,Marwan ATTIA,Egypt,MF,62,71,18,0
+669,Mahmoud SABER,Egypt,MF,68,78,20,0
+670,TRÉZÉGUET,Egypt,FWD,70,80,21,0
+671,Hamza ABDELKARIM,Egypt,FWD,68,78,20,0
+672,Mohamed SALAH,Egypt,FWD,68,78,20,0
+673,Haissem HASSAN,Egypt,FWD,80,92,24,0
+674,Ibrahim ADEL,Egypt,FWD,74,85,22,0
+675,Omar MARMOUSH,Egypt,FWD,66,75,19,0
+676,ZIZO,Egypt,FWD,71,81,21,0
+677,Alireza BEIRANVAND,Iran,GK,72,14,79,0
+678,Payam NIAZMAND,Iran,GK,82,16,90,0
+679,Hossein HOSSEINI,Iran,GK,71,14,78,0
+680,Saleh HARDANI,Iran,DEF,77,46,84,0
+681,Ehsan HAJSAFI,Iran,DEF,74,44,81,0
+682,Shojae KHALILZADEH,Iran,DEF,72,43,79,0
+683,Milad MOHAMMADI,Iran,DEF,72,43,79,0
+684,Hossein KANAANIZADEGAN,Iran,DEF,76,45,83,0
+685,Aria YOUSEFI,Iran,DEF,73,43,80,0
+686,Ali NEMATI,Iran,DEF,74,44,81,0
+687,Ramin REZAEIAN,Iran,DEF,74,44,81,0
+688,Danial EIRI,Iran,DEF,73,43,80,0
+689,Saeid EZATOLAHI,Iran,MF,74,85,22,0
+690,Alireza JAHANBAKHSH,Iran,MF,72,82,21,0
+691,Mohammad MOHEBI,Iran,MF,72,82,21,0
+692,Saman GHODDOS,Iran,MF,69,79,20,0
+693,Rouzbeh CHESHMI,Iran,MF,73,83,21,0
+694,Mehdi TORABI,Iran,MF,73,83,21,0
+695,Mohammad GHORBANI,Iran,MF,71,81,21,0
+696,Amirmohammad RAZZAGHINIA,Iran,MF,73,83,21,0
+697,Mehdi TAREMI,Iran,FWD,80,92,24,0
+698,Mehdi GHAYEDI,Iran,FWD,77,88,23,0
+699,Ali ALIPOUR,Iran,FWD,71,81,21,0
+700,Amirhossein HOSSEINZADEH,Iran,FWD,79,90,23,0
+701,Shahriyar MOGHANLOU,Iran,FWD,69,79,20,0
+702,Dennis ECKERT,Iran,FWD,73,83,21,0
+703,Max CROCOMBE,New Zealand,GK,76,15,83,0
+704,Alex PAULSEN,New Zealand,GK,70,14,77,0
+705,Michael WOUD,New Zealand,GK,66,13,72,0
+706,Tim PAYNE,New Zealand,DEF,69,41,75,0
+707,Francis DE VRIES,New Zealand,DEF,72,43,79,0
+708,Tyler BINDON,New Zealand,DEF,72,43,79,0
+709,Michael BOXALL,New Zealand,DEF,67,40,73,0
+710,Liberato CACACE,New Zealand,DEF,73,43,80,0
+711,Nando PIJNAKER,New Zealand,DEF,65,39,71,0
+712,Finn SURMAN,New Zealand,DEF,74,44,81,0
+713,Callan ELLIOT,New Zealand,DEF,79,47,86,0
+714,Tommy SMITH,New Zealand,DEF,74,44,81,0
+715,Joe BELL,New Zealand,MF,68,78,20,0
+716,Matthew GARBETT,New Zealand,MF,71,81,21,0
+717,Marko STAMENIĆ,New Zealand,MF,74,85,22,0
+718,Sarpreet SINGH,New Zealand,MF,73,83,21,0
+719,Elijah JUST,New Zealand,MF,73,83,21,0
+720,Alex RUFER,New Zealand,MF,75,86,22,0
+721,Ben OLD,New Zealand,MF,75,86,22,0
+722,Callum MCCOWATT,New Zealand,MF,78,89,23,0
+723,Ryan THOMAS,New Zealand,MF,72,82,21,0
+724,Lachlan BAYLISS,New Zealand,MF,71,81,21,0
+725,Chris WOOD,New Zealand,FWD,78,89,23,0
+726,Kosta BARBAROUSES,New Zealand,FWD,79,90,23,0
+727,Ben WAINE,New Zealand,FWD,68,78,20,0
+728,Jesse RANDALL,New Zealand,FWD,72,82,21,0
+729,VOZINHA,Cape Verde,GK,74,14,81,0
+730,Márcio ROSA,Cape Verde,GK,72,14,79,0
+731,CJ DOS SANTOS,Cape Verde,GK,76,15,83,0
+732,STOPIRA,Cape Verde,DEF,77,46,84,0
+733,DINEY,Cape Verde,DEF,80,48,88,0
+734,Roberto LOPES,Cape Verde,DEF,77,46,84,0
+735,Logan COSTA,Cape Verde,DEF,70,42,77,0
+736,Sidny LOPES CABRAL,Cape Verde,DEF,76,45,83,0
+737,Steven MOREIRA,Cape Verde,DEF,71,42,78,0
+738,Wagner PINA,Cape Verde,DEF,78,46,85,0
+739,Kelvin PIRES,Cape Verde,DEF,74,44,81,0
+740,Kevin PINA,Cape Verde,MF,75,86,22,0
+741,Jovane CABRAL,Cape Verde,MF,76,87,22,0
+742,JOÃO PAULO,Cape Verde,MF,69,79,20,0
+743,Jamiro MONTEIRO,Cape Verde,MF,73,83,21,0
+744,Garry RODRIGUES,Cape Verde,MF,78,89,23,0
+745,Deroy DUARTE,Cape Verde,MF,77,88,23,0
+746,Laros DUARTE,Cape Verde,MF,80,92,24,0
+747,Yannick SEMEDO,Cape Verde,MF,74,85,22,0
+748,Willy SEMEDO,Cape Verde,MF,77,88,23,0
+749,Telmo ARCANJO,Cape Verde,MF,75,86,22,0
+750,Nuno DA COSTA,Cape Verde,MF,74,85,22,0
+751,Hélio VARELA,Cape Verde,MF,76,87,22,0
+752,Gilson BENCHIMOL,Cape Verde,FWD,80,92,24,0
+753,Dailon LIVRAMENTO,Cape Verde,FWD,73,83,21,0
+754,Ryan MENDES,Cape Verde,FWD,79,90,23,0
+755,Nawaf AL-AQIDI,Saudi Arabia,GK,89,17,94,0
+756,Mohammed AL-OWAIS,Saudi Arabia,GK,72,14,79,0
+757,Ahmed AL-KASSAR,Saudi Arabia,GK,71,14,78,0
+758,Ali MAJRASHI,Saudi Arabia,DEF,69,41,75,0
+759,Ali LAJAMI,Saudi Arabia,DEF,73,43,80,0
+760,Abdulelah AL-AMRI,Saudi Arabia,DEF,72,43,79,0
+761,Hassan AL-TAMBAKTI,Saudi Arabia,DEF,79,47,86,0
+762,Saud ABDULHAMID,Saudi Arabia,DEF,74,44,81,0
+763,Nawaf BOUSHAL,Saudi Arabia,DEF,73,43,80,0
+764,Hassan KADESH,Saudi Arabia,DEF,73,43,80,0
+765,Moteb AL-HARBI,Saudi Arabia,DEF,76,45,83,0
+766,Jehad THAKRI,Saudi Arabia,DEF,77,46,84,0
+767,Mohammed ABU AL-SHAMAT,Saudi Arabia,DEF,68,40,74,0
+768,Nasser AL-DAWSARI,Saudi Arabia,MF,70,80,21,0
+769,Musab AL-JUWAYR,Saudi Arabia,MF,70,80,21,0
+770,Abdullah AL-KHAIBARI,Saudi Arabia,MF,81,93,24,0
+771,Ziyad AL-JOHANI,Saudi Arabia,MF,72,82,21,0
+772,Alaa AL-HEJJI,Saudi Arabia,MF,76,87,22,0
+773,Mohamed KANNO,Saudi Arabia,MF,74,85,22,0
+774,Ayman YAHYA,Saudi Arabia,FWD,74,85,22,0
+775,Firas AL-BURAIKAN,Saudi Arabia,FWD,74,85,22,0
+776,Salem AL-DAWSARI,Saudi Arabia,FWD,76,87,22,0
+777,Saleh AL-SHEHRI,Saudi Arabia,FWD,81,93,24,0
+778,Khalid AL-GHANNAM,Saudi Arabia,FWD,80,92,24,0
+779,Abdullah AL-HAMDAN,Saudi Arabia,FWD,77,88,23,0
+780,Sultan MANDASH,Saudi Arabia,FWD,78,89,23,0
+781,David RAYA,Spain,GK,68,13,74,0
+782,Joan GARCIA,Spain,GK,73,14,80,0
+783,Unai SIMÓN,Spain,GK,71,14,78,0
+784,Marc PUBILL,Spain,DEF,71,42,78,0
+785,Álex GRIMALDO,Spain,DEF,74,44,81,0
+786,Eric GARCÍA,Spain,DEF,71,42,78,0
+787,Marcos LLORENTE,Spain,DEF,85,51,93,0
+788,Pedro PORRO,Spain,DEF,71,42,78,0
+789,Aymeric LAPORTE,Spain,DEF,70,42,77,0
+790,Pau CUBARSÍ,Spain,DEF,74,44,81,0
+791,Marc CUCURELLA,Spain,DEF,76,45,83,0
+792,Mikel MERINO,Spain,MF,70,80,21,0
+793,Fabián RUIZ,Spain,MF,80,92,24,0
+794,GAVI,Spain,MF,75,86,22,0
+795,Álex BAENA,Spain,MF,70,80,21,0
+796,RODRI,Spain,MF,73,83,21,0
+797,Martín ZUBIMENDI,Spain,MF,71,81,21,0
+798,PEDRI,Spain,MF,81,93,24,0
+799,Ferran TORRES,Spain,FWD,71,81,21,0
+800,Dani OLMO,Spain,FWD,72,82,21,0
+801,Yéremy PINO,Spain,FWD,74,85,22,0
+802,Nico WILLIAMS,Spain,FWD,72,82,21,0
+803,Lamine YAMAL,Spain,FWD,70,80,21,0
+804,Mikel OYARZABAL,Spain,FWD,82,94,24,0
+805,Víctor MUÑOZ,Spain,FWD,68,78,20,0
+806,Borja IGLESIAS,Spain,FWD,70,80,21,0
+807,Sergio ROCHET,Uruguay,GK,69,13,75,0
+808,Santiago MELE,Uruguay,GK,75,15,82,0
+809,Fernando MUSLERA,Uruguay,GK,68,13,74,0
+810,José GIMÉNEZ,Uruguay,DEF,70,42,77,0
+811,Sebastián CÁCERES,Uruguay,DEF,69,41,75,0
+812,Ronald ARAÚJO,Uruguay,DEF,73,43,80,0
+813,Guillermo VARELA,Uruguay,DEF,77,46,84,0
+814,Mathías OLIVERA,Uruguay,DEF,68,40,74,0
+815,Matías VIÑA,Uruguay,DEF,68,40,74,0
+816,Santiago BUENO,Uruguay,DEF,73,43,80,0
+817,Manuel UGARTE,Uruguay,MF,72,82,21,0
+818,Rodrigo BENTANCUR,Uruguay,MF,75,86,22,0
+819,Nicolás de la CRUZ,Uruguay,MF,71,81,21,0
+820,Federico VALVERDE,Uruguay,MF,68,78,20,0
+821,Giorgian de ARRASCAETA,Uruguay,MF,71,81,21,0
+822,Agustín CANOBBIO,Uruguay,MF,73,83,21,0
+823,Emiliano MARTÍNEZ,Uruguay,MF,72,82,21,0
+824,Maximiliano ARAÚJO,Uruguay,MF,71,81,21,0
+825,Joaquín PIQUEREZ,Uruguay,MF,71,81,21,0
+826,Juan Manuel SANABRIA,Uruguay,MF,71,81,21,0
+827,Rodrigo ZALAZAR,Uruguay,MF,73,83,21,0
+828,Darwin NÚÑEZ,Uruguay,FWD,69,79,20,0
+829,Facundo PELLISTRI,Uruguay,FWD,70,80,21,0
+830,Brian RODRÍGUEZ,Uruguay,FWD,69,79,20,0
+831,Rodrigo AGUIRRE,Uruguay,FWD,67,77,20,0
+832,Federico VIÑAS,Uruguay,FWD,72,82,21,0
+833,Brice SAMBA,France,GK,71,14,78,0
+834,Mike MAIGNAN,France,GK,64,12,70,0
+835,Robin RISSER,France,GK,69,13,75,0
+836,Malo GUSTO,France,DEF,67,40,73,0
+837,Lucas DIGNE,France,DEF,68,40,74,0
+838,Dayot UPAMECANO,France,DEF,67,40,73,0
+839,Jules KOUNDÉ,France,DEF,69,41,75,0
+840,Ibrahima KONATÉ,France,DEF,74,44,81,0
+841,William SALIBA,France,DEF,73,43,80,0
+842,Théo HERNANDEZ,France,DEF,65,39,71,0
+843,Lucas HERNANDEZ,France,DEF,70,42,77,0
+844,Maxence LACROIX,France,DEF,71,42,78,0
+845,Manu KONÉ,France,MF,69,79,20,0
+846,Aurélien TCHOUAMÉNI,France,MF,68,78,20,0
+847,N'Golo KANTÉ,France,MF,68,78,20,0
+848,Adrien RABIOT,France,MF,70,80,21,0
+849,Warren ZAÏRE-EMERY,France,MF,64,73,19,0
+850,Rayan CHERKI,France,MF,72,82,21,0
+851,Maghnes AKLIOUCHE,France,MF,68,78,20,0
+852,Ousmane DEMBÉLÉ,France,FWD,70,80,21,0
+853,Marcus THURAM,France,FWD,71,81,21,0
+854,Kylian MBAPPÉ,France,FWD,68,78,20,0
+855,Michael OLISE,France,FWD,82,94,24,0
+856,Bradley BARCOLA,France,FWD,74,85,22,0
+857,Désiré DOUÉ,France,FWD,72,82,21,0
+858,Jean-Philippe MATETA,France,FWD,69,79,20,0
+859,Fahad TALIB,Iraq,GK,75,15,82,0
+860,Jalal HASSAN,Iraq,GK,72,14,79,0
+861,Ahmed BASIL,Iraq,GK,74,14,81,0
+862,Rebin SULAKA,Iraq,DEF,70,42,77,0
+863,Hussein ALI,Iraq,DEF,69,41,75,0
+864,Zaid TAHSEEN,Iraq,DEF,80,48,88,0
+865,Akam HASHIM,Iraq,DEF,71,42,78,0
+866,Manaf YOUNIS,Iraq,DEF,68,40,74,0
+867,Ahmed MAKNZI,Iraq,DEF,71,42,78,0
+868,Merchas DOSKI,Iraq,DEF,73,43,80,0
+869,Mustafa SAADOON,Iraq,DEF,68,40,74,0
+870,Frans PUTROS,Iraq,DEF,76,45,83,0
+871,Youssef AMYN,Iraq,MF,74,85,22,0
+872,Ibrahim BAYESH,Iraq,MF,71,81,21,0
+873,Zidane IQBAL,Iraq,MF,69,79,20,0
+874,Amir AL-AMMARI,Iraq,MF,69,79,20,0
+875,Kevin YAKOB,Iraq,MF,72,82,21,0
+876,Aimar SHER,Iraq,MF,71,81,21,0
+877,Zaid ISMAIL,Iraq,MF,74,85,22,0
+878,Ali AL-HAMADI,Iraq,FWD,76,87,22,0
+879,Mohanad ALI,Iraq,FWD,73,83,21,0
+880,Ahmed QASEM,Iraq,FWD,73,83,21,0
+881,Ali YOUSIF,Iraq,FWD,73,83,21,0
+882,Ali JASIM,Iraq,FWD,73,83,21,0
+883,Aymen HUSSEIN,Iraq,FWD,73,83,21,0
+884,Marko FARJI,Iraq,FWD,75,86,22,0
+885,Ørjan NYLAND,Norway,GK,82,16,90,0
+886,Sander TANGVIK,Norway,GK,73,14,80,0
+887,Egil SELVIK,Norway,GK,68,13,74,0
+888,Kristoffer AJER,Norway,DEF,71,42,78,0
+889,Leo ØSTIGÅRD,Norway,DEF,73,43,80,0
+890,David MØLLER WOLFE,Norway,DEF,69,41,75,0
+891,Fredrik André BJØRKAN,Norway,DEF,67,40,73,0
+892,Marcus Holmgren PEDERSEN,Norway,DEF,71,42,78,0
+893,Torbjørn HEGGEM,Norway,DEF,69,41,75,0
+894,Sondre LANGÅS,Norway,DEF,71,42,78,0
+895,Henrik FALCHENER,Norway,DEF,67,40,73,0
+896,Morten THORSBY,Norway,MF,73,83,21,0
+897,Patrick BERG,Norway,MF,70,80,21,0
+898,Sander BERGE,Norway,MF,74,85,22,0
+899,Martin ØDEGAARD,Norway,MF,71,81,21,0
+900,Fredrik AURSNES,Norway,MF,71,81,21,0
+901,Kristian THORSTVEDT,Norway,MF,74,85,22,0
+902,Thelo AASGAARD,Norway,MF,76,87,22,0
+903,Andreas SCHJELDERUP,Norway,MF,80,92,24,0
+904,Oscar BOBB,Norway,MF,73,83,21,0
+905,Jens Petter HAUGE,Norway,MF,69,79,20,0
+906,Alexander SØRLOTH,Norway,FWD,71,81,21,0
+907,Erling HAALAND,Norway,FWD,71,81,21,0
+908,Jørgen STRAND LARSEN,Norway,FWD,68,78,20,0
+909,Antonio NUSA,Norway,FWD,76,87,22,0
+910,Julian RYERSON,Norway,FWD,74,85,22,0
+911,Yehvann DIOUF,Senegal,GK,75,15,82,0
+912,Édouard MENDY,Senegal,GK,83,16,91,0
+913,Mory DIAW,Senegal,GK,76,15,83,0
+914,Mamadou SARR,Senegal,DEF,73,43,80,0
+915,Kalidou KOULIBALY,Senegal,DEF,74,44,81,0
+916,Abdoulaye SECK,Senegal,DEF,79,47,86,0
+917,Ismail JAKOBS,Senegal,DEF,77,46,84,0
+918,Krépin DIATTA,Senegal,DEF,73,43,80,0
+919,Moussa NIAKHATÉ,Senegal,DEF,77,46,84,0
+920,Antoine MENDY,Senegal,DEF,76,45,83,0
+921,El Hadji Malick DIOUF,Senegal,DEF,81,48,89,0
+922,Idrissa GUEYE,Senegal,MF,80,92,24,0
+923,Pathé CISS,Senegal,MF,71,81,21,0
+924,Lamine CAMARA,Senegal,MF,85,96,25,0
+925,Pape Matar SARR,Senegal,MF,77,88,23,0
+926,Habib DIARRA,Senegal,MF,78,89,23,0
+927,Bara SAPOKO NDIAYE,Senegal,MF,74,85,22,0
+928,Pape GUEYE,Senegal,MF,79,90,23,0
+929,Assane DIAO,Senegal,FWD,76,87,22,0
+930,Bamba DIENG,Senegal,FWD,78,89,23,0
+931,Sadio MANÉ,Senegal,FWD,75,86,22,0
+932,Nicolas JACKSON,Senegal,FWD,79,90,23,0
+933,Cherif NDIAYE,Senegal,FWD,77,88,23,0
+934,Iliman NDIAYE,Senegal,FWD,82,94,24,0
+935,Ismaïla SARR,Senegal,FWD,74,85,22,0
+936,Ibrahim MBAYE,Senegal,FWD,83,95,24,0
+937,Melvin MASTIL,Algeria,GK,69,13,75,0
+938,Oussama BENBOT,Algeria,GK,77,15,84,0
+939,Luca ZIDANE,Algeria,GK,66,13,72,0
+940,Aïssa MANDI,Algeria,DEF,74,44,81,0
+941,Achref ABADA,Algeria,DEF,76,45,83,0
+942,Mohamed Amine TOUGAI,Algeria,DEF,70,42,77,0
+943,Zineddine BELAÏD,Algeria,DEF,70,42,77,0
+944,Jaouen HADJAM,Algeria,DEF,74,44,81,0
+945,Rayan AÏT-NOURI,Algeria,DEF,72,43,79,0
+946,Rafik BELGHALI,Algeria,DEF,65,39,71,0
+947,Ramy BENSEBAINI,Algeria,DEF,73,43,80,0
+948,Samir CHERGUI,Algeria,DEF,72,43,79,0
+949,Ramiz ZERROUKI,Algeria,MF,75,86,22,0
+950,Houssem AOUAR,Algeria,MF,66,75,19,0
+951,Farès CHAÏBI,Algeria,MF,72,82,21,0
+952,Hicham BOUDAOUI,Algeria,MF,73,83,21,0
+953,Nabil BENTALEB,Algeria,MF,81,93,24,0
+954,Ibrahim MAZA,Algeria,MF,73,83,21,0
+955,Yacine TITRAOUI,Algeria,MF,65,74,19,0
+956,Riyad MAHREZ,Algeria,FWD,68,78,20,0
+957,Amine GOUIRI,Algeria,FWD,66,75,19,0
+958,Anis HADJ MOUSSA,Algeria,FWD,77,88,23,0
+959,Nadhir BENBOUALI,Algeria,FWD,70,80,21,0
+960,Mohamed AMOURA,Algeria,FWD,76,87,22,0
+961,Adil BOULBINA,Algeria,FWD,66,75,19,0
+962,Farès GHEDJEMIS,Algeria,FWD,69,79,20,0
+963,Juan MUSSO,Argentina,GK,79,15,86,0
+964,Gerónimo RULLI,Argentina,GK,84,16,92,0
+965,Emiliano MARTÍNEZ,Argentina,GK,74,14,81,0
+966,Nicolás TAGLIAFICO,Argentina,DEF,70,42,77,0
+967,Gonzalo MONTIEL,Argentina,DEF,75,45,82,0
+968,Lisandro MARTÍNEZ,Argentina,DEF,78,46,85,0
+969,Cristian ROMERO,Argentina,DEF,75,45,82,0
+970,Nicolás OTAMENDI,Argentina,DEF,86,51,94,0
+971,Facundo MEDINA,Argentina,DEF,77,46,84,0
+972,Nahuel MOLINA,Argentina,DEF,76,45,83,0
+973,Leandro PAREDES,Argentina,MF,72,82,21,0
+974,Rodrigo DE PAUL,Argentina,MF,83,95,24,0
+975,Valentín BARCO,Argentina,MF,81,93,24,0
+976,Giovani LO CELSO,Argentina,MF,72,82,21,0
+977,Exequiel PALACIOS,Argentina,MF,82,94,24,0
+978,Nicolás GONZÁLEZ,Argentina,MF,83,95,24,0
+979,Alexis MAC ALLISTER,Argentina,MF,78,89,23,0
+980,Enzo FERNÁNDEZ,Argentina,MF,76,87,22,0
+981,Julián ALVAREZ,Argentina,FWD,79,90,23,0
+982,Lionel MESSI,Argentina,FWD,73,83,21,0
+983,Thiago ALMADA,Argentina,FWD,80,92,24,0
+984,Giuliano SIMEONE,Argentina,FWD,74,85,22,0
+985,Nico PAZ,Argentina,FWD,72,82,21,0
+986,José Manuel LÓPEZ,Argentina,FWD,76,87,22,0
+987,Lautaro MARTÍNEZ,Argentina,FWD,77,88,23,0
+988,Alexander SCHLAGER,Austria,GK,71,14,78,0
+989,Florian WIEGELE,Austria,GK,78,15,85,0
+990,Patrick PENTZ,Austria,GK,71,14,78,0
+991,David AFFENGRUBER,Austria,DEF,72,43,79,0
+992,Kevin DANSO,Austria,DEF,69,41,75,0
+993,Stefan POSCH,Austria,DEF,74,44,81,0
+994,David ALABA,Austria,DEF,73,43,80,0
+995,Philipp LIENHART,Austria,DEF,75,45,82,0
+996,Phillipp MWENE,Austria,DEF,71,42,78,0
+997,Marco FRIEDL,Austria,DEF,72,43,79,0
+998,Michael SVOBODA,Austria,DEF,79,47,86,0
+999,Xaver SCHLAGER,Austria,MF,75,86,22,0
+1000,Nicolas SEIWALD,Austria,MF,78,89,23,0
+1001,Marcel SABITZER,Austria,MF,73,83,21,0
+1002,Florian GRILLITSCH,Austria,MF,76,87,22,0
+1003,Carney CHUKWUEMEKA,Austria,MF,71,81,21,0
+1004,Romano SCHMID,Austria,MF,78,89,23,0
+1005,Konrad LAIMER,Austria,MF,72,82,21,0
+1006,Alexander PRASS,Austria,MF,71,81,21,0
+1007,Paul WANNER,Austria,MF,73,83,21,0
+1008,Alessandro SCHÖPF,Austria,MF,71,81,21,0
+1009,Marko ARNAUTOVIĆ,Austria,FWD,71,81,21,0
+1010,Michael GREGORITSCH,Austria,FWD,71,81,21,0
+1011,Saša KALAJDŽIĆ,Austria,FWD,78,89,23,0
+1012,Patrick WIMMER,Austria,FWD,75,86,22,0
+1013,Yazeed ABULAILA,Jordan,GK,71,14,78,0
+1014,Nour BANI ATTIAH,Jordan,GK,65,13,71,0
+1015,Abdallah AL-FAKHOURI,Jordan,GK,68,13,74,0
+1016,Mohammad ABU HASHISH,Jordan,DEF,74,44,81,0
+1017,Abdallah NASIB,Jordan,DEF,66,39,72,0
+1018,Husam ABU DAHAB,Jordan,DEF,73,43,80,0
+1019,Yazan AL-ARAB,Jordan,DEF,69,41,75,0
+1020,Mo ABUALNADI,Jordan,DEF,73,43,80,0
+1021,Salim OBAID,Jordan,DEF,73,43,80,0
+1022,Saed AL-ROSAN,Jordan,DEF,73,43,80,0
+1023,Ihsan HADDAD,Jordan,DEF,71,42,78,0
+1024,Anas BADAWI,Jordan,DEF,71,42,78,0
+1025,Amer JAMOUS,Jordan,MF,70,80,21,0
+1026,Noor AL-RAWABDEH,Jordan,MF,82,94,24,0
+1027,Rajaei AYED,Jordan,MF,72,82,21,0
+1028,Ibrahim SADEH,Jordan,MF,72,82,21,0
+1029,Mohannad ABU TAHA,Jordan,MF,75,86,22,0
+1030,Nizar AL-RASHDAN,Jordan,MF,71,81,21,0
+1031,Mohammad AL-DAWOUD,Jordan,MF,74,85,22,0
+1032,Mohammad ABU ZRAYQ,Jordan,FWD,74,85,22,0
+1033,Ali OLWAN,Jordan,FWD,73,83,21,0
+1034,Musa AL-TAAMARI,Jordan,FWD,72,82,21,0
+1035,Odeh AL-FAKHOURI,Jordan,FWD,73,83,21,0
+1036,Mahmoud AL-MARDI,Jordan,FWD,75,86,22,0
+1037,Ali AZAIZEH,Jordan,FWD,75,86,22,0
+1038,David OSPINA,Colombia,GK,82,16,90,0
+1039,Camilo VARGAS,Colombia,GK,74,14,81,0
+1040,Álvaro MONTERO,Colombia,GK,75,15,82,0
+1041,Daniel MUÑOZ,Colombia,DEF,72,43,79,0
+1042,Jhon LUCUMÍ,Colombia,DEF,79,47,86,0
+1043,Santiago ARIAS,Colombia,DEF,75,45,82,0
+1044,Yerry MINA,Colombia,DEF,77,46,84,0
+1045,Gustavo PUERTA,Colombia,DEF,75,45,82,0
+1046,Johan MOJICA,Colombia,DEF,76,45,83,0
+1047,Willer DITTA,Colombia,DEF,80,48,88,0
+1048,Deiver MACHADO,Colombia,DEF,79,47,86,0
+1049,Davinson SÁNCHEZ,Colombia,DEF,87,52,94,0
+1050,Kevin CASTAÑO,Colombia,MF,78,89,23,0
+1051,Richard RÍOS,Colombia,MF,79,90,23,0
+1052,Jorge CARRASCAL,Colombia,MF,78,89,23,0
+1053,James RODRÍGUEZ,Colombia,MF,80,92,24,0
+1054,Jhon ARIAS,Colombia,MF,76,87,22,0
+1055,Juan PORTILLA,Colombia,MF,84,96,25,0
+1056,Jefferson LERMA,Colombia,MF,72,82,21,0
+1057,Juan Fernando QUINTERO,Colombia,MF,80,92,24,0
+1058,Luis DÍAZ,Colombia,FWD,83,95,24,0
+1059,Jhon CÓRDOBA,Colombia,FWD,79,90,23,0
+1060,Cucho HERNÁNDEZ,Colombia,FWD,70,80,21,0
+1061,Jaminton CAMPAZ,Colombia,FWD,79,90,23,0
+1062,Luis SUÁREZ,Colombia,FWD,73,83,21,0
+1063,Andrés GÓMEZ,Colombia,FWD,81,93,24,0
+1064,Lionel MPASI,DR Congo,GK,79,15,86,0
+1065,Timothy FAYULU,DR Congo,GK,73,14,80,0
+1066,Matthieu EPOLO,DR Congo,GK,82,16,90,0
+1067,Aaron WAN-BISSAKA,DR Congo,DEF,78,46,85,0
+1068,Steve KAPUADI,DR Congo,DEF,75,45,82,0
+1069,Axel TUANZEBE,DR Congo,DEF,68,40,74,0
+1070,Dylan BATUBINSIKA,DR Congo,DEF,90,54,94,0
+1071,Joris KAYEMBE,DR Congo,DEF,76,45,83,0
+1072,Chancel MBEMBA,DR Congo,DEF,72,43,79,0
+1073,Gédéon KALULU,DR Congo,DEF,75,45,82,0
+1074,Arthur MASUAKU,DR Congo,DEF,71,42,78,0
+1075,Ngal'ayel MUKAU,DR Congo,MF,79,90,23,0
+1076,Nathanaël MBUKU,DR Congo,MF,69,79,20,0
+1077,Samuel MOUTOUSSAMY,DR Congo,MF,78,89,23,0
+1078,Théo BONGONDA,DR Congo,MF,78,89,23,0
+1079,Noah SADIKI,DR Congo,MF,79,90,23,0
+1080,Aaron TSHIBOLA,DR Congo,MF,76,87,22,0
+1081,Charles PICKEL,DR Congo,MF,78,89,23,0
+1082,Edo KAYEMBE,DR Congo,MF,75,86,22,0
+1083,Brian CIPENGA,DR Congo,FWD,72,82,21,0
+1084,Gaël KAKUTA,DR Congo,FWD,80,92,24,0
+1085,Meschak ELIA,DR Congo,FWD,75,86,22,0
+1086,Cédric BAKAMBU,DR Congo,FWD,71,81,21,0
+1087,Fiston MAYELE,DR Congo,FWD,74,85,22,0
+1088,Yoane WISSA,DR Congo,FWD,74,85,22,0
+1089,Simon BANZA,DR Congo,FWD,77,88,23,0
+1090,Diogo COSTA,Portugal,GK,82,16,90,0
+1091,José SÁ,Portugal,GK,81,16,89,0
+1092,Rui SILVA,Portugal,GK,77,15,84,0
+1093,Nélson SEMEDO,Portugal,DEF,72,43,79,0
+1094,Rúben DIAS,Portugal,DEF,75,45,82,0
+1095,Tomás ARAÚJO,Portugal,DEF,72,43,79,0
+1096,Diogo DALOT,Portugal,DEF,79,47,86,0
+1097,Renato VEIGA,Portugal,DEF,71,42,78,0
+1098,Gonçalo INÁCIO,Portugal,DEF,75,45,82,0
+1099,João CANCELO,Portugal,DEF,75,45,82,0
+1100,Samú COSTA,Portugal,DEF,76,45,83,0
+1101,Nuno MENDES,Portugal,DEF,73,43,80,0
+1102,Matheus NUNES,Portugal,MF,72,82,21,0
+1103,Bruno FERNANDES,Portugal,MF,73,83,21,0
+1104,Bernardo SILVA,Portugal,MF,76,87,22,0
+1105,João NEVES,Portugal,MF,74,85,22,0
+1106,Rúben NEVES,Portugal,MF,77,88,23,0
+1107,VITINHA,Portugal,MF,76,87,22,0
+1108,Cristiano RONALDO,Portugal,FWD,74,85,22,0
+1109,Gonçalo RAMOS,Portugal,FWD,82,94,24,0
+1110,João FÉLIX,Portugal,FWD,76,87,22,0
+1111,Francisco TRINCÃO,Portugal,FWD,76,87,22,0
+1112,Rafael LEÃO,Portugal,FWD,78,89,23,0
+1113,Pedro NETO,Portugal,FWD,73,83,21,0
+1114,Gonçalo GUEDES,Portugal,FWD,71,81,21,0
+1115,Francisco CONCEIÇÃO,Portugal,FWD,75,86,22,0
+1116,Utkir YUSUPOV,Uzbekistan,GK,75,15,82,0
+1117,Abduvohid NEMATOV,Uzbekistan,GK,70,14,77,0
+1118,Botirali ERGASHEV,Uzbekistan,GK,76,15,83,0
+1119,Abdukodir KHUSANOV,Uzbekistan,DEF,78,46,85,0
+1120,Khojiakbar ALIJONOV,Uzbekistan,DEF,72,43,79,0
+1121,Farrukh SAYFIEV,Uzbekistan,DEF,76,45,83,0
+1122,Rustam ASHURMATOV,Uzbekistan,DEF,81,48,89,0
+1123,Sherzod NASRULLAEV,Uzbekistan,DEF,75,45,82,0
+1124,Umar ESHMURODOV,Uzbekistan,DEF,72,43,79,0
+1125,Abdulla ABDULLAEV,Uzbekistan,DEF,81,48,89,0
+1126,Bekhruz KARIMOV,Uzbekistan,DEF,71,42,78,0
+1127,Avazbek ULMASALIEV,Uzbekistan,DEF,80,48,88,0
+1128,Jakhongir UROZOV,Uzbekistan,DEF,76,45,83,0
+1129,Akmal MOZGOVOY,Uzbekistan,MF,74,85,22,0
+1130,Otabek SHUKUROV,Uzbekistan,MF,74,85,22,0
+1131,Jamshid ISKANDEROV,Uzbekistan,MF,75,86,22,0
+1132,Odiljon HAMROBEKOV,Uzbekistan,MF,74,85,22,0
+1133,Jaloliddin MASHARIPOV,Uzbekistan,MF,77,88,23,0
+1134,Oston URUNOV,Uzbekistan,MF,81,93,24,0
+1135,Dostonbek KHAMDAMOV,Uzbekistan,MF,73,83,21,0
+1136,Azizjon GANIEV,Uzbekistan,MF,70,80,21,0
+1137,Abbosbek FAYZULLAEV,Uzbekistan,MF,74,85,22,0
+1138,Sherzod ESANOV,Uzbekistan,MF,82,94,24,0
+1139,Eldor SHOMURODOV,Uzbekistan,FWD,72,82,21,0
+1140,Azizbek AMONOV,Uzbekistan,FWD,79,90,23,0
+1141,Igor SERGEEV,Uzbekistan,FWD,80,92,24,0
+1142,Dominik LIVAKOVIĆ,Croatia,GK,74,14,81,0
+1143,Ivor PANDUR,Croatia,GK,77,15,84,0
+1144,Dominik KOTARSKI,Croatia,GK,80,16,88,0
+1145,Josip STANIŠIĆ,Croatia,DEF,74,44,81,0
+1146,Marin PONGRAČIĆ,Croatia,DEF,75,45,82,0
+1147,Joško GVARDIOL,Croatia,DEF,74,44,81,0
+1148,Duje ĆALETA-CAR,Croatia,DEF,72,43,79,0
+1149,Josip ŠUTALO,Croatia,DEF,74,44,81,0
+1150,Kristijan JAKIĆ,Croatia,DEF,72,43,79,0
+1151,Luka VUŠKOVIĆ,Croatia,DEF,76,45,83,0
+1152,Martin ERLIĆ,Croatia,DEF,73,43,80,0
+1153,Nikola MORO,Croatia,MF,76,87,22,0
+1154,Mateo KOVAČIĆ,Croatia,MF,71,81,21,0
+1155,Luka MODRIĆ,Croatia,MF,76,87,22,0
+1156,Nikola VLAŠIĆ,Croatia,MF,78,89,23,0
+1157,Mario PAŠALIĆ,Croatia,MF,70,80,21,0
+1158,Martin BATURINA,Croatia,MF,77,88,23,0
+1159,Petar SUČIĆ,Croatia,MF,79,90,23,0
+1160,Toni FRUK,Croatia,MF,72,82,21,0
+1161,Luka SUČIĆ,Croatia,MF,81,93,24,0
+1162,Andrej KRAMARIĆ,Croatia,FWD,77,88,23,0
+1163,Ante BUDIMIR,Croatia,FWD,73,83,21,0
+1164,Ivan PERIŠIĆ,Croatia,FWD,75,86,22,0
+1165,Igor MATANOVIĆ,Croatia,FWD,77,88,23,0
+1166,Marco PAŠALIĆ,Croatia,FWD,76,87,22,0
+1167,Petar MUSA,Croatia,FWD,77,88,23,0
+1168,Jordan PICKFORD,England,GK,72,14,79,0
+1169,Dean HENDERSON,England,GK,75,15,82,0
+1170,James TRAFFORD,England,GK,70,14,77,0
+1171,Ezri KONSA,England,DEF,74,44,81,0
+1172,Nico O'REILLY,England,DEF,72,43,79,0
+1173,John STONES,England,DEF,72,43,79,0
+1174,Marc GUÉHI,England,DEF,78,46,85,0
+1175,Tino LIVRAMENTO,England,DEF,78,46,85,0
+1176,Dan BURN,England,DEF,76,45,83,0
+1177,Reece JAMES,England,DEF,71,42,78,0
+1178,Djed SPENCE,England,DEF,74,44,81,0
+1179,Jarell QUANSAH,England,DEF,78,46,85,0
+1180,Declan RICE,England,MF,75,86,22,0
+1181,Elliot ANDERSON,England,MF,81,93,24,0
+1182,Jude BELLINGHAM,England,MF,76,87,22,0
+1183,Jordan HENDERSON,England,MF,75,86,22,0
+1184,Kobbie MAINOO,England,MF,74,85,22,0
+1185,Morgan ROGERS,England,MF,75,86,22,0
+1186,Eberechi EZE,England,MF,74,85,22,0
+1187,Bukayo SAKA,England,FWD,78,89,23,0
+1188,Harry KANE,England,FWD,72,82,21,0
+1189,Marcus RASHFORD,England,FWD,72,82,21,0
+1190,Anthony GORDON,England,FWD,74,85,22,0
+1191,Ollie WATKINS,England,FWD,75,86,22,0
+1192,Noni MADUEKE,England,FWD,77,88,23,0
+1193,Ivan TONEY,England,FWD,72,82,21,0
+1194,Lawrence ATI-ZIGI,Ghana,GK,67,13,73,0
+1195,Joseph ANANG,Ghana,GK,78,15,85,0
+1196,Benjamin ASARE,Ghana,GK,68,13,74,0
+1197,Alidu SEIDU,Ghana,DEF,74,44,81,0
+1198,Jonas ADJETEY,Ghana,DEF,72,43,79,0
+1199,Abdul MUMIN,Ghana,DEF,83,49,91,0
+1200,Gideon MENSAH,Ghana,DEF,77,46,84,0
+1201,Abdul Rahman BABA,Ghana,DEF,72,43,79,0
+1202,Jerome OPOKU,Ghana,DEF,64,38,70,0
+1203,Kojo PEPRAH OPPONG,Ghana,DEF,74,44,81,0
+1204,Derrick LUCKASSEN,Ghana,DEF,65,39,71,0
+1205,Marvin SENAYA,Ghana,DEF,76,45,83,0
+1206,Caleb YIRENKYI,Ghana,MF,75,86,22,0
+1207,Thomas PARTEY,Ghana,MF,77,88,23,0
+1208,Kwasi SIBO,Ghana,MF,72,82,21,0
+1209,Antoine SEMENYO,Ghana,MF,70,80,21,0
+1210,Elisha OWUSU,Ghana,MF,70,80,21,0
+1211,Augustine BOAKYE,Ghana,MF,70,80,21,0
+1212,Abdul FATAWU,Ghana,FWD,74,85,22,0
+1213,Jordan AYEW,Ghana,FWD,79,90,23,0
+1214,Brandon THOMAS-ASANTE,Ghana,FWD,69,79,20,0
+1215,Christopher BONSU BAAH,Ghana,FWD,72,82,21,0
+1216,Iñaki WILLIAMS,Ghana,FWD,71,81,21,0
+1217,Kamaldeen SULEMANA,Ghana,FWD,75,86,22,0
+1218,Ernest NUAMAH,Ghana,FWD,73,83,21,0
+1219,Prince Kwabena ADU,Ghana,FWD,71,81,21,0
+1220,Luis MEJÍA,Panama,GK,75,15,82,0
+1221,César SAMUDIO,Panama,GK,77,15,84,0
+1222,Orlando MOSQUERA,Panama,GK,74,14,81,0
+1223,César BLACKMAN,Panama,DEF,73,43,80,0
+1224,José CÓRDOBA,Panama,DEF,69,41,75,0
+1225,Fidel ESCOBAR,Panama,DEF,69,41,75,0
+1226,Edgardo FARIÑA,Panama,DEF,72,43,79,0
+1227,Jiovany RAMOS,Panama,DEF,71,42,78,0
+1228,Carlos HARVEY,Panama,DEF,72,43,79,0
+1229,Eric DAVIS,Panama,DEF,73,43,80,0
+1230,Andrés ANDRADE,Panama,DEF,81,48,89,0
+1231,Michael Amir MURILLO,Panama,DEF,73,43,80,0
+1232,Roderick MILLER,Panama,DEF,67,40,73,0
+1233,Jorge GUTIÉRREZ,Panama,DEF,70,42,77,0
+1234,Cristian MARTÍNEZ,Panama,MF,72,82,21,0
+1235,José Luis RODRÍGUEZ,Panama,MF,69,79,20,0
+1236,Adalberto CARRASQUILLA,Panama,MF,74,85,22,0
+1237,Ismael DÍAZ,Panama,MF,77,88,23,0
+1238,Yoel BÁRCENAS,Panama,MF,76,87,22,0
+1239,Alberto QUINTERO,Panama,MF,72,82,21,0
+1240,Aníbal GODOY,Panama,MF,77,88,23,0
+1241,César YANIS,Panama,MF,73,83,21,0
+1242,Tomás RODRÍGUEZ,Panama,FWD,71,81,21,0
+1243,José FAJARDO,Panama,FWD,71,81,21,0
+1244,Cecilio WATERMAN,Panama,FWD,72,82,21,0
+1245,Azarias LONDOÑO,Panama,FWD,71,81,21,0

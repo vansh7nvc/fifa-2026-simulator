@@ -1,0 +1,384 @@
+<!DOCTYPE html><html class="dark" lang="en"><plasmo-csui id="g0-textarea-recorder"></plasmo-csui><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>2026 SIMULATOR - Player Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800;900&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#2a2a2a",
+                        "inverse-primary": "#705d00",
+                        "surface-container-low": "#1c1b1b",
+                        "on-primary-container": "#705e00",
+                        "surface-container": "#201f1f",
+                        "on-secondary-fixed-variant": "#264191",
+                        "error-container": "#93000a",
+                        "surface-variant": "#353534",
+                        "surface-container-lowest": "#0e0e0e",
+                        "secondary-fixed": "#dce1ff",
+                        "inverse-on-surface": "#313030",
+                        "on-secondary-container": "#9db2ff",
+                        "error": "#ffb4ab",
+                        "on-primary-fixed-variant": "#544600",
+                        "on-error-container": "#ffdad6",
+                        "surface-tint": "#e9c400",
+                        "on-surface": "#e5e2e1",
+                        "on-primary": "#3a3000",
+                        "secondary": "#b6c4ff",
+                        "on-tertiary": "#00363a",
+                        "surface-container-highest": "#353534",
+                        "primary-fixed": "#ffe16d",
+                        "on-secondary-fixed": "#00164e",
+                        "outline": "#999077",
+                        "primary": "#fff6df",
+                        "on-background": "#e5e2e1",
+                        "background": "#131313",
+                        "primary-fixed-dim": "#e9c400",
+                        "on-tertiary-fixed": "#002022",
+                        "secondary-fixed-dim": "#b6c4ff",
+                        "on-surface-variant": "#d0c6ab",
+                        "on-error": "#690005",
+                        "inverse-surface": "#e5e2e1",
+                        "on-tertiary-container": "#006a70",
+                        "on-secondary": "#05297a",
+                        "on-primary-fixed": "#221b00",
+                        "on-tertiary-fixed-variant": "#004f54",
+                        "outline-variant": "#4d4732",
+                        "tertiary": "#ddfdff",
+                        "tertiary-fixed": "#74f5ff",
+                        "tertiary-fixed-dim": "#00dbe7",
+                        "surface-dim": "#131313",
+                        "primary-container": "#ffd700",
+                        "tertiary-container": "#00f1fe",
+                        "secondary-container": "#264191",
+                        "surface-bright": "#3a3939",
+                        "surface": "#131313"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "40px",
+                        "base-unit": "8px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "grid-columns": "12"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Montserrat"],
+                        "display-lg-mobile": ["Montserrat"],
+                        "headline-lg": ["Montserrat"],
+                        "body-lg": ["Inter"],
+                        "stats-xl": ["Montserrat"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "800" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "stats-xl": ["40px", { "lineHeight": "40px", "letterSpacing": "-0.04em", "fontWeight": "900" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(18, 18, 18, 0.6);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .stadium-glow {
+            box-shadow: 0 0 40px rgba(38, 65, 145, 0.25);
+        }
+    </style>
+<style data-styled="" data-styled-version="4.3.1"></style></head>
+<body class="bg-background text-on-background font-body-md min-h-screen overflow-x-hidden">
+<!-- SideNavBar -->
+<nav class="hidden md:flex flex-col py-margin-desktop bg-surface/80 backdrop-blur-xl border-r border-white/10 shadow-2xl shadow-secondary/10 fixed left-0 top-0 h-full w-[280px] z-50">
+<div class="px-gutter mb-8">
+<h1 class="font-display-lg text-display-lg text-primary-fixed uppercase tracking-tighter">FIFA World Cup</h1>
+<p class="font-label-md text-label-md text-on-surface-variant">Simulator 2026</p>
+</div>
+<ul class="flex flex-col gap-2 mt-4 flex-grow">
+<li>
+<a class="flex items-center gap-4 px-gutter py-3 text-on-surface-variant hover:text-on-surface hover:bg-surface-container-highest/50 transition-colors active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-label-md text-label-md">Predictions</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-4 px-gutter py-3 text-on-surface-variant hover:text-on-surface hover:bg-surface-container-highest/50 transition-colors active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="leaderboard">leaderboard</span>
+<span class="font-label-md text-label-md">Standings</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-4 px-gutter py-3 text-on-surface-variant hover:text-on-surface hover:bg-surface-container-highest/50 transition-colors active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="account_tree">account_tree</span>
+<span class="font-label-md text-label-md">Path to Glory</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-4 px-gutter py-3 text-primary-fixed font-bold border-l-4 border-primary-fixed bg-primary-fixed/10 hover:bg-surface-container-highest/50 transition-colors active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="workspace_premium">workspace_premium</span>
+<span class="font-label-md text-label-md">Golden Boot</span>
+</a>
+</li>
+</ul>
+<div class="px-gutter mt-auto">
+<button class="w-full py-3 bg-secondary-container text-on-secondary-container font-label-md text-label-md rounded-DEFAULT hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-colors">Start Simulation</button>
+</div>
+</nav>
+<!-- Main Content Wrapper -->
+<div class="md:ml-[280px] min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="flex justify-between items-center w-full px-margin-desktop h-20 bg-surface/60 backdrop-blur-md bg-surface-container-low/40 z-40 sticky top-0">
+<div class="flex items-center gap-4 focus-within:ring-2 focus-within:ring-primary-fixed/50 rounded-DEFAULT px-2 py-1">
+<span class="material-symbols-outlined text-primary-fixed" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-on-surface placeholder:text-on-surface-variant font-body-md w-64" placeholder="Search..." type="text">
+</div>
+<div class="flex items-center gap-6">
+<span class="font-headline-md text-headline-md font-black text-primary-fixed hidden lg:block">2026 SIMULATOR</span>
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant hover:text-primary-fixed-dim transition-all">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary-fixed-dim transition-all">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<img alt="Player Profile" class="w-10 h-10 rounded-full border border-white/20 object-cover" data-alt="A small circular avatar portrait of a soccer fan, dimly lit with subtle neon blue and gold rim lighting, maintaining a premium broadcast aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCS-6WKDWxZ0i1brOu-UcNTsYCVrptLsOkTF1kVxi3K7imW8HjoDa85kt0Irl8wAfFDuKn0ZOryO52e5cXebxH7l1P0mH9-KsMkaN0owES6xlOVmEGqr1d1tBWSefwTlBdEnbTZVQfyCReJfLepuHJv83v1uyIUMG3qxyj0oSK5nOEucSrFbSq5IOZjkTF4anp06VedGLe5sy_mXh6lh1s18LTmd5Hzc2U3sQ1-uUKetNqD4YVv_ZXrAM_PTr9o1r7Z6pAlVmE0nvqS">
+</div>
+</div>
+</header>
+<!-- Canvas -->
+<main class="flex-grow p-margin-mobile md:p-margin-desktop overflow-y-auto">
+<!-- Hero Section -->
+<section class="mb-8 relative rounded-xl overflow-hidden glass-card stadium-glow min-h-[300px] flex items-end">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-40" data-alt="A highly cinematic, wide-angle background image of a modern soccer stadium at night, softly blurred. Deep obsidian shadows contrast with vibrant, glowing cyan and gold stadium lights piercing through atmospheric fog, conveying high-stakes premium broadcast quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9y5cRuu_kuuEUtJ0QbZkwdBqRxTdUlC1eY3jeBXnu-x1q_izlIj-V3Q4EBATX6sf1KC3VH68I7b7ftvmidMPVydaMDvr8aqKd5GvrET3CFUsSuJa0xoz6lqlbKSeQ2k2xQUZ_MbH6HAvQrzKQlrqFid7ThCnQagdkQzLIdaCn51GnilOcjU9YewRg81G2xZZbnarMfQNe5EvvRxwkM68AQTHzJhvdNjYkGfsZJsrB_BodDqEJwSj9DMrTwytudzDv-RyvSUKZN_yz">
+</div>
+<div class="relative z-10 p-8 w-full flex flex-col md:flex-row items-end justify-between gap-8 bg-gradient-to-t from-background via-background/80 to-transparent">
+<div class="flex items-end gap-8">
+<img class="w-48 h-48 md:w-64 md:h-64 object-cover object-top rounded-lg border-2 border-primary-fixed/50 shadow-xl" data-alt="A dramatic, high-resolution chest-up portrait of Kylian Mbappé in a dark French national team jersey. The lighting is moody and cinematic, with sharp gold edge lighting on his profile against a pitch-black background, exuding power and elite status." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlh4YusVOzjtL9XYsls3hAwAZXGKbF6cCWzPrd-NDWII2n96FgXfQGQNdfmFcMBgwrFUnkEKBqnhXdH2tyjkewrXMT8j6pE0Prb3pIGkht0bCVwuXOUk4i12k_IMHmnRWQzdhgkTL-PLyR6u64r859-Pmbb5-6OvbSscYsdteX59fHnSW-AwZO9FZlVF6wAXXQRYlaSeFSuLT2C6bq3rurS_1XyPOWvQunGoqDjWbmHsI7oe25isEmYUx0XXph2e-VxDLfTbmWXuUG">
+<div class="mb-4">
+<div class="flex items-center gap-3 mb-2">
+<img class="w-8 h-8 rounded-full border border-white/20" data-alt="A sleek, metallic 3D render of the French national flag crest, styled with subtle glassmorphism and gold trim, set against a dark background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDErtuqNef3t4KProi6vdo42VBB-NshBhtQe16urX_6MTZXQFOW556J8x_jFd6bfjdG4YlCQ27VSs_wlx8D3mPJqAKGSjDVapMPio6s2UjUcAayjMiknAMTVpnwgHHgYk3amYJQohjwJG_lu8EJUBCV-EDP3tVKEK9eoDe2DT_BIQyznZMBfWcGzyR2NsJPl_yeYdPtIEed9XeK-MJXTZCCqSYtCQxAALLvFX4oDmWKwTMpsSznxergfcMON-T5W7rdxzyGAGZ-y9S2">
+<span class="font-headline-md text-headline-md text-on-surface-variant tracking-wider uppercase">France</span>
+</div>
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-background m-0 leading-tight">Kylian <br>Mbappé</h2>
+<p class="font-label-md text-label-md text-primary-fixed mt-2 uppercase tracking-widest">Forward • #10</p>
+</div>
+</div>
+<div class="flex flex-col items-end mb-4">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mb-1">Golden Boot Leader</span>
+<div class="font-stats-xl text-stats-xl text-primary-fixed flex items-baseline gap-2">
+                            6 <span class="font-headline-md text-headline-md text-primary-fixed/70">GOALS</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Key Stats Grid -->
+<section class="grid grid-cols-2 md:grid-cols-5 gap-4 mb-8">
+<div class="glass-card p-6 rounded-lg flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-primary-fixed mb-2 text-3xl" data-icon="sports_soccer">sports_soccer</span>
+<span class="font-stats-xl text-stats-xl text-on-background">6</span>
+<span class="font-label-md text-label-md text-on-surface-variant mt-1 uppercase">Goals</span>
+</div>
+<div class="glass-card p-6 rounded-lg flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-secondary mb-2 text-3xl" data-icon="handshake">handshake</span>
+<span class="font-stats-xl text-stats-xl text-on-background">2</span>
+<span class="font-label-md text-label-md text-on-surface-variant mt-1 uppercase">Assists</span>
+</div>
+<div class="glass-card p-6 rounded-lg flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-tertiary-fixed mb-2 text-3xl" data-icon="timer">timer</span>
+<span class="font-stats-xl text-stats-xl text-on-background">420</span>
+<span class="font-label-md text-label-md text-on-surface-variant mt-1 uppercase">Minutes</span>
+</div>
+<div class="glass-card p-6 rounded-lg flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-on-surface mb-2 text-3xl" data-icon="troubleshoot">troubleshoot</span>
+<span class="font-stats-xl text-stats-xl text-on-background">5.2</span>
+<span class="font-label-md text-label-md text-on-surface-variant mt-1 uppercase">xG</span>
+</div>
+<div class="glass-card p-6 rounded-lg flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-on-surface mb-2 text-3xl" data-icon="my_location">my_location</span>
+<span class="font-stats-xl text-stats-xl text-on-background">14</span>
+<span class="font-label-md text-label-md text-on-surface-variant mt-1 uppercase">Shots on Target</span>
+</div>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Season Performance Visualization -->
+<section class="lg:col-span-2 glass-card rounded-xl p-6">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-headline-md text-headline-md text-on-background">Impact per Match</h3>
+<span class="font-label-md text-label-md text-primary-fixed border border-primary-fixed/30 px-3 py-1 rounded-full">xG vs Actual</span>
+</div>
+<div class="h-64 flex items-end gap-4 relative">
+<!-- Y-Axis -->
+<div class="absolute left-0 top-0 bottom-0 flex flex-col justify-between text-on-surface-variant font-label-md text-xs py-2">
+<span>3.0</span>
+<span>2.0</span>
+<span>1.0</span>
+<span>0</span>
+</div>
+<!-- Chart Area -->
+<div class="ml-8 flex-grow flex justify-around items-end h-full border-b border-white/10 pb-2">
+<!-- Match 1 -->
+<div class="flex flex-col items-center gap-2 group w-12">
+<div class="w-full flex justify-center items-end gap-1 h-48 relative">
+<div class="w-3 bg-surface-variant rounded-t-sm h-[30%]"></div>
+<div class="w-3 bg-gradient-to-t from-secondary-container to-tertiary-container rounded-t-sm h-[33%] group-hover:shadow-[0_0_15px_rgba(0,241,254,0.5)] transition-all"></div>
+</div>
+<span class="font-label-md text-xs text-on-surface-variant">AUS</span>
+</div>
+<!-- Match 2 -->
+<div class="flex flex-col items-center gap-2 group w-12">
+<div class="w-full flex justify-center items-end gap-1 h-48 relative">
+<div class="w-3 bg-surface-variant rounded-t-sm h-[60%]"></div>
+<div class="w-3 bg-gradient-to-t from-secondary-container to-tertiary-container rounded-t-sm h-[66%] group-hover:shadow-[0_0_15px_rgba(0,241,254,0.5)] transition-all"></div>
+</div>
+<span class="font-label-md text-xs text-on-surface-variant">DEN</span>
+</div>
+<!-- Match 3 -->
+<div class="flex flex-col items-center gap-2 group w-12">
+<div class="w-full flex justify-center items-end gap-1 h-48 relative">
+<div class="w-3 bg-surface-variant rounded-t-sm h-[20%]"></div>
+<div class="w-3 bg-gradient-to-t from-secondary-container to-tertiary-container rounded-t-sm h-[0%] group-hover:shadow-[0_0_15px_rgba(0,241,254,0.5)] transition-all"></div>
+</div>
+<span class="font-label-md text-xs text-on-surface-variant">TUN</span>
+</div>
+<!-- Match 4 (R16) -->
+<div class="flex flex-col items-center gap-2 group w-12">
+<div class="w-full flex justify-center items-end gap-1 h-48 relative">
+<div class="w-3 bg-surface-variant rounded-t-sm h-[80%]"></div>
+<div class="w-3 bg-gradient-to-t from-secondary-container to-tertiary-container rounded-t-sm h-[100%] group-hover:shadow-[0_0_15px_rgba(0,241,254,0.5)] transition-all"></div>
+</div>
+<span class="font-label-md text-xs text-primary-fixed">POL</span>
+</div>
+<!-- Match 5 (QF) -->
+<div class="flex flex-col items-center gap-2 group w-12">
+<div class="w-full flex justify-center items-end gap-1 h-48 relative">
+<div class="w-3 bg-surface-variant rounded-t-sm h-[40%]"></div>
+<div class="w-3 bg-gradient-to-t from-secondary-container to-tertiary-container rounded-t-sm h-[33%] group-hover:shadow-[0_0_15px_rgba(0,241,254,0.5)] transition-all"></div>
+</div>
+<span class="font-label-md text-xs text-primary-fixed">ENG</span>
+</div>
+</div>
+</div>
+<div class="flex justify-center gap-6 mt-4">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 bg-surface-variant rounded-sm"></div>
+<span class="font-label-md text-xs text-on-surface-variant">Expected Goals (xG)</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 bg-gradient-to-t from-secondary-container to-tertiary-container rounded-sm"></div>
+<span class="font-label-md text-xs text-on-surface-variant">Actual Goals</span>
+</div>
+</div>
+</section>
+<!-- Match History -->
+<section class="glass-card rounded-xl p-6 flex flex-col">
+<h3 class="font-headline-md text-headline-md text-on-background mb-6">Match History</h3>
+<div class="flex flex-col gap-4 overflow-y-auto pr-2">
+<!-- Item 1 -->
+<div class="flex items-center justify-between p-4 bg-surface/40 rounded-lg border border-white/5 hover:border-primary-fixed/30 transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center border border-white/10">
+<span class="font-label-md text-label-md text-on-surface">ENG</span>
+</div>
+<div>
+<p class="font-body-md text-body-md text-on-background font-bold">Quarter-Final</p>
+<p class="font-label-md text-xs text-on-surface-variant">Win 2-1</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-fixed text-lg" data-icon="sports_soccer" data-weight="fill">sports_soccer</span>
+<span class="font-headline-md text-headline-md text-on-background">1</span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center justify-between p-4 bg-surface/40 rounded-lg border border-white/5 hover:border-primary-fixed/30 transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center border border-white/10">
+<span class="font-label-md text-label-md text-on-surface">POL</span>
+</div>
+<div>
+<p class="font-body-md text-body-md text-on-background font-bold">Round of 16</p>
+<p class="font-label-md text-xs text-on-surface-variant">Win 3-1</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-fixed text-lg" data-icon="sports_soccer" data-weight="fill">sports_soccer</span>
+<span class="material-symbols-outlined text-primary-fixed text-lg" data-icon="sports_soccer" data-weight="fill">sports_soccer</span>
+<span class="font-headline-md text-headline-md text-on-background">2</span>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center justify-between p-4 bg-surface/40 rounded-lg border border-white/5 hover:border-primary-fixed/30 transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center border border-white/10">
+<span class="font-label-md text-label-md text-on-surface">TUN</span>
+</div>
+<div>
+<p class="font-body-md text-body-md text-on-background font-bold">Group Stage</p>
+<p class="font-label-md text-xs text-on-surface-variant">Loss 0-1</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-headline-md text-headline-md text-on-surface-variant">0</span>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="flex items-center justify-between p-4 bg-surface/40 rounded-lg border border-white/5 hover:border-primary-fixed/30 transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center border border-white/10">
+<span class="font-label-md text-label-md text-on-surface">DEN</span>
+</div>
+<div>
+<p class="font-body-md text-body-md text-on-background font-bold">Group Stage</p>
+<p class="font-label-md text-xs text-on-surface-variant">Win 2-1</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-fixed text-lg" data-icon="sports_soccer" data-weight="fill">sports_soccer</span>
+<span class="material-symbols-outlined text-primary-fixed text-lg" data-icon="sports_soccer" data-weight="fill">sports_soccer</span>
+<span class="font-headline-md text-headline-md text-on-background">2</span>
+</div>
+</div>
+<!-- Item 5 -->
+<div class="flex items-center justify-between p-4 bg-surface/40 rounded-lg border border-white/5 hover:border-primary-fixed/30 transition-colors">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center border border-white/10">
+<span class="font-label-md text-label-md text-on-surface">AUS</span>
+</div>
+<div>
+<p class="font-body-md text-body-md text-on-background font-bold">Group Stage</p>
+<p class="font-label-md text-xs text-on-surface-variant">Win 4-1</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-fixed text-lg" data-icon="sports_soccer" data-weight="fill">sports_soccer</span>
+<span class="font-headline-md text-headline-md text-on-background">1</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+</body></html>

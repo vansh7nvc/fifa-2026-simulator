@@ -1,0 +1,545 @@
+<!DOCTYPE html><html class="dark" lang="en"><plasmo-csui id="g0-textarea-recorder"></plasmo-csui><head><style data-styled="" data-styled-version="4.3.1"></style></head><body class="bg-[#0A0A0A] text-on-background font-body-md min-h-screen overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container"><plasmo-csui id="g0-textarea-recorder"></plasmo-csui>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>FIFA World Cup 2026 Simulator - Standings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Montserrat:wght@700;800;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#e5e2e1",
+                        "error-container": "#93000a",
+                        "inverse-surface": "#e5e2e1",
+                        "surface-tint": "#e9c400",
+                        "on-tertiary-container": "#006a70",
+                        "surface-container-lowest": "#0e0e0e",
+                        "outline-variant": "#4d4732",
+                        "inverse-primary": "#705d00",
+                        "secondary-fixed": "#dce1ff",
+                        "inverse-on-surface": "#313030",
+                        "surface-container-highest": "#353534",
+                        "primary": "#fff6df",
+                        "surface-dim": "#131313",
+                        "primary-container": "#ffd700",
+                        "on-secondary-container": "#9db2ff",
+                        "surface-container": "#201f1f",
+                        "secondary-fixed-dim": "#b6c4ff",
+                        "on-error": "#690005",
+                        "tertiary-fixed": "#74f5ff",
+                        "on-error-container": "#ffdad6",
+                        "background": "#131313",
+                        "on-tertiary-fixed-variant": "#004f54",
+                        "on-surface-variant": "#d0c6ab",
+                        "surface-variant": "#353534",
+                        "primary-fixed-dim": "#e9c400",
+                        "on-tertiary-fixed": "#002022",
+                        "surface-bright": "#3a3939",
+                        "on-secondary": "#05297a",
+                        "on-primary-fixed-variant": "#544600",
+                        "surface-container-low": "#1c1b1b",
+                        "on-primary-container": "#705e00",
+                        "on-secondary-fixed": "#00164e",
+                        "on-primary": "#3a3000",
+                        "surface-container-high": "#2a2a2a",
+                        "on-surface": "#e5e2e1",
+                        "on-primary-fixed": "#221b00",
+                        "error": "#ffb4ab",
+                        "tertiary-fixed-dim": "#00dbe7",
+                        "on-tertiary": "#00363a",
+                        "primary-fixed": "#ffe16d",
+                        "surface": "#131313",
+                        "secondary-container": "#264191",
+                        "tertiary-container": "#00f1fe",
+                        "on-secondary-fixed-variant": "#264191",
+                        "tertiary": "#ddfdff",
+                        "outline": "#999077",
+                        "secondary": "#b6c4ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "40px",
+                        "grid-columns": "12",
+                        "base-unit": "8px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Inter"],
+                        "headline-md": ["Montserrat"],
+                        "headline-lg": ["Montserrat"],
+                        "stats-xl": ["Montserrat"],
+                        "display-lg-mobile": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Montserrat"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "stats-xl": ["40px", { "lineHeight": "40px", "letterSpacing": "-0.04em", "fontWeight": "900" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "800" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(18, 18, 18, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .text-glow {
+            text-shadow: 0 0 10px rgba(255, 225, 109, 0.5);
+        }
+        /* Custom scrollbar for horizontal scrolling */
+        ::-webkit-scrollbar {
+            height: 8px;
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.2); 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.2); 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(255, 255, 255, 0.4); 
+        }
+    </style>
+<style data-styled="" data-styled-version="4.3.1"></style>
+
+<!-- Ambient Background Lighting -->
+<div class="fixed inset-0 pointer-events-none z-[-1] overflow-hidden">
+<div class="absolute top-[-20%] left-[-10%] w-[60%] h-[60%] rounded-full bg-[#264191]/20 blur-[120px]"></div>
+<div class="absolute bottom-[-20%] right-[-10%] w-[50%] h-[50%] rounded-full bg-[#705e00]/20 blur-[100px]"></div>
+</div>
+<!-- SideNavBar (Desktop) -->
+<nav class="hidden md:flex bg-surface/80 backdrop-blur-xl fixed left-0 top-0 h-full w-[280px] border-r border-white/10 shadow-2xl shadow-secondary/10 flex-col py-margin-desktop z-50">
+<div class="px-gutter mb-12">
+<h1 class="font-display-lg text-display-lg text-primary-fixed uppercase tracking-tighter text-glow">FIFA World Cup</h1>
+<p class="font-headline-md text-headline-md text-primary-fixed mt-2">Simulator 2026</p>
+</div>
+<ul class="flex-1 space-y-2 px-4">
+<li class="">
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-highest/50 transition-colors active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-label-md text-label-md">Predictions</span>
+</a>
+</li>
+<li class="">
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-primary-fixed font-bold border-l-4 border-primary-fixed bg-primary-fixed/10 hover:bg-surface-container-highest/50 transition-colors active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="leaderboard">leaderboard</span>
+<span class="font-label-md text-label-md">Standings</span>
+</a>
+</li>
+<li class="">
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-highest/50 transition-colors active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="account_tree">account_tree</span>
+<span class="font-label-md text-label-md">Path to Glory</span>
+</a>
+</li>
+<li class="">
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-highest/50 transition-colors active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="workspace_premium">workspace_premium</span>
+<span class="font-label-md text-label-md">Golden Boot</span>
+</a>
+</li>
+</ul>
+<div class="px-gutter mt-auto">
+<button class="w-full py-3 px-6 bg-[#00f1fe] text-[#002022] font-label-md text-label-md rounded-lg shadow-[0_0_15px_rgba(0,241,254,0.4)] hover:shadow-[0_0_25px_rgba(0,241,254,0.6)] transition-all duration-300">Start Simulation</button>
+</div>
+</nav>
+<!-- TopNavBar (Desktop) -->
+<header class="hidden md:flex bg-surface/60 backdrop-blur-md bg-surface-container-low/40 docked full-width top-0 justify-between items-center w-full px-margin-desktop h-20 ml-[280px] w-[calc(100%-280px)] z-40 fixed">
+<div class="flex items-center gap-4">
+<span class="font-headline-md text-headline-md font-black text-primary-fixed">2026 SIMULATOR</span>
+</div>
+<div class="flex-1 max-w-md mx-8 relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full bg-surface-container-highest border-none rounded-full py-2 pl-10 pr-4 text-on-surface focus:ring-2 focus:ring-primary-fixed/50 transition-all font-body-md" placeholder="Search teams, groups..." type="text">
+</div>
+<div class="flex items-center gap-6">
+<button class="text-on-surface-variant hover:text-primary-fixed-dim transition-all">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary-fixed-dim transition-all">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<div class="w-10 h-10 rounded-full bg-surface-container-highest border border-white/10 overflow-hidden">
+<img alt="User Profile Avatar" class="w-full h-full object-cover" data-alt="A stylized digital avatar of a generic soccer player profile picture, dramatic stadium lighting, dark background, cinematic quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBihtwg0o1pjUn3uKamlbbM91B3EnLDC8PLYYE5k-hbmj5EzEm43B3chDlim_FRHCd4-hUdSZX9E5PHDS2Nb7AOJvavYQrcIpmDRZhc-Ew6HXl1TiwALq90uONA6Il1yh5q9XQr53gySQCrOuRJP8u-jqzQEq7pv3ArNDo7Nl7_lP28mmZrzjF3a7uyFwNziuk6xXeMnpvcuxL5cTHrmzq0Qjd605PE3wOzVCgv7Bf1hMkjW2RlPaC3d9i7AlBCg0hYPFpGp6Qi1akR">
+</div>
+</div>
+</header>
+<!-- Mobile Header (Fallback for when side/top navs are hidden on small screens) -->
+<header class="md:hidden flex items-center justify-between p-margin-mobile bg-surface/80 backdrop-blur-xl fixed top-0 w-full z-50 border-b border-white/10">
+<span class="font-headline-lg-mobile text-headline-lg-mobile font-black text-primary-fixed tracking-tighter">2026 SIM</span>
+<button class="text-on-surface-variant">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-24 md:pt-28 pb-24 md:pb-12 px-margin-mobile md:px-margin-desktop md:ml-[280px] min-h-screen">
+<!-- Page Header & Controls -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-10">
+<div>
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-background mb-2">Group Stage Standings</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Current standings for all 12 groups. Top 2 and best 8 third-place teams advance.</p>
+</div>
+<div class="flex items-center gap-4 w-full md:w-auto overflow-x-auto pb-2 md:pb-0 scrollbar-hide">
+<div class="flex gap-2">
+<button class="px-4 py-2 rounded-full bg-primary-fixed/20 text-primary-fixed font-label-md text-label-md border border-primary-fixed/30 whitespace-nowrap">All Groups</button>
+<button class="px-4 py-2 rounded-full bg-surface-container border border-white/10 text-on-surface-variant hover:bg-surface-container-highest transition-colors font-label-md text-label-md whitespace-nowrap">A-F</button>
+<button class="px-4 py-2 rounded-full bg-surface-container border border-white/10 text-on-surface-variant hover:bg-surface-container-highest transition-colors font-label-md text-label-md whitespace-nowrap">G-L</button>
+</div>
+</div>
+</div>
+<!-- Qualification Legend -->
+<div class="glass-panel rounded-xl p-4 mb-8 flex flex-wrap gap-6 items-center">
+<span class="font-label-md text-label-md text-on-surface-variant mr-2">Qualification Status:</span>
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-tertiary-fixed shadow-[0_0_8px_rgba(116,245,255,0.6)]"></div>
+<span class="font-body-md text-body-md text-on-surface">Top 2 (Automatic)</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-primary-container shadow-[0_0_8px_rgba(255,215,0,0.6)]"></div>
+<span class="font-body-md text-body-md text-on-surface">Best 3rd Place</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-surface-container-highest"></div>
+<span class="font-body-md text-body-md text-on-surface">Eliminated</span>
+</div>
+</div>
+<!-- Standings Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-gutter">
+<!-- Group A Card -->
+<div class="glass-panel rounded-xl overflow-hidden flex flex-col">
+<div class="bg-surface-container-low border-b border-white/10 p-4 flex justify-between items-center">
+<h3 class="font-headline-md text-headline-md text-primary-fixed">Group A</h3>
+<span class="px-3 py-1 bg-surface-container-highest rounded-full font-label-md text-label-md text-on-surface-variant text-xs">Matchday 2</span>
+</div>
+<div class="p-0 overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-white/5 text-on-surface-variant font-label-md text-label-md">
+<th class="p-3 w-8 text-center">#</th>
+<th class="p-3">Team</th>
+<th class="p-3 text-center w-8">P</th>
+<th class="p-3 text-center w-8">W</th>
+<th class="p-3 text-center w-8">D</th>
+<th class="p-3 text-center w-8">L</th>
+<th class="p-3 text-center w-10">GD</th>
+<th class="p-3 text-center w-10 font-bold text-on-surface">Pts</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md">
+<!-- Team 1 -->
+<tr class="border-b border-white/5 bg-tertiary-fixed/5 hover:bg-white/5 transition-colors">
+<td class="p-3 text-center border-l-2 border-tertiary-fixed">1</td>
+<td class="p-3 flex items-center gap-3">
+<div class="w-6 h-4 bg-surface-container-highest rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Small rectangular flag graphic representing Mexico in a highly stylized digital UI context. High contrast, clean vector style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfopMwqw7WRG5YXe7YtKwqSfnynEqojK2mxMqVLNIiK5PPzcfWTo9k47aIPXs7JGlxvIUFTu4mLEl78aUeAe_4gU7wB9SK3c4CDOxraT75NHyImX9WElVmHTjE4OJY2Wlq3Q0Wq9szjaKfLvPRGVWrq_ZPOZupXvViwr46q9uNFWtLTVJI4IVFmXf5S3S05RnpAdLxAB6HV1qa0dVhCrIHZWfJLZuJAh6lA1_6YRWxYE3UVXObr7Y6IqIFeTsw-pipFDNYwr2rKRYP">
+</div>
+<span class="font-bold text-on-surface">MEX</span>
+</td>
+<td class="p-3 text-center">2</td>
+<td class="p-3 text-center">2</td>
+<td class="p-3 text-center">0</td>
+<td class="p-3 text-center">0</td>
+<td class="p-3 text-center">+4</td>
+<td class="p-3 text-center font-bold text-tertiary-fixed">6</td>
+</tr>
+<!-- Team 2 -->
+<tr class="border-b border-white/5 bg-tertiary-fixed/5 hover:bg-white/5 transition-colors">
+<td class="p-3 text-center border-l-2 border-tertiary-fixed">2</td>
+<td class="p-3 flex items-center gap-3">
+<div class="w-6 h-4 bg-surface-container-highest rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Small rectangular flag graphic representing Denmark in a highly stylized digital UI context. High contrast, clean vector style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXHm3sSHL2oNZjXndTTVAz-CPVKvRzmR3Ue-TcWlDOhtiHQ95fbA3WREXAjJ2ninw7C7T5ytNTCwCuJJy6nQVUh-0sZRBB4Hct2giuKm1EHUGTfUleRTQ2H-iVe-57qLHE8ARVIcVhvmictAHcOtfj4oKGAl7mlbqe8XFPS_BZT1XE2ORPndPMABVZCrrLkNhnHduSEFdTZizIWNhMxyDzeI7tCdTR2dkGMVAuSgQNILu2_4B4wgPCKPbL5xvSem_Oxy3ga8ZYFEtx">
+</div>
+<span class="font-bold text-on-surface">DEN</span>
+</td>
+<td class="p-3 text-center">2</td>
+<td class="p-3 text-center">1</td>
+<td class="p-3 text-center">1</td>
+<td class="p-3 text-center">0</td>
+<td class="p-3 text-center">+1</td>
+<td class="p-3 text-center font-bold text-tertiary-fixed">4</td>
+</tr>
+<!-- Team 3 -->
+<tr class="border-b border-white/5 bg-primary-container/5 hover:bg-white/5 transition-colors">
+<td class="p-3 text-center border-l-2 border-primary-container">3</td>
+<td class="p-3 flex items-center gap-3">
+<div class="w-6 h-4 bg-surface-container-highest rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Small rectangular flag graphic representing South Korea in a highly stylized digital UI context. High contrast, clean vector style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGH-rmlDsWKehsDajtvfaG7wDx9POlRhP8qaVYUpPNlJg1BF4Wh4qsp6YuPZ-oJmV-ZTAsJYvrfI9WQlIB05tEmu8ErmAjCu3jPSFLPQeKJFathuZ6msHzR8mS3UYDncFXn1L2x_5uDgRPLhvzWB-VU_zhTojf1zHCkrp5kjI55q3xBOY1Eb6sJDs5hGH6AZqmGswTa8TGpzfv6gdJATIU5g4Y6sEnfTO-wUVZn5-VIXd2tbVMnBnDtoc7dN9dzKO4N6iVKNiQMi3P">
+</div>
+<span class="font-bold text-on-surface">KOR</span>
+</td>
+<td class="p-3 text-center">2</td>
+<td class="p-3 text-center">0</td>
+<td class="p-3 text-center">1</td>
+<td class="p-3 text-center">1</td>
+<td class="p-3 text-center">-1</td>
+<td class="p-3 text-center font-bold text-primary-container">1</td>
+</tr>
+<!-- Team 4 -->
+<tr class="hover:bg-white/5 transition-colors text-on-surface-variant">
+<td class="p-3 text-center border-l-2 border-transparent">4</td>
+<td class="p-3 flex items-center gap-3">
+<div class="w-6 h-4 bg-surface-container-highest rounded overflow-hidden opacity-50">
+<img class="w-full h-full object-cover" data-alt="Small rectangular flag graphic representing New Zealand in a highly stylized digital UI context. High contrast, clean vector style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDajVNiJYToXXJZH4RMGf_3IGN1i-RJLMChKNpG5E2JNJNgKfs-PnbuNwvxJ51vAoL5BARZGfs5Dss1iyaJ8BRCSkYgRQ39DySeio5CcRe3_-ZSut6XZe6-3gA4E6WjgE8kuFMjj4eWAMxVHJBP5wtDfbN58fV8U3BNZ_DaW6LSWM1L0pJSbFtSjSodEKZr3pk8HuycrjBwwXAIclODaSA9xF5GhjkXphZ45K5IIh9WLUUODW9xTUC___ulOsIhMTdiMbXEoKk_6lzx">
+</div>
+<span class="">NZL</span>
+</td>
+<td class="p-3 text-center">2</td>
+<td class="p-3 text-center">0</td>
+<td class="p-3 text-center">0</td>
+<td class="p-3 text-center">2</td>
+<td class="p-3 text-center">-4</td>
+<td class="p-3 text-center font-bold">0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Group B Card -->
+<div class="glass-panel rounded-xl overflow-hidden flex flex-col">
+<div class="bg-surface-container-low border-b border-white/10 p-4 flex justify-between items-center">
+<h3 class="font-headline-md text-headline-md text-primary-fixed">Group B</h3>
+<span class="px-3 py-1 bg-surface-container-highest rounded-full font-label-md text-label-md text-on-surface-variant text-xs">Matchday 2</span>
+</div>
+<div class="p-0 overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-white/5 text-on-surface-variant font-label-md text-label-md">
+<th class="p-3 w-8 text-center">#</th>
+<th class="p-3">Team</th>
+<th class="p-3 text-center w-8">P</th>
+<th class="p-3 text-center w-8">W</th>
+<th class="p-3 text-center w-8">D</th>
+<th class="p-3 text-center w-8">L</th>
+<th class="p-3 text-center w-10">GD</th>
+<th class="p-3 text-center w-10 font-bold text-on-surface">Pts</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md">
+<!-- Team 1 -->
+<tr class="border-b border-white/5 bg-tertiary-fixed/5 hover:bg-white/5 transition-colors">
+<td class="p-3 text-center border-l-2 border-tertiary-fixed">1</td>
+<td class="p-3 flex items-center gap-3">
+<div class="w-6 h-4 bg-surface-container-highest rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Small rectangular flag graphic representing Canada in a highly stylized digital UI context. High contrast, clean vector style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfusyS0OoJn1SMf9VEXWeQKxyENrtO4x89eOiwf6q3zzwqk4QMqVjfr4fzE53uhKEvzw0JwvcubrlLloRWC_HaBfHG9U4hWZFELB85PQuhYAT2mwKDpOQTSpoIfZMc8fkg6rKH95Xs9upElMIS7zyizdXXRH510VcqknjVQztcmiF0fTxuXNsYCv5pVpYaxxiJtR305fMLDVJuWMUtl9nEzSrEg73YLqjggIKN76wVk8YvBeT8RjEKxjLcd6f7b4aIJRykBAUVqazv">
+</div>
+<span class="font-bold text-on-surface">CAN</span>
+</td>
+<td class="p-3 text-center">2</td>
+<td class="p-3 text-center">1</td>
+<td class="p-3 text-center">1</td>
+<td class="p-3 text-center">0</td>
+<td class="p-3 text-center">+2</td>
+<td class="p-3 text-center font-bold text-tertiary-fixed">4</td>
+</tr>
+<!-- Team 2 -->
+<tr class="border-b border-white/5 bg-tertiary-fixed/5 hover:bg-white/5 transition-colors">
+<td class="p-3 text-center border-l-2 border-tertiary-fixed">2</td>
+<td class="p-3 flex items-center gap-3">
+<div class="w-6 h-4 bg-surface-container-highest rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Small rectangular flag graphic representing Senegal in a highly stylized digital UI context. High contrast, clean vector style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbkUzY_LZCk-sEOzrkUk5-3MTWc5GFMffnGrY42RO9hmrkZmx4E5jJiInE2PiXoRNCrdP6t-Y-g1qyVAQaGDg2WhGT8B7vUxLRn9hPdXkPMgrzxOpMat3Qu5Dd-qo8bAMfLktaTZJY0oMNW0Cqr2UrA97moMzNS7Zu64Zoaqb2FvzPmYSZXUYKkli4sOhpoSrvuAvr-VCsfPjHLFNYseEU70rZwKOtJfWGo_iYYipu2J6DqAKlfaEr8hW2B8Zz-P9BSBDyNll87Qp1">
+</div>
+<span class="font-bold text-on-surface">SEN</span>
+</td>
+<td class="p-3 text-center">2</td>
+<td class="p-3 text-center">1</td>
+<td class="p-3 text-center">1</td>
+<td class="p-3 text-center">0</td>
+<td class="p-3 text-center">+1</td>
+<td class="p-3 text-center font-bold text-tertiary-fixed">4</td>
+</tr>
+<!-- Team 3 -->
+<tr class="border-b border-white/5 hover:bg-white/5 transition-colors text-on-surface-variant">
+<td class="p-3 text-center border-l-2 border-transparent">3</td>
+<td class="p-3 flex items-center gap-3">
+<div class="w-6 h-4 bg-surface-container-highest rounded overflow-hidden opacity-80">
+<img class="w-full h-full object-cover" data-alt="Small rectangular flag graphic representing Japan in a highly stylized digital UI context. High contrast, clean vector style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwhBgv-6lyI0nC5NdL-wR3apr_iwsbFpvQqoW5c3PAnLD2PZvalx22469kAFQlpY2x8WETJG4mlNEC_TjBo_UwKpPKpb1ONF6P6LqqW-_nNEDzlDgQowkZVlFChJYw8SkvNn_nhnHZWPh5H_pTTErRrI9F4s3b4KzVMfsaY3c22ESdVZzqVDfY8WepbRU_Wv9Oe6V4GdhiITd0JTlFeSi-w50muSSm0ehvpJEcmLKZdgbnjJWqj-rc75TaCnnDJHz2gTbm1J4G-lE_">
+</div>
+<span class="">JPN</span>
+</td>
+<td class="p-3 text-center">2</td>
+<td class="p-3 text-center">0</td>
+
+<td class="p-3 text-center">1</td>
+<td class="p-3 text-center">-1</td>
+<td class="p-3 text-center font-bold">1</td>
+</tr>
+<!-- Team 4 -->
+<tr class="hover:bg-white/5 transition-colors text-on-surface-variant">
+<td class="p-3 text-center border-l-2 border-transparent">4</td>
+<td class="p-3 flex items-center gap-3">
+<div class="w-6 h-4 bg-surface-container-highest rounded overflow-hidden opacity-50">
+<img class="w-full h-full object-cover" data-alt="Small rectangular flag graphic representing Poland in a highly stylized digital UI context. High contrast, clean vector style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJlzqaQ-aAZN3UZENlvuqqo7cu3fTQbX3m8MBeUTjMBDnpK4OIshwH-q0YcvG2Tmo5LKNV5jsLGPNYjQIEVOvyG5l9Rw8IdDL2hQYXfmsSSFgWiGUP9ThYgNz45hlo8U4sphmFtf7HJgita9hfqiGYnevGKyfdppvpmoL0b1Cic0bmruhYt811H782iUwZ8X4f0N07xctkxgHrJ_hUcjNM6gZPmnM7R4M7lgvRY62TrHa5Xwny8ce2TBiw38NloyjFjwurgOHJ6tUh">
+</div>
+<span class="">POL</span>
+</td>
+<td class="p-3 text-center">2</td>
+<td class="p-3 text-center">0</td>
+<td class="p-3 text-center">1</td>
+<td class="p-3 text-center">1</td>
+<td class="p-3 text-center">-2</td>
+<td class="p-3 text-center font-bold">1</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Group C Card (Live Game State Example) -->
+<div class="glass-panel rounded-xl overflow-hidden flex flex-col relative">
+<!-- Live Glow Effect -->
+<div class="absolute inset-0 border border-[#00dbe7]/30 rounded-xl pointer-events-none shadow-[inset_0_0_20px_rgba(0,219,231,0.1)]"></div>
+<div class="bg-surface-container-low border-b border-[#00dbe7]/20 p-4 flex justify-between items-center bg-gradient-to-r from-surface-container-low to-[#002022]/40">
+<h3 class="font-headline-md text-headline-md text-primary-fixed">Group C</h3>
+<div class="flex items-center gap-2 px-3 py-1 bg-[#004f54]/50 rounded-full border border-[#00dbe7]/30">
+<div class="w-2 h-2 rounded-full bg-[#00dbe7] animate-pulse shadow-[0_0_8px_#00dbe7]"></div>
+<span class="font-label-md text-label-md text-[#00dbe7] text-xs">LIVE</span>
+</div>
+</div>
+<div class="p-0 overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-white/5 text-on-surface-variant font-label-md text-label-md">
+<th class="p-3 w-8 text-center">#</th>
+<th class="p-3">Team</th>
+<th class="p-3 text-center w-8">P</th>
+<th class="p-3 text-center w-8">W</th>
+<th class="p-3 text-center w-8">D</th>
+<th class="p-3 text-center w-8">L</th>
+<th class="p-3 text-center w-10">GD</th>
+<th class="p-3 text-center w-10 font-bold text-on-surface">Pts</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md">
+<!-- Team 1 -->
+<tr class="border-b border-white/5 bg-tertiary-fixed/10 hover:bg-white/10 transition-colors relative">
+<td class="p-3 text-center border-l-2 border-tertiary-fixed">1</td>
+<td class="p-3 flex items-center gap-3">
+<div class="w-6 h-4 bg-surface-container-highest rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Small rectangular flag graphic representing USA in a highly stylized digital UI context. High contrast, clean vector style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMeeO82eE0nUjM6FXFjCK_qkoSFZHp_BSNl2EC90z6qGykPOhzGRATSl5tQBqeR8_tr8P142S7UYQ3yIYQnfOPHTXrZpmuPQ072BYua64ZES6xNeWQXVc51xPXjicHuxMR-KYrijBkNkg9v7ldso5exKIwfmU36VC-xOVuSRaQ0JapJnSQcHabQOnAkmiroM4iRNPn7dlE5jabI83azt_UNAWa7m4GCT_Z7wU4E99VHsCzJDU2ZPN5c3G8neHVJOtB646aRTvR_4ze">
+</div>
+<span class="font-bold text-on-surface">USA</span>
+</td>
+<td class="p-3 text-center">3</td>
+<td class="p-3 text-center">2</td>
+<td class="p-3 text-center">1</td>
+<td class="p-3 text-center">0</td>
+<td class="p-3 text-center text-tertiary-fixed font-bold">+5</td>
+<td class="p-3 text-center font-bold text-tertiary-fixed">7</td>
+</tr>
+<!-- Team 2 -->
+<tr class="border-b border-white/5 bg-tertiary-fixed/5 hover:bg-white/5 transition-colors">
+<td class="p-3 text-center border-l-2 border-tertiary-fixed">2</td>
+<td class="p-3 flex items-center gap-3">
+<div class="w-6 h-4 bg-surface-container-highest rounded overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Small rectangular flag graphic representing Germany in a highly stylized digital UI context. High contrast, clean vector style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMx4PcVon2uhpgDOchLTnDLrNU7oCN4fBqRCyzbY1UUbmW7AaFgl6EUgG1fjCZAeHC599SO3UnrPlDONvhghMkyRE4YNPPuoNlSFTuntRn68h82buBn3xs0QYD7SEoNRn_W0f29tfQISg4EOgGNwTU2yG23nHTx0-YWMFxuxueurskFtwUMeWNn_PFw4c8G_XFOslJ5cD-bzjPWEp8YI4cpRC0cXuHLv7cK90EncNI39o3AhCCDf6PuX42G070fS50itOJvCSM1fFd">
+</div>
+<span class="font-bold text-on-surface">GER</span>
+</td>
+<td class="p-3 text-center">3</td>
+<td class="p-3 text-center">2</td>
+<td class="p-3 text-center">0</td>
+<td class="p-3 text-center">1</td>
+<td class="p-3 text-center">+2</td>
+<td class="p-3 text-center font-bold text-tertiary-fixed">6</td>
+</tr>
+<!-- Team 3 -->
+<tr class="border-b border-white/5 hover:bg-white/5 transition-colors text-on-surface-variant">
+<td class="p-3 text-center border-l-2 border-transparent">3</td>
+<td class="p-3 flex items-center gap-3">
+<div class="w-6 h-4 bg-surface-container-highest rounded overflow-hidden opacity-80">
+<img class="w-full h-full object-cover" data-alt="Small rectangular flag graphic representing Colombia in a highly stylized digital UI context. High contrast, clean vector style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGg9Vbw9q480pmviXfukceveCOAB5iuaa-oNdzDZzjprAMn4ISLXC2l9iBkIPy8oahsWxR8RjD8eWu3wmqt-ZR4kFixQridw74FKkBdOA_ElsiA7LFbqN6DQZU0bWkrA2Ug7DdD7hKLjMCQf0AQrNHKwD7NB5TMpg_E8QKZDQBm9t9NrfJEiMV0xPyGCMIyZhXGmyxgCMmPFmKFzb0Lh4RqJ6dfiAv4JdmZN0WDCziCkAg2N4i2vIWRCMF6NBHM-f2s5-sYOyeCUXQ">
+</div>
+<span class="">COL</span>
+</td>
+<td class="p-3 text-center">3</td>
+<td class="p-3 text-center">1</td>
+<td class="p-3 text-center">1</td>
+<td class="p-3 text-center">1</td>
+<td class="p-3 text-center">-1</td>
+<td class="p-3 text-center font-bold">4</td>
+</tr>
+<!-- Team 4 -->
+<tr class="hover:bg-white/5 transition-colors text-on-surface-variant opacity-70">
+<td class="p-3 text-center border-l-2 border-transparent">4</td>
+<td class="p-3 flex items-center gap-3">
+<div class="w-6 h-4 bg-surface-container-highest rounded overflow-hidden opacity-50">
+<img class="w-full h-full object-cover" data-alt="Small rectangular flag graphic representing Saudi Arabia in a highly stylized digital UI context. High contrast, clean vector style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBE4k-a5j7N5sb5LqlimbgZNsATxhXexHEJcyFHg7uuUD_zWojsUlghPzZvIaVIOOx7QzMEb2aJPn70xJZe92vSpR5ZEH6VanPvoaknVflnRnc_ByPobjuxuZ4FFZDBN6z1Vb-mSdUc-tJKDuw3CACymg7dr3WlGynAgtvYtV-qo_erRXzyCUjI4hQCGn2Lj5uARK7sFA9a0WA30RxOR4MnzzVAJSdRuH8R-OtrAGdczNiN342ySJn8gcKwfbT_c0UdP5RQp-JYp5F8">
+</div>
+<span class="line-through">KSA</span>
+</td>
+<td class="p-3 text-center">3</td>
+<td class="p-3 text-center">0</td>
+<td class="p-3 text-center">0</td>
+<td class="p-3 text-center">3</td>
+<td class="p-3 text-center">-6</td>
+<td class="p-3 text-center font-bold">0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Generate more groups as placeholders to fill out the visual grid -->
+<!-- Group D Card -->
+<div class="glass-panel rounded-xl overflow-hidden flex flex-col opacity-80 scale-[0.98] origin-top">
+<div class="bg-surface-container-low border-b border-white/10 p-4 flex justify-between items-center">
+<h3 class="font-headline-md text-headline-md text-primary-fixed">Group D</h3>
+<span class="px-3 py-1 bg-surface-container-highest rounded-full font-label-md text-label-md text-on-surface-variant text-xs">Matchday 1</span>
+</div>
+<div class="p-4 flex items-center justify-center min-h-[200px]">
+<p class="text-on-surface-variant font-label-md italic">Awaiting Match Results...</p>
+</div>
+</div>
+<!-- Group E Card -->
+<div class="glass-panel rounded-xl overflow-hidden flex flex-col opacity-80 scale-[0.98] origin-top">
+<div class="bg-surface-container-low border-b border-white/10 p-4 flex justify-between items-center">
+<h3 class="font-headline-md text-headline-md text-primary-fixed">Group E</h3>
+<span class="px-3 py-1 bg-surface-container-highest rounded-full font-label-md text-label-md text-on-surface-variant text-xs">Matchday 1</span>
+</div>
+<div class="p-4 flex items-center justify-center min-h-[200px]">
+<p class="text-on-surface-variant font-label-md italic">Awaiting Match Results...</p>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full bg-surface/90 backdrop-blur-xl border-t border-white/5 flex justify-around items-center h-16 z-50 px-2 pb-safe">
+<a class="flex flex-col items-center justify-center w-16 h-full text-on-surface-variant hover:text-primary-fixed transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1" data-icon="analytics">analytics</span>
+<span class="text-[10px] font-label-md">Stats</span>
+</a>
+<a class="flex flex-col items-center justify-center w-16 h-full text-primary-fixed font-bold relative" href="#">
+<div class="absolute -top-1 w-8 h-1 bg-primary-fixed rounded-b-full"></div>
+<span class="material-symbols-outlined text-[24px] mb-1" data-icon="leaderboard" style="font-variation-settings: 'FILL' 1;">leaderboard</span>
+<span class="text-[10px] font-label-md">Groups</span>
+</a>
+<a class="flex flex-col items-center justify-center w-16 h-full text-on-surface-variant hover:text-primary-fixed transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1" data-icon="account_tree">account_tree</span>
+<span class="text-[10px] font-label-md">Bracket</span>
+</a>
+</nav>
+
+
+</body></html>
